@@ -1,0 +1,56 @@
+{
+  "suggestions": [
+    {
+      "label": "lego star wars",
+      "location": "/s?searchTerm=lego+star+wars&category=0|All|matchallpartial|all%20categories"
+    },
+    {
+      "label": "lego star wars smart play",
+      "location": "/s?searchTerm=lego+star+wars+smart+play&category=0|All|matchallpartial|all%20categories"
+    },
+    {
+      "label": "lego stitch",
+      "location": "/s?searchTerm=lego+stitch&category=0|All|matchallpartial|all%20categories"
+    },
+    {
+      "label": "lego stocking stuffers",
+      "location": "/s?searchTerm=lego+stocking+stuffers&category=0|All|matchallpartial|all%20categories"
+    },
+    {
+      "label": "lego star wars helmet",
+      "location": "/s?searchTerm=lego+star+wars+helmet&category=0|All|matchallpartial|all%20categories"
+    },
+    {
+      "label": "lego storage",
+      "location": "/s?searchTerm=lego+storage&category=0|All|matchallpartial|all%20categories"
+    },
+    {
+      "label": "lego star wars sets",
+      "location": "/s?searchTerm=lego+star+wars+sets&category=0|All|matchallpartial|all%20categories"
+    },
+    {
+      "label": "lego stocking",
+      "location": "/s?searchTerm=lego+stocking&category=0|All|matchallpartial|all%20categories"
+    },
+    {
+      "label": "lego storage container",
+      "location": "/s?searchTerm=lego+storage+container&category=0|All|matchallpartial|all%20categories"
+    },
+    {
+      "label": "lego star wars gingerbread at at",
+      "location": "/s?searchTerm=lego+star+wars+gingerbread+at+at&category=0|All|matchallpartial|all%20categories"
+    }
+  ],
+  "meta_data": [
+    {
+      "name": "total_suggestions",
+      "value": "10"
+    },
+    {
+      "name": "response_ids",
+      "value": [
+        "searchbox-2ce9df40-31e0-411b-bad3-86ac6e0aeb27"
+      ]
+    }
+  ]
+}

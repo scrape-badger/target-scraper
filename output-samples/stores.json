@@ -1,0 +1,3355 @@
+{
+  "stores": [
+    {
+      "store_id": "1375",
+      "name": "Mpls Nicollet Mall",
+      "status": "Open",
+      "distance": 0.67,
+      "phone": "612-338-0085",
+      "address": {
+        "address_line1": "900 Nicollet Mall",
+        "city": "Minneapolis",
+        "country_code": "US",
+        "region": "MN",
+        "state": "Minnesota",
+        "postal_code": "55403-2530"
+      },
+      "hours": {
+        "main_hours": {
+          "days": [
+            {
+              "is_open": true,
+              "date": "2026-12-01",
+              "day_name": "Tuesday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-01",
+                  "end_time": "21:00:00",
+                  "begin_time_at": "2026-12-01T13:00:00Z",
+                  "begin_time_utc": 1796130000.0,
+                  "end_date_at": "2026-12-01T06:00:00Z",
+                  "end_date_utc": 1796104800.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-02T03:00:00Z",
+                  "end_time_utc": 1796180400.0
+                }
+              ],
+              "date_at": "2026-12-01T06:00:00Z",
+              "date_utc": 1796104800.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-02",
+              "day_name": "Wednesday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-02",
+                  "end_time": "21:00:00",
+                  "begin_time_at": "2026-12-02T13:00:00Z",
+                  "begin_time_utc": 1796216400.0,
+                  "end_date_at": "2026-12-02T06:00:00Z",
+                  "end_date_utc": 1796191200.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-03T03:00:00Z",
+                  "end_time_utc": 1796266800.0
+                }
+              ],
+              "date_at": "2026-12-02T06:00:00Z",
+              "date_utc": 1796191200.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-03",
+              "day_name": "Thursday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-03",
+                  "end_time": "21:00:00",
+                  "begin_time_at": "2026-12-03T13:00:00Z",
+                  "begin_time_utc": 1796302800.0,
+                  "end_date_at": "2026-12-03T06:00:00Z",
+                  "end_date_utc": 1796277600.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-04T03:00:00Z",
+                  "end_time_utc": 1796353200.0
+                }
+              ],
+              "date_at": "2026-12-03T06:00:00Z",
+              "date_utc": 1796277600.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-04",
+              "day_name": "Friday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-04",
+                  "end_time": "21:00:00",
+                  "begin_time_at": "2026-12-04T13:00:00Z",
+                  "begin_time_utc": 1796389200.0,
+                  "end_date_at": "2026-12-04T06:00:00Z",
+                  "end_date_utc": 1796364000.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-05T03:00:00Z",
+                  "end_time_utc": 1796439600.0
+                }
+              ],
+              "date_at": "2026-12-04T06:00:00Z",
+              "date_utc": 1796364000.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-05",
+              "day_name": "Saturday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-05",
+                  "end_time": "21:00:00",
+                  "begin_time_at": "2026-12-05T13:00:00Z",
+                  "begin_time_utc": 1796475600.0,
+                  "end_date_at": "2026-12-05T06:00:00Z",
+                  "end_date_utc": 1796450400.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-06T03:00:00Z",
+                  "end_time_utc": 1796526000.0
+                }
+              ],
+              "date_at": "2026-12-05T06:00:00Z",
+              "date_utc": 1796450400.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-06",
+              "day_name": "Sunday",
+              "hours": [
+                {
+                  "begin_time": "08:00:00",
+                  "end_date": "2026-12-06",
+                  "end_time": "20:00:00",
+                  "begin_time_at": "2026-12-06T14:00:00Z",
+                  "begin_time_utc": 1796565600.0,
+                  "end_date_at": "2026-12-06T06:00:00Z",
+                  "end_date_utc": 1796536800.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-07T02:00:00Z",
+                  "end_time_utc": 1796608800.0
+                }
+              ],
+              "date_at": "2026-12-06T06:00:00Z",
+              "date_utc": 1796536800.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-07",
+              "day_name": "Monday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-07",
+                  "end_time": "21:00:00",
+                  "begin_time_at": "2026-12-07T13:00:00Z",
+                  "begin_time_utc": 1796648400.0,
+                  "end_date_at": "2026-12-07T06:00:00Z",
+                  "end_date_utc": 1796623200.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-08T03:00:00Z",
+                  "end_time_utc": 1796698800.0
+                }
+              ],
+              "date_at": "2026-12-07T06:00:00Z",
+              "date_utc": 1796623200.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-08",
+              "day_name": "Tuesday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-08",
+                  "end_time": "21:00:00",
+                  "begin_time_at": "2026-12-08T13:00:00Z",
+                  "begin_time_utc": 1796734800.0,
+                  "end_date_at": "2026-12-08T06:00:00Z",
+                  "end_date_utc": 1796709600.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-09T03:00:00Z",
+                  "end_time_utc": 1796785200.0
+                }
+              ],
+              "date_at": "2026-12-08T06:00:00Z",
+              "date_utc": 1796709600.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-09",
+              "day_name": "Wednesday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-09",
+                  "end_time": "21:00:00",
+                  "begin_time_at": "2026-12-09T13:00:00Z",
+                  "begin_time_utc": 1796821200.0,
+                  "end_date_at": "2026-12-09T06:00:00Z",
+                  "end_date_utc": 1796796000.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-10T03:00:00Z",
+                  "end_time_utc": 1796871600.0
+                }
+              ],
+              "date_at": "2026-12-09T06:00:00Z",
+              "date_utc": 1796796000.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-10",
+              "day_name": "Thursday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-10",
+                  "end_time": "21:00:00",
+                  "begin_time_at": "2026-12-10T13:00:00Z",
+                  "begin_time_utc": 1796907600.0,
+                  "end_date_at": "2026-12-10T06:00:00Z",
+                  "end_date_utc": 1796882400.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-11T03:00:00Z",
+                  "end_time_utc": 1796958000.0
+                }
+              ],
+              "date_at": "2026-12-10T06:00:00Z",
+              "date_utc": 1796882400.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-11",
+              "day_name": "Friday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-11",
+                  "end_time": "21:00:00",
+                  "begin_time_at": "2026-12-11T13:00:00Z",
+                  "begin_time_utc": 1796994000.0,
+                  "end_date_at": "2026-12-11T06:00:00Z",
+                  "end_date_utc": 1796968800.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-12T03:00:00Z",
+                  "end_time_utc": 1797044400.0
+                }
+              ],
+              "date_at": "2026-12-11T06:00:00Z",
+              "date_utc": 1796968800.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-12",
+              "day_name": "Saturday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-12",
+                  "end_time": "21:00:00",
+                  "begin_time_at": "2026-12-12T13:00:00Z",
+                  "begin_time_utc": 1797080400.0,
+                  "end_date_at": "2026-12-12T06:00:00Z",
+                  "end_date_utc": 1797055200.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-13T03:00:00Z",
+                  "end_time_utc": 1797130800.0
+                }
+              ],
+              "date_at": "2026-12-12T06:00:00Z",
+              "date_utc": 1797055200.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-13",
+              "day_name": "Sunday",
+              "hours": [
+                {
+                  "begin_time": "08:00:00",
+                  "end_date": "2026-12-13",
+                  "end_time": "20:00:00",
+                  "begin_time_at": "2026-12-13T14:00:00Z",
+                  "begin_time_utc": 1797170400.0,
+                  "end_date_at": "2026-12-13T06:00:00Z",
+                  "end_date_utc": 1797141600.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-14T02:00:00Z",
+                  "end_time_utc": 1797213600.0
+                }
+              ],
+              "date_at": "2026-12-13T06:00:00Z",
+              "date_utc": 1797141600.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-14",
+              "day_name": "Monday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-14",
+                  "end_time": "21:00:00",
+                  "begin_time_at": "2026-12-14T13:00:00Z",
+                  "begin_time_utc": 1797253200.0,
+                  "end_date_at": "2026-12-14T06:00:00Z",
+                  "end_date_utc": 1797228000.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-15T03:00:00Z",
+                  "end_time_utc": 1797303600.0
+                }
+              ],
+              "date_at": "2026-12-14T06:00:00Z",
+              "date_utc": 1797228000.0,
+              "date_precision": "day"
+            }
+          ]
+        }
+      },
+      "timezone": {
+        "iso_time_zone_code": "America/Chicago",
+        "time_zone_code": "CST",
+        "time_zone_utc_offset_name": "UTC-06"
+      },
+      "services": [],
+      "raw": {
+        "status": "Open",
+        "store_id": "1375",
+        "is_test_location": false,
+        "location_name": "Mpls Nicollet Mall",
+        "distance": 0.67,
+        "main_voice_phone_number": "612-338-0085",
+        "mailing_address": {
+          "address_line1": "900 Nicollet Mall",
+          "city": "Minneapolis",
+          "country_code": "US",
+          "region": "MN",
+          "state": "Minnesota",
+          "postal_code": "55403-2530"
+        },
+        "geographic_specifications": {
+          "iso_time_zone_code": "America/Chicago",
+          "time_zone_code": "CST",
+          "time_zone_utc_offset_name": "UTC-06"
+        },
+        "rolling_operating_hours": {
+          "main_hours": {
+            "days": [
+              {
+                "is_open": true,
+                "date": "2026-12-01",
+                "day_name": "Tuesday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-01",
+                    "end_time": "21:00:00",
+                    "begin_time_at": "2026-12-01T13:00:00Z",
+                    "begin_time_utc": 1796130000.0,
+                    "end_date_at": "2026-12-01T06:00:00Z",
+                    "end_date_utc": 1796104800.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-02T03:00:00Z",
+                    "end_time_utc": 1796180400.0
+                  }
+                ],
+                "date_at": "2026-12-01T06:00:00Z",
+                "date_utc": 1796104800.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-02",
+                "day_name": "Wednesday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-02",
+                    "end_time": "21:00:00",
+                    "begin_time_at": "2026-12-02T13:00:00Z",
+                    "begin_time_utc": 1796216400.0,
+                    "end_date_at": "2026-12-02T06:00:00Z",
+                    "end_date_utc": 1796191200.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-03T03:00:00Z",
+                    "end_time_utc": 1796266800.0
+                  }
+                ],
+                "date_at": "2026-12-02T06:00:00Z",
+                "date_utc": 1796191200.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-03",
+                "day_name": "Thursday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-03",
+                    "end_time": "21:00:00",
+                    "begin_time_at": "2026-12-03T13:00:00Z",
+                    "begin_time_utc": 1796302800.0,
+                    "end_date_at": "2026-12-03T06:00:00Z",
+                    "end_date_utc": 1796277600.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-04T03:00:00Z",
+                    "end_time_utc": 1796353200.0
+                  }
+                ],
+                "date_at": "2026-12-03T06:00:00Z",
+                "date_utc": 1796277600.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-04",
+                "day_name": "Friday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-04",
+                    "end_time": "21:00:00",
+                    "begin_time_at": "2026-12-04T13:00:00Z",
+                    "begin_time_utc": 1796389200.0,
+                    "end_date_at": "2026-12-04T06:00:00Z",
+                    "end_date_utc": 1796364000.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-05T03:00:00Z",
+                    "end_time_utc": 1796439600.0
+                  }
+                ],
+                "date_at": "2026-12-04T06:00:00Z",
+                "date_utc": 1796364000.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-05",
+                "day_name": "Saturday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-05",
+                    "end_time": "21:00:00",
+                    "begin_time_at": "2026-12-05T13:00:00Z",
+                    "begin_time_utc": 1796475600.0,
+                    "end_date_at": "2026-12-05T06:00:00Z",
+                    "end_date_utc": 1796450400.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-06T03:00:00Z",
+                    "end_time_utc": 1796526000.0
+                  }
+                ],
+                "date_at": "2026-12-05T06:00:00Z",
+                "date_utc": 1796450400.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-06",
+                "day_name": "Sunday",
+                "hours": [
+                  {
+                    "begin_time": "08:00:00",
+                    "end_date": "2026-12-06",
+                    "end_time": "20:00:00",
+                    "begin_time_at": "2026-12-06T14:00:00Z",
+                    "begin_time_utc": 1796565600.0,
+                    "end_date_at": "2026-12-06T06:00:00Z",
+                    "end_date_utc": 1796536800.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-07T02:00:00Z",
+                    "end_time_utc": 1796608800.0
+                  }
+                ],
+                "date_at": "2026-12-06T06:00:00Z",
+                "date_utc": 1796536800.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-07",
+                "day_name": "Monday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-07",
+                    "end_time": "21:00:00",
+                    "begin_time_at": "2026-12-07T13:00:00Z",
+                    "begin_time_utc": 1796648400.0,
+                    "end_date_at": "2026-12-07T06:00:00Z",
+                    "end_date_utc": 1796623200.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-08T03:00:00Z",
+                    "end_time_utc": 1796698800.0
+                  }
+                ],
+                "date_at": "2026-12-07T06:00:00Z",
+                "date_utc": 1796623200.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-08",
+                "day_name": "Tuesday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-08",
+                    "end_time": "21:00:00",
+                    "begin_time_at": "2026-12-08T13:00:00Z",
+                    "begin_time_utc": 1796734800.0,
+                    "end_date_at": "2026-12-08T06:00:00Z",
+                    "end_date_utc": 1796709600.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-09T03:00:00Z",
+                    "end_time_utc": 1796785200.0
+                  }
+                ],
+                "date_at": "2026-12-08T06:00:00Z",
+                "date_utc": 1796709600.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-09",
+                "day_name": "Wednesday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-09",
+                    "end_time": "21:00:00",
+                    "begin_time_at": "2026-12-09T13:00:00Z",
+                    "begin_time_utc": 1796821200.0,
+                    "end_date_at": "2026-12-09T06:00:00Z",
+                    "end_date_utc": 1796796000.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-10T03:00:00Z",
+                    "end_time_utc": 1796871600.0
+                  }
+                ],
+                "date_at": "2026-12-09T06:00:00Z",
+                "date_utc": 1796796000.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-10",
+                "day_name": "Thursday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-10",
+                    "end_time": "21:00:00",
+                    "begin_time_at": "2026-12-10T13:00:00Z",
+                    "begin_time_utc": 1796907600.0,
+                    "end_date_at": "2026-12-10T06:00:00Z",
+                    "end_date_utc": 1796882400.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-11T03:00:00Z",
+                    "end_time_utc": 1796958000.0
+                  }
+                ],
+                "date_at": "2026-12-10T06:00:00Z",
+                "date_utc": 1796882400.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-11",
+                "day_name": "Friday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-11",
+                    "end_time": "21:00:00",
+                    "begin_time_at": "2026-12-11T13:00:00Z",
+                    "begin_time_utc": 1796994000.0,
+                    "end_date_at": "2026-12-11T06:00:00Z",
+                    "end_date_utc": 1796968800.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-12T03:00:00Z",
+                    "end_time_utc": 1797044400.0
+                  }
+                ],
+                "date_at": "2026-12-11T06:00:00Z",
+                "date_utc": 1796968800.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-12",
+                "day_name": "Saturday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-12",
+                    "end_time": "21:00:00",
+                    "begin_time_at": "2026-12-12T13:00:00Z",
+                    "begin_time_utc": 1797080400.0,
+                    "end_date_at": "2026-12-12T06:00:00Z",
+                    "end_date_utc": 1797055200.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-13T03:00:00Z",
+                    "end_time_utc": 1797130800.0
+                  }
+                ],
+                "date_at": "2026-12-12T06:00:00Z",
+                "date_utc": 1797055200.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-13",
+                "day_name": "Sunday",
+                "hours": [
+                  {
+                    "begin_time": "08:00:00",
+                    "end_date": "2026-12-13",
+                    "end_time": "20:00:00",
+                    "begin_time_at": "2026-12-13T14:00:00Z",
+                    "begin_time_utc": 1797170400.0,
+                    "end_date_at": "2026-12-13T06:00:00Z",
+                    "end_date_utc": 1797141600.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-14T02:00:00Z",
+                    "end_time_utc": 1797213600.0
+                  }
+                ],
+                "date_at": "2026-12-13T06:00:00Z",
+                "date_utc": 1797141600.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-14",
+                "day_name": "Monday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-14",
+                    "end_time": "21:00:00",
+                    "begin_time_at": "2026-12-14T13:00:00Z",
+                    "begin_time_utc": 1797253200.0,
+                    "end_date_at": "2026-12-14T06:00:00Z",
+                    "end_date_utc": 1797228000.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-15T03:00:00Z",
+                    "end_time_utc": 1797303600.0
+                  }
+                ],
+                "date_at": "2026-12-14T06:00:00Z",
+                "date_utc": 1797228000.0,
+                "date_precision": "day"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "store_id": "3200",
+      "name": "Minneapolis Dinkytown",
+      "status": "Open",
+      "distance": 2.61,
+      "phone": "612-355-3857",
+      "address": {
+        "address_line1": "1329 5th St SE",
+        "city": "Minneapolis",
+        "country_code": "US",
+        "region": "MN",
+        "state": "Minnesota",
+        "postal_code": "55414-1390"
+      },
+      "hours": {
+        "main_hours": {
+          "days": [
+            {
+              "is_open": true,
+              "date": "2026-12-01",
+              "day_name": "Tuesday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-01",
+                  "end_time": "21:00:00",
+                  "begin_time_at": "2026-12-01T13:00:00Z",
+                  "begin_time_utc": 1796130000.0,
+                  "end_date_at": "2026-12-01T06:00:00Z",
+                  "end_date_utc": 1796104800.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-02T03:00:00Z",
+                  "end_time_utc": 1796180400.0
+                }
+              ],
+              "date_at": "2026-12-01T06:00:00Z",
+              "date_utc": 1796104800.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-02",
+              "day_name": "Wednesday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-02",
+                  "end_time": "21:00:00",
+                  "begin_time_at": "2026-12-02T13:00:00Z",
+                  "begin_time_utc": 1796216400.0,
+                  "end_date_at": "2026-12-02T06:00:00Z",
+                  "end_date_utc": 1796191200.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-03T03:00:00Z",
+                  "end_time_utc": 1796266800.0
+                }
+              ],
+              "date_at": "2026-12-02T06:00:00Z",
+              "date_utc": 1796191200.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-03",
+              "day_name": "Thursday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-03",
+                  "end_time": "21:00:00",
+                  "begin_time_at": "2026-12-03T13:00:00Z",
+                  "begin_time_utc": 1796302800.0,
+                  "end_date_at": "2026-12-03T06:00:00Z",
+                  "end_date_utc": 1796277600.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-04T03:00:00Z",
+                  "end_time_utc": 1796353200.0
+                }
+              ],
+              "date_at": "2026-12-03T06:00:00Z",
+              "date_utc": 1796277600.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-04",
+              "day_name": "Friday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-04",
+                  "end_time": "21:00:00",
+                  "begin_time_at": "2026-12-04T13:00:00Z",
+                  "begin_time_utc": 1796389200.0,
+                  "end_date_at": "2026-12-04T06:00:00Z",
+                  "end_date_utc": 1796364000.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-05T03:00:00Z",
+                  "end_time_utc": 1796439600.0
+                }
+              ],
+              "date_at": "2026-12-04T06:00:00Z",
+              "date_utc": 1796364000.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-05",
+              "day_name": "Saturday",
+              "hours": [
+                {
+                  "begin_time": "08:00:00",
+                  "end_date": "2026-12-05",
+                  "end_time": "21:00:00",
+                  "begin_time_at": "2026-12-05T14:00:00Z",
+                  "begin_time_utc": 1796479200.0,
+                  "end_date_at": "2026-12-05T06:00:00Z",
+                  "end_date_utc": 1796450400.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-06T03:00:00Z",
+                  "end_time_utc": 1796526000.0
+                }
+              ],
+              "date_at": "2026-12-05T06:00:00Z",
+              "date_utc": 1796450400.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-06",
+              "day_name": "Sunday",
+              "hours": [
+                {
+                  "begin_time": "08:00:00",
+                  "end_date": "2026-12-06",
+                  "end_time": "21:00:00",
+                  "begin_time_at": "2026-12-06T14:00:00Z",
+                  "begin_time_utc": 1796565600.0,
+                  "end_date_at": "2026-12-06T06:00:00Z",
+                  "end_date_utc": 1796536800.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-07T03:00:00Z",
+                  "end_time_utc": 1796612400.0
+                }
+              ],
+              "date_at": "2026-12-06T06:00:00Z",
+              "date_utc": 1796536800.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-07",
+              "day_name": "Monday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-07",
+                  "end_time": "21:00:00",
+                  "begin_time_at": "2026-12-07T13:00:00Z",
+                  "begin_time_utc": 1796648400.0,
+                  "end_date_at": "2026-12-07T06:00:00Z",
+                  "end_date_utc": 1796623200.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-08T03:00:00Z",
+                  "end_time_utc": 1796698800.0
+                }
+              ],
+              "date_at": "2026-12-07T06:00:00Z",
+              "date_utc": 1796623200.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-08",
+              "day_name": "Tuesday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-08",
+                  "end_time": "21:00:00",
+                  "begin_time_at": "2026-12-08T13:00:00Z",
+                  "begin_time_utc": 1796734800.0,
+                  "end_date_at": "2026-12-08T06:00:00Z",
+                  "end_date_utc": 1796709600.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-09T03:00:00Z",
+                  "end_time_utc": 1796785200.0
+                }
+              ],
+              "date_at": "2026-12-08T06:00:00Z",
+              "date_utc": 1796709600.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-09",
+              "day_name": "Wednesday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-09",
+                  "end_time": "21:00:00",
+                  "begin_time_at": "2026-12-09T13:00:00Z",
+                  "begin_time_utc": 1796821200.0,
+                  "end_date_at": "2026-12-09T06:00:00Z",
+                  "end_date_utc": 1796796000.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-10T03:00:00Z",
+                  "end_time_utc": 1796871600.0
+                }
+              ],
+              "date_at": "2026-12-09T06:00:00Z",
+              "date_utc": 1796796000.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-10",
+              "day_name": "Thursday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-10",
+                  "end_time": "21:00:00",
+                  "begin_time_at": "2026-12-10T13:00:00Z",
+                  "begin_time_utc": 1796907600.0,
+                  "end_date_at": "2026-12-10T06:00:00Z",
+                  "end_date_utc": 1796882400.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-11T03:00:00Z",
+                  "end_time_utc": 1796958000.0
+                }
+              ],
+              "date_at": "2026-12-10T06:00:00Z",
+              "date_utc": 1796882400.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-11",
+              "day_name": "Friday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-11",
+                  "end_time": "21:00:00",
+                  "begin_time_at": "2026-12-11T13:00:00Z",
+                  "begin_time_utc": 1796994000.0,
+                  "end_date_at": "2026-12-11T06:00:00Z",
+                  "end_date_utc": 1796968800.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-12T03:00:00Z",
+                  "end_time_utc": 1797044400.0
+                }
+              ],
+              "date_at": "2026-12-11T06:00:00Z",
+              "date_utc": 1796968800.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-12",
+              "day_name": "Saturday",
+              "hours": [
+                {
+                  "begin_time": "08:00:00",
+                  "end_date": "2026-12-12",
+                  "end_time": "21:00:00",
+                  "begin_time_at": "2026-12-12T14:00:00Z",
+                  "begin_time_utc": 1797084000.0,
+                  "end_date_at": "2026-12-12T06:00:00Z",
+                  "end_date_utc": 1797055200.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-13T03:00:00Z",
+                  "end_time_utc": 1797130800.0
+                }
+              ],
+              "date_at": "2026-12-12T06:00:00Z",
+              "date_utc": 1797055200.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-13",
+              "day_name": "Sunday",
+              "hours": [
+                {
+                  "begin_time": "08:00:00",
+                  "end_date": "2026-12-13",
+                  "end_time": "21:00:00",
+                  "begin_time_at": "2026-12-13T14:00:00Z",
+                  "begin_time_utc": 1797170400.0,
+                  "end_date_at": "2026-12-13T06:00:00Z",
+                  "end_date_utc": 1797141600.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-14T03:00:00Z",
+                  "end_time_utc": 1797217200.0
+                }
+              ],
+              "date_at": "2026-12-13T06:00:00Z",
+              "date_utc": 1797141600.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-14",
+              "day_name": "Monday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-14",
+                  "end_time": "21:00:00",
+                  "begin_time_at": "2026-12-14T13:00:00Z",
+                  "begin_time_utc": 1797253200.0,
+                  "end_date_at": "2026-12-14T06:00:00Z",
+                  "end_date_utc": 1797228000.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-15T03:00:00Z",
+                  "end_time_utc": 1797303600.0
+                }
+              ],
+              "date_at": "2026-12-14T06:00:00Z",
+              "date_utc": 1797228000.0,
+              "date_precision": "day"
+            }
+          ]
+        }
+      },
+      "timezone": {
+        "iso_time_zone_code": "America/Chicago",
+        "time_zone_code": "CST",
+        "time_zone_utc_offset_name": "UTC-06"
+      },
+      "services": [],
+      "raw": {
+        "status": "Open",
+        "store_id": "3200",
+        "is_test_location": false,
+        "location_name": "Minneapolis Dinkytown",
+        "distance": 2.61,
+        "main_voice_phone_number": "612-355-3857",
+        "mailing_address": {
+          "address_line1": "1329 5th St SE",
+          "city": "Minneapolis",
+          "country_code": "US",
+          "region": "MN",
+          "state": "Minnesota",
+          "postal_code": "55414-1390"
+        },
+        "geographic_specifications": {
+          "iso_time_zone_code": "America/Chicago",
+          "time_zone_code": "CST",
+          "time_zone_utc_offset_name": "UTC-06"
+        },
+        "rolling_operating_hours": {
+          "main_hours": {
+            "days": [
+              {
+                "is_open": true,
+                "date": "2026-12-01",
+                "day_name": "Tuesday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-01",
+                    "end_time": "21:00:00",
+                    "begin_time_at": "2026-12-01T13:00:00Z",
+                    "begin_time_utc": 1796130000.0,
+                    "end_date_at": "2026-12-01T06:00:00Z",
+                    "end_date_utc": 1796104800.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-02T03:00:00Z",
+                    "end_time_utc": 1796180400.0
+                  }
+                ],
+                "date_at": "2026-12-01T06:00:00Z",
+                "date_utc": 1796104800.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-02",
+                "day_name": "Wednesday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-02",
+                    "end_time": "21:00:00",
+                    "begin_time_at": "2026-12-02T13:00:00Z",
+                    "begin_time_utc": 1796216400.0,
+                    "end_date_at": "2026-12-02T06:00:00Z",
+                    "end_date_utc": 1796191200.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-03T03:00:00Z",
+                    "end_time_utc": 1796266800.0
+                  }
+                ],
+                "date_at": "2026-12-02T06:00:00Z",
+                "date_utc": 1796191200.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-03",
+                "day_name": "Thursday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-03",
+                    "end_time": "21:00:00",
+                    "begin_time_at": "2026-12-03T13:00:00Z",
+                    "begin_time_utc": 1796302800.0,
+                    "end_date_at": "2026-12-03T06:00:00Z",
+                    "end_date_utc": 1796277600.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-04T03:00:00Z",
+                    "end_time_utc": 1796353200.0
+                  }
+                ],
+                "date_at": "2026-12-03T06:00:00Z",
+                "date_utc": 1796277600.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-04",
+                "day_name": "Friday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-04",
+                    "end_time": "21:00:00",
+                    "begin_time_at": "2026-12-04T13:00:00Z",
+                    "begin_time_utc": 1796389200.0,
+                    "end_date_at": "2026-12-04T06:00:00Z",
+                    "end_date_utc": 1796364000.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-05T03:00:00Z",
+                    "end_time_utc": 1796439600.0
+                  }
+                ],
+                "date_at": "2026-12-04T06:00:00Z",
+                "date_utc": 1796364000.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-05",
+                "day_name": "Saturday",
+                "hours": [
+                  {
+                    "begin_time": "08:00:00",
+                    "end_date": "2026-12-05",
+                    "end_time": "21:00:00",
+                    "begin_time_at": "2026-12-05T14:00:00Z",
+                    "begin_time_utc": 1796479200.0,
+                    "end_date_at": "2026-12-05T06:00:00Z",
+                    "end_date_utc": 1796450400.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-06T03:00:00Z",
+                    "end_time_utc": 1796526000.0
+                  }
+                ],
+                "date_at": "2026-12-05T06:00:00Z",
+                "date_utc": 1796450400.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-06",
+                "day_name": "Sunday",
+                "hours": [
+                  {
+                    "begin_time": "08:00:00",
+                    "end_date": "2026-12-06",
+                    "end_time": "21:00:00",
+                    "begin_time_at": "2026-12-06T14:00:00Z",
+                    "begin_time_utc": 1796565600.0,
+                    "end_date_at": "2026-12-06T06:00:00Z",
+                    "end_date_utc": 1796536800.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-07T03:00:00Z",
+                    "end_time_utc": 1796612400.0
+                  }
+                ],
+                "date_at": "2026-12-06T06:00:00Z",
+                "date_utc": 1796536800.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-07",
+                "day_name": "Monday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-07",
+                    "end_time": "21:00:00",
+                    "begin_time_at": "2026-12-07T13:00:00Z",
+                    "begin_time_utc": 1796648400.0,
+                    "end_date_at": "2026-12-07T06:00:00Z",
+                    "end_date_utc": 1796623200.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-08T03:00:00Z",
+                    "end_time_utc": 1796698800.0
+                  }
+                ],
+                "date_at": "2026-12-07T06:00:00Z",
+                "date_utc": 1796623200.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-08",
+                "day_name": "Tuesday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-08",
+                    "end_time": "21:00:00",
+                    "begin_time_at": "2026-12-08T13:00:00Z",
+                    "begin_time_utc": 1796734800.0,
+                    "end_date_at": "2026-12-08T06:00:00Z",
+                    "end_date_utc": 1796709600.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-09T03:00:00Z",
+                    "end_time_utc": 1796785200.0
+                  }
+                ],
+                "date_at": "2026-12-08T06:00:00Z",
+                "date_utc": 1796709600.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-09",
+                "day_name": "Wednesday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-09",
+                    "end_time": "21:00:00",
+                    "begin_time_at": "2026-12-09T13:00:00Z",
+                    "begin_time_utc": 1796821200.0,
+                    "end_date_at": "2026-12-09T06:00:00Z",
+                    "end_date_utc": 1796796000.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-10T03:00:00Z",
+                    "end_time_utc": 1796871600.0
+                  }
+                ],
+                "date_at": "2026-12-09T06:00:00Z",
+                "date_utc": 1796796000.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-10",
+                "day_name": "Thursday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-10",
+                    "end_time": "21:00:00",
+                    "begin_time_at": "2026-12-10T13:00:00Z",
+                    "begin_time_utc": 1796907600.0,
+                    "end_date_at": "2026-12-10T06:00:00Z",
+                    "end_date_utc": 1796882400.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-11T03:00:00Z",
+                    "end_time_utc": 1796958000.0
+                  }
+                ],
+                "date_at": "2026-12-10T06:00:00Z",
+                "date_utc": 1796882400.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-11",
+                "day_name": "Friday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-11",
+                    "end_time": "21:00:00",
+                    "begin_time_at": "2026-12-11T13:00:00Z",
+                    "begin_time_utc": 1796994000.0,
+                    "end_date_at": "2026-12-11T06:00:00Z",
+                    "end_date_utc": 1796968800.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-12T03:00:00Z",
+                    "end_time_utc": 1797044400.0
+                  }
+                ],
+                "date_at": "2026-12-11T06:00:00Z",
+                "date_utc": 1796968800.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-12",
+                "day_name": "Saturday",
+                "hours": [
+                  {
+                    "begin_time": "08:00:00",
+                    "end_date": "2026-12-12",
+                    "end_time": "21:00:00",
+                    "begin_time_at": "2026-12-12T14:00:00Z",
+                    "begin_time_utc": 1797084000.0,
+                    "end_date_at": "2026-12-12T06:00:00Z",
+                    "end_date_utc": 1797055200.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-13T03:00:00Z",
+                    "end_time_utc": 1797130800.0
+                  }
+                ],
+                "date_at": "2026-12-12T06:00:00Z",
+                "date_utc": 1797055200.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-13",
+                "day_name": "Sunday",
+                "hours": [
+                  {
+                    "begin_time": "08:00:00",
+                    "end_date": "2026-12-13",
+                    "end_time": "21:00:00",
+                    "begin_time_at": "2026-12-13T14:00:00Z",
+                    "begin_time_utc": 1797170400.0,
+                    "end_date_at": "2026-12-13T06:00:00Z",
+                    "end_date_utc": 1797141600.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-14T03:00:00Z",
+                    "end_time_utc": 1797217200.0
+                  }
+                ],
+                "date_at": "2026-12-13T06:00:00Z",
+                "date_utc": 1797141600.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-14",
+                "day_name": "Monday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-14",
+                    "end_time": "21:00:00",
+                    "begin_time_at": "2026-12-14T13:00:00Z",
+                    "begin_time_utc": 1797253200.0,
+                    "end_date_at": "2026-12-14T06:00:00Z",
+                    "end_date_utc": 1797228000.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-15T03:00:00Z",
+                    "end_time_utc": 1797303600.0
+                  }
+                ],
+                "date_at": "2026-12-14T06:00:00Z",
+                "date_utc": 1797228000.0,
+                "date_precision": "day"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "store_id": "52",
+      "name": "East Lake Street and Hwy 55",
+      "status": "Open",
+      "distance": 2.79,
+      "phone": "612-721-5701",
+      "address": {
+        "address_line1": "2500 E Lake St",
+        "city": "Minneapolis",
+        "country_code": "US",
+        "region": "MN",
+        "state": "Minnesota",
+        "postal_code": "55406-1909"
+      },
+      "hours": {
+        "main_hours": {
+          "days": [
+            {
+              "is_open": true,
+              "date": "2026-12-01",
+              "day_name": "Tuesday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-01",
+                  "end_time": "22:00:00",
+                  "begin_time_at": "2026-12-01T13:00:00Z",
+                  "begin_time_utc": 1796130000.0,
+                  "end_date_at": "2026-12-01T06:00:00Z",
+                  "end_date_utc": 1796104800.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-02T04:00:00Z",
+                  "end_time_utc": 1796184000.0
+                }
+              ],
+              "date_at": "2026-12-01T06:00:00Z",
+              "date_utc": 1796104800.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-02",
+              "day_name": "Wednesday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-02",
+                  "end_time": "22:00:00",
+                  "begin_time_at": "2026-12-02T13:00:00Z",
+                  "begin_time_utc": 1796216400.0,
+                  "end_date_at": "2026-12-02T06:00:00Z",
+                  "end_date_utc": 1796191200.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-03T04:00:00Z",
+                  "end_time_utc": 1796270400.0
+                }
+              ],
+              "date_at": "2026-12-02T06:00:00Z",
+              "date_utc": 1796191200.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-03",
+              "day_name": "Thursday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-03",
+                  "end_time": "22:00:00",
+                  "begin_time_at": "2026-12-03T13:00:00Z",
+                  "begin_time_utc": 1796302800.0,
+                  "end_date_at": "2026-12-03T06:00:00Z",
+                  "end_date_utc": 1796277600.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-04T04:00:00Z",
+                  "end_time_utc": 1796356800.0
+                }
+              ],
+              "date_at": "2026-12-03T06:00:00Z",
+              "date_utc": 1796277600.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-04",
+              "day_name": "Friday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-04",
+                  "end_time": "22:00:00",
+                  "begin_time_at": "2026-12-04T13:00:00Z",
+                  "begin_time_utc": 1796389200.0,
+                  "end_date_at": "2026-12-04T06:00:00Z",
+                  "end_date_utc": 1796364000.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-05T04:00:00Z",
+                  "end_time_utc": 1796443200.0
+                }
+              ],
+              "date_at": "2026-12-04T06:00:00Z",
+              "date_utc": 1796364000.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-05",
+              "day_name": "Saturday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-05",
+                  "end_time": "22:00:00",
+                  "begin_time_at": "2026-12-05T13:00:00Z",
+                  "begin_time_utc": 1796475600.0,
+                  "end_date_at": "2026-12-05T06:00:00Z",
+                  "end_date_utc": 1796450400.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-06T04:00:00Z",
+                  "end_time_utc": 1796529600.0
+                }
+              ],
+              "date_at": "2026-12-05T06:00:00Z",
+              "date_utc": 1796450400.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-06",
+              "day_name": "Sunday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-06",
+                  "end_time": "22:00:00",
+                  "begin_time_at": "2026-12-06T13:00:00Z",
+                  "begin_time_utc": 1796562000.0,
+                  "end_date_at": "2026-12-06T06:00:00Z",
+                  "end_date_utc": 1796536800.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-07T04:00:00Z",
+                  "end_time_utc": 1796616000.0
+                }
+              ],
+              "date_at": "2026-12-06T06:00:00Z",
+              "date_utc": 1796536800.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-07",
+              "day_name": "Monday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-07",
+                  "end_time": "22:00:00",
+                  "begin_time_at": "2026-12-07T13:00:00Z",
+                  "begin_time_utc": 1796648400.0,
+                  "end_date_at": "2026-12-07T06:00:00Z",
+                  "end_date_utc": 1796623200.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-08T04:00:00Z",
+                  "end_time_utc": 1796702400.0
+                }
+              ],
+              "date_at": "2026-12-07T06:00:00Z",
+              "date_utc": 1796623200.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-08",
+              "day_name": "Tuesday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-08",
+                  "end_time": "22:00:00",
+                  "begin_time_at": "2026-12-08T13:00:00Z",
+                  "begin_time_utc": 1796734800.0,
+                  "end_date_at": "2026-12-08T06:00:00Z",
+                  "end_date_utc": 1796709600.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-09T04:00:00Z",
+                  "end_time_utc": 1796788800.0
+                }
+              ],
+              "date_at": "2026-12-08T06:00:00Z",
+              "date_utc": 1796709600.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-09",
+              "day_name": "Wednesday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-09",
+                  "end_time": "22:00:00",
+                  "begin_time_at": "2026-12-09T13:00:00Z",
+                  "begin_time_utc": 1796821200.0,
+                  "end_date_at": "2026-12-09T06:00:00Z",
+                  "end_date_utc": 1796796000.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-10T04:00:00Z",
+                  "end_time_utc": 1796875200.0
+                }
+              ],
+              "date_at": "2026-12-09T06:00:00Z",
+              "date_utc": 1796796000.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-10",
+              "day_name": "Thursday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-10",
+                  "end_time": "22:00:00",
+                  "begin_time_at": "2026-12-10T13:00:00Z",
+                  "begin_time_utc": 1796907600.0,
+                  "end_date_at": "2026-12-10T06:00:00Z",
+                  "end_date_utc": 1796882400.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-11T04:00:00Z",
+                  "end_time_utc": 1796961600.0
+                }
+              ],
+              "date_at": "2026-12-10T06:00:00Z",
+              "date_utc": 1796882400.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-11",
+              "day_name": "Friday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-11",
+                  "end_time": "22:00:00",
+                  "begin_time_at": "2026-12-11T13:00:00Z",
+                  "begin_time_utc": 1796994000.0,
+                  "end_date_at": "2026-12-11T06:00:00Z",
+                  "end_date_utc": 1796968800.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-12T04:00:00Z",
+                  "end_time_utc": 1797048000.0
+                }
+              ],
+              "date_at": "2026-12-11T06:00:00Z",
+              "date_utc": 1796968800.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-12",
+              "day_name": "Saturday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-12",
+                  "end_time": "22:00:00",
+                  "begin_time_at": "2026-12-12T13:00:00Z",
+                  "begin_time_utc": 1797080400.0,
+                  "end_date_at": "2026-12-12T06:00:00Z",
+                  "end_date_utc": 1797055200.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-13T04:00:00Z",
+                  "end_time_utc": 1797134400.0
+                }
+              ],
+              "date_at": "2026-12-12T06:00:00Z",
+              "date_utc": 1797055200.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-13",
+              "day_name": "Sunday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-13",
+                  "end_time": "22:00:00",
+                  "begin_time_at": "2026-12-13T13:00:00Z",
+                  "begin_time_utc": 1797166800.0,
+                  "end_date_at": "2026-12-13T06:00:00Z",
+                  "end_date_utc": 1797141600.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-14T04:00:00Z",
+                  "end_time_utc": 1797220800.0
+                }
+              ],
+              "date_at": "2026-12-13T06:00:00Z",
+              "date_utc": 1797141600.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-14",
+              "day_name": "Monday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-14",
+                  "end_time": "22:00:00",
+                  "begin_time_at": "2026-12-14T13:00:00Z",
+                  "begin_time_utc": 1797253200.0,
+                  "end_date_at": "2026-12-14T06:00:00Z",
+                  "end_date_utc": 1797228000.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-15T04:00:00Z",
+                  "end_time_utc": 1797307200.0
+                }
+              ],
+              "date_at": "2026-12-14T06:00:00Z",
+              "date_utc": 1797228000.0,
+              "date_precision": "day"
+            }
+          ]
+        }
+      },
+      "timezone": {
+        "iso_time_zone_code": "America/Chicago",
+        "time_zone_code": "CST",
+        "time_zone_utc_offset_name": "UTC-06"
+      },
+      "services": [],
+      "raw": {
+        "status": "Open",
+        "store_id": "52",
+        "is_test_location": false,
+        "location_name": "East Lake Street and Hwy 55",
+        "distance": 2.79,
+        "main_voice_phone_number": "612-721-5701",
+        "mailing_address": {
+          "address_line1": "2500 E Lake St",
+          "city": "Minneapolis",
+          "country_code": "US",
+          "region": "MN",
+          "state": "Minnesota",
+          "postal_code": "55406-1909"
+        },
+        "geographic_specifications": {
+          "iso_time_zone_code": "America/Chicago",
+          "time_zone_code": "CST",
+          "time_zone_utc_offset_name": "UTC-06"
+        },
+        "rolling_operating_hours": {
+          "main_hours": {
+            "days": [
+              {
+                "is_open": true,
+                "date": "2026-12-01",
+                "day_name": "Tuesday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-01",
+                    "end_time": "22:00:00",
+                    "begin_time_at": "2026-12-01T13:00:00Z",
+                    "begin_time_utc": 1796130000.0,
+                    "end_date_at": "2026-12-01T06:00:00Z",
+                    "end_date_utc": 1796104800.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-02T04:00:00Z",
+                    "end_time_utc": 1796184000.0
+                  }
+                ],
+                "date_at": "2026-12-01T06:00:00Z",
+                "date_utc": 1796104800.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-02",
+                "day_name": "Wednesday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-02",
+                    "end_time": "22:00:00",
+                    "begin_time_at": "2026-12-02T13:00:00Z",
+                    "begin_time_utc": 1796216400.0,
+                    "end_date_at": "2026-12-02T06:00:00Z",
+                    "end_date_utc": 1796191200.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-03T04:00:00Z",
+                    "end_time_utc": 1796270400.0
+                  }
+                ],
+                "date_at": "2026-12-02T06:00:00Z",
+                "date_utc": 1796191200.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-03",
+                "day_name": "Thursday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-03",
+                    "end_time": "22:00:00",
+                    "begin_time_at": "2026-12-03T13:00:00Z",
+                    "begin_time_utc": 1796302800.0,
+                    "end_date_at": "2026-12-03T06:00:00Z",
+                    "end_date_utc": 1796277600.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-04T04:00:00Z",
+                    "end_time_utc": 1796356800.0
+                  }
+                ],
+                "date_at": "2026-12-03T06:00:00Z",
+                "date_utc": 1796277600.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-04",
+                "day_name": "Friday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-04",
+                    "end_time": "22:00:00",
+                    "begin_time_at": "2026-12-04T13:00:00Z",
+                    "begin_time_utc": 1796389200.0,
+                    "end_date_at": "2026-12-04T06:00:00Z",
+                    "end_date_utc": 1796364000.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-05T04:00:00Z",
+                    "end_time_utc": 1796443200.0
+                  }
+                ],
+                "date_at": "2026-12-04T06:00:00Z",
+                "date_utc": 1796364000.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-05",
+                "day_name": "Saturday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-05",
+                    "end_time": "22:00:00",
+                    "begin_time_at": "2026-12-05T13:00:00Z",
+                    "begin_time_utc": 1796475600.0,
+                    "end_date_at": "2026-12-05T06:00:00Z",
+                    "end_date_utc": 1796450400.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-06T04:00:00Z",
+                    "end_time_utc": 1796529600.0
+                  }
+                ],
+                "date_at": "2026-12-05T06:00:00Z",
+                "date_utc": 1796450400.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-06",
+                "day_name": "Sunday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-06",
+                    "end_time": "22:00:00",
+                    "begin_time_at": "2026-12-06T13:00:00Z",
+                    "begin_time_utc": 1796562000.0,
+                    "end_date_at": "2026-12-06T06:00:00Z",
+                    "end_date_utc": 1796536800.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-07T04:00:00Z",
+                    "end_time_utc": 1796616000.0
+                  }
+                ],
+                "date_at": "2026-12-06T06:00:00Z",
+                "date_utc": 1796536800.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-07",
+                "day_name": "Monday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-07",
+                    "end_time": "22:00:00",
+                    "begin_time_at": "2026-12-07T13:00:00Z",
+                    "begin_time_utc": 1796648400.0,
+                    "end_date_at": "2026-12-07T06:00:00Z",
+                    "end_date_utc": 1796623200.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-08T04:00:00Z",
+                    "end_time_utc": 1796702400.0
+                  }
+                ],
+                "date_at": "2026-12-07T06:00:00Z",
+                "date_utc": 1796623200.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-08",
+                "day_name": "Tuesday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-08",
+                    "end_time": "22:00:00",
+                    "begin_time_at": "2026-12-08T13:00:00Z",
+                    "begin_time_utc": 1796734800.0,
+                    "end_date_at": "2026-12-08T06:00:00Z",
+                    "end_date_utc": 1796709600.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-09T04:00:00Z",
+                    "end_time_utc": 1796788800.0
+                  }
+                ],
+                "date_at": "2026-12-08T06:00:00Z",
+                "date_utc": 1796709600.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-09",
+                "day_name": "Wednesday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-09",
+                    "end_time": "22:00:00",
+                    "begin_time_at": "2026-12-09T13:00:00Z",
+                    "begin_time_utc": 1796821200.0,
+                    "end_date_at": "2026-12-09T06:00:00Z",
+                    "end_date_utc": 1796796000.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-10T04:00:00Z",
+                    "end_time_utc": 1796875200.0
+                  }
+                ],
+                "date_at": "2026-12-09T06:00:00Z",
+                "date_utc": 1796796000.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-10",
+                "day_name": "Thursday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-10",
+                    "end_time": "22:00:00",
+                    "begin_time_at": "2026-12-10T13:00:00Z",
+                    "begin_time_utc": 1796907600.0,
+                    "end_date_at": "2026-12-10T06:00:00Z",
+                    "end_date_utc": 1796882400.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-11T04:00:00Z",
+                    "end_time_utc": 1796961600.0
+                  }
+                ],
+                "date_at": "2026-12-10T06:00:00Z",
+                "date_utc": 1796882400.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-11",
+                "day_name": "Friday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-11",
+                    "end_time": "22:00:00",
+                    "begin_time_at": "2026-12-11T13:00:00Z",
+                    "begin_time_utc": 1796994000.0,
+                    "end_date_at": "2026-12-11T06:00:00Z",
+                    "end_date_utc": 1796968800.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-12T04:00:00Z",
+                    "end_time_utc": 1797048000.0
+                  }
+                ],
+                "date_at": "2026-12-11T06:00:00Z",
+                "date_utc": 1796968800.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-12",
+                "day_name": "Saturday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-12",
+                    "end_time": "22:00:00",
+                    "begin_time_at": "2026-12-12T13:00:00Z",
+                    "begin_time_utc": 1797080400.0,
+                    "end_date_at": "2026-12-12T06:00:00Z",
+                    "end_date_utc": 1797055200.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-13T04:00:00Z",
+                    "end_time_utc": 1797134400.0
+                  }
+                ],
+                "date_at": "2026-12-12T06:00:00Z",
+                "date_utc": 1797055200.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-13",
+                "day_name": "Sunday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-13",
+                    "end_time": "22:00:00",
+                    "begin_time_at": "2026-12-13T13:00:00Z",
+                    "begin_time_utc": 1797166800.0,
+                    "end_date_at": "2026-12-13T06:00:00Z",
+                    "end_date_utc": 1797141600.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-14T04:00:00Z",
+                    "end_time_utc": 1797220800.0
+                  }
+                ],
+                "date_at": "2026-12-13T06:00:00Z",
+                "date_utc": 1797141600.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-14",
+                "day_name": "Monday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-14",
+                    "end_time": "22:00:00",
+                    "begin_time_at": "2026-12-14T13:00:00Z",
+                    "begin_time_utc": 1797253200.0,
+                    "end_date_at": "2026-12-14T06:00:00Z",
+                    "end_date_utc": 1797228000.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-15T04:00:00Z",
+                    "end_time_utc": 1797307200.0
+                  }
+                ],
+                "date_at": "2026-12-14T06:00:00Z",
+                "date_utc": 1797228000.0,
+                "date_precision": "day"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "store_id": "1095",
+      "name": "Minneapolis NE",
+      "status": "Open",
+      "distance": 3.64,
+      "phone": "612-781-7033",
+      "address": {
+        "address_line1": "1650 New Brighton Blvd",
+        "city": "Minneapolis",
+        "country_code": "US",
+        "region": "MN",
+        "state": "Minnesota",
+        "postal_code": "55413-1643"
+      },
+      "hours": {
+        "main_hours": {
+          "days": [
+            {
+              "is_open": true,
+              "date": "2026-12-01",
+              "day_name": "Tuesday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-01",
+                  "end_time": "22:00:00",
+                  "begin_time_at": "2026-12-01T13:00:00Z",
+                  "begin_time_utc": 1796130000.0,
+                  "end_date_at": "2026-12-01T06:00:00Z",
+                  "end_date_utc": 1796104800.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-02T04:00:00Z",
+                  "end_time_utc": 1796184000.0
+                }
+              ],
+              "date_at": "2026-12-01T06:00:00Z",
+              "date_utc": 1796104800.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-02",
+              "day_name": "Wednesday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-02",
+                  "end_time": "22:00:00",
+                  "begin_time_at": "2026-12-02T13:00:00Z",
+                  "begin_time_utc": 1796216400.0,
+                  "end_date_at": "2026-12-02T06:00:00Z",
+                  "end_date_utc": 1796191200.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-03T04:00:00Z",
+                  "end_time_utc": 1796270400.0
+                }
+              ],
+              "date_at": "2026-12-02T06:00:00Z",
+              "date_utc": 1796191200.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-03",
+              "day_name": "Thursday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-03",
+                  "end_time": "22:00:00",
+                  "begin_time_at": "2026-12-03T13:00:00Z",
+                  "begin_time_utc": 1796302800.0,
+                  "end_date_at": "2026-12-03T06:00:00Z",
+                  "end_date_utc": 1796277600.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-04T04:00:00Z",
+                  "end_time_utc": 1796356800.0
+                }
+              ],
+              "date_at": "2026-12-03T06:00:00Z",
+              "date_utc": 1796277600.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-04",
+              "day_name": "Friday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-04",
+                  "end_time": "22:00:00",
+                  "begin_time_at": "2026-12-04T13:00:00Z",
+                  "begin_time_utc": 1796389200.0,
+                  "end_date_at": "2026-12-04T06:00:00Z",
+                  "end_date_utc": 1796364000.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-05T04:00:00Z",
+                  "end_time_utc": 1796443200.0
+                }
+              ],
+              "date_at": "2026-12-04T06:00:00Z",
+              "date_utc": 1796364000.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-05",
+              "day_name": "Saturday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-05",
+                  "end_time": "22:00:00",
+                  "begin_time_at": "2026-12-05T13:00:00Z",
+                  "begin_time_utc": 1796475600.0,
+                  "end_date_at": "2026-12-05T06:00:00Z",
+                  "end_date_utc": 1796450400.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-06T04:00:00Z",
+                  "end_time_utc": 1796529600.0
+                }
+              ],
+              "date_at": "2026-12-05T06:00:00Z",
+              "date_utc": 1796450400.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-06",
+              "day_name": "Sunday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-06",
+                  "end_time": "22:00:00",
+                  "begin_time_at": "2026-12-06T13:00:00Z",
+                  "begin_time_utc": 1796562000.0,
+                  "end_date_at": "2026-12-06T06:00:00Z",
+                  "end_date_utc": 1796536800.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-07T04:00:00Z",
+                  "end_time_utc": 1796616000.0
+                }
+              ],
+              "date_at": "2026-12-06T06:00:00Z",
+              "date_utc": 1796536800.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-07",
+              "day_name": "Monday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-07",
+                  "end_time": "22:00:00",
+                  "begin_time_at": "2026-12-07T13:00:00Z",
+                  "begin_time_utc": 1796648400.0,
+                  "end_date_at": "2026-12-07T06:00:00Z",
+                  "end_date_utc": 1796623200.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-08T04:00:00Z",
+                  "end_time_utc": 1796702400.0
+                }
+              ],
+              "date_at": "2026-12-07T06:00:00Z",
+              "date_utc": 1796623200.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-08",
+              "day_name": "Tuesday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-08",
+                  "end_time": "22:00:00",
+                  "begin_time_at": "2026-12-08T13:00:00Z",
+                  "begin_time_utc": 1796734800.0,
+                  "end_date_at": "2026-12-08T06:00:00Z",
+                  "end_date_utc": 1796709600.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-09T04:00:00Z",
+                  "end_time_utc": 1796788800.0
+                }
+              ],
+              "date_at": "2026-12-08T06:00:00Z",
+              "date_utc": 1796709600.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-09",
+              "day_name": "Wednesday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-09",
+                  "end_time": "22:00:00",
+                  "begin_time_at": "2026-12-09T13:00:00Z",
+                  "begin_time_utc": 1796821200.0,
+                  "end_date_at": "2026-12-09T06:00:00Z",
+                  "end_date_utc": 1796796000.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-10T04:00:00Z",
+                  "end_time_utc": 1796875200.0
+                }
+              ],
+              "date_at": "2026-12-09T06:00:00Z",
+              "date_utc": 1796796000.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-10",
+              "day_name": "Thursday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-10",
+                  "end_time": "22:00:00",
+                  "begin_time_at": "2026-12-10T13:00:00Z",
+                  "begin_time_utc": 1796907600.0,
+                  "end_date_at": "2026-12-10T06:00:00Z",
+                  "end_date_utc": 1796882400.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-11T04:00:00Z",
+                  "end_time_utc": 1796961600.0
+                }
+              ],
+              "date_at": "2026-12-10T06:00:00Z",
+              "date_utc": 1796882400.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-11",
+              "day_name": "Friday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-11",
+                  "end_time": "22:00:00",
+                  "begin_time_at": "2026-12-11T13:00:00Z",
+                  "begin_time_utc": 1796994000.0,
+                  "end_date_at": "2026-12-11T06:00:00Z",
+                  "end_date_utc": 1796968800.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-12T04:00:00Z",
+                  "end_time_utc": 1797048000.0
+                }
+              ],
+              "date_at": "2026-12-11T06:00:00Z",
+              "date_utc": 1796968800.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-12",
+              "day_name": "Saturday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-12",
+                  "end_time": "22:00:00",
+                  "begin_time_at": "2026-12-12T13:00:00Z",
+                  "begin_time_utc": 1797080400.0,
+                  "end_date_at": "2026-12-12T06:00:00Z",
+                  "end_date_utc": 1797055200.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-13T04:00:00Z",
+                  "end_time_utc": 1797134400.0
+                }
+              ],
+              "date_at": "2026-12-12T06:00:00Z",
+              "date_utc": 1797055200.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-13",
+              "day_name": "Sunday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-13",
+                  "end_time": "22:00:00",
+                  "begin_time_at": "2026-12-13T13:00:00Z",
+                  "begin_time_utc": 1797166800.0,
+                  "end_date_at": "2026-12-13T06:00:00Z",
+                  "end_date_utc": 1797141600.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-14T04:00:00Z",
+                  "end_time_utc": 1797220800.0
+                }
+              ],
+              "date_at": "2026-12-13T06:00:00Z",
+              "date_utc": 1797141600.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-14",
+              "day_name": "Monday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-14",
+                  "end_time": "22:00:00",
+                  "begin_time_at": "2026-12-14T13:00:00Z",
+                  "begin_time_utc": 1797253200.0,
+                  "end_date_at": "2026-12-14T06:00:00Z",
+                  "end_date_utc": 1797228000.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-15T04:00:00Z",
+                  "end_time_utc": 1797307200.0
+                }
+              ],
+              "date_at": "2026-12-14T06:00:00Z",
+              "date_utc": 1797228000.0,
+              "date_precision": "day"
+            }
+          ]
+        }
+      },
+      "timezone": {
+        "iso_time_zone_code": "America/Chicago",
+        "time_zone_code": "CST",
+        "time_zone_utc_offset_name": "UTC-06"
+      },
+      "services": [],
+      "raw": {
+        "status": "Open",
+        "store_id": "1095",
+        "is_test_location": false,
+        "location_name": "Minneapolis NE",
+        "distance": 3.64,
+        "main_voice_phone_number": "612-781-7033",
+        "mailing_address": {
+          "address_line1": "1650 New Brighton Blvd",
+          "city": "Minneapolis",
+          "country_code": "US",
+          "region": "MN",
+          "state": "Minnesota",
+          "postal_code": "55413-1643"
+        },
+        "geographic_specifications": {
+          "iso_time_zone_code": "America/Chicago",
+          "time_zone_code": "CST",
+          "time_zone_utc_offset_name": "UTC-06"
+        },
+        "rolling_operating_hours": {
+          "main_hours": {
+            "days": [
+              {
+                "is_open": true,
+                "date": "2026-12-01",
+                "day_name": "Tuesday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-01",
+                    "end_time": "22:00:00",
+                    "begin_time_at": "2026-12-01T13:00:00Z",
+                    "begin_time_utc": 1796130000.0,
+                    "end_date_at": "2026-12-01T06:00:00Z",
+                    "end_date_utc": 1796104800.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-02T04:00:00Z",
+                    "end_time_utc": 1796184000.0
+                  }
+                ],
+                "date_at": "2026-12-01T06:00:00Z",
+                "date_utc": 1796104800.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-02",
+                "day_name": "Wednesday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-02",
+                    "end_time": "22:00:00",
+                    "begin_time_at": "2026-12-02T13:00:00Z",
+                    "begin_time_utc": 1796216400.0,
+                    "end_date_at": "2026-12-02T06:00:00Z",
+                    "end_date_utc": 1796191200.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-03T04:00:00Z",
+                    "end_time_utc": 1796270400.0
+                  }
+                ],
+                "date_at": "2026-12-02T06:00:00Z",
+                "date_utc": 1796191200.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-03",
+                "day_name": "Thursday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-03",
+                    "end_time": "22:00:00",
+                    "begin_time_at": "2026-12-03T13:00:00Z",
+                    "begin_time_utc": 1796302800.0,
+                    "end_date_at": "2026-12-03T06:00:00Z",
+                    "end_date_utc": 1796277600.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-04T04:00:00Z",
+                    "end_time_utc": 1796356800.0
+                  }
+                ],
+                "date_at": "2026-12-03T06:00:00Z",
+                "date_utc": 1796277600.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-04",
+                "day_name": "Friday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-04",
+                    "end_time": "22:00:00",
+                    "begin_time_at": "2026-12-04T13:00:00Z",
+                    "begin_time_utc": 1796389200.0,
+                    "end_date_at": "2026-12-04T06:00:00Z",
+                    "end_date_utc": 1796364000.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-05T04:00:00Z",
+                    "end_time_utc": 1796443200.0
+                  }
+                ],
+                "date_at": "2026-12-04T06:00:00Z",
+                "date_utc": 1796364000.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-05",
+                "day_name": "Saturday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-05",
+                    "end_time": "22:00:00",
+                    "begin_time_at": "2026-12-05T13:00:00Z",
+                    "begin_time_utc": 1796475600.0,
+                    "end_date_at": "2026-12-05T06:00:00Z",
+                    "end_date_utc": 1796450400.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-06T04:00:00Z",
+                    "end_time_utc": 1796529600.0
+                  }
+                ],
+                "date_at": "2026-12-05T06:00:00Z",
+                "date_utc": 1796450400.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-06",
+                "day_name": "Sunday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-06",
+                    "end_time": "22:00:00",
+                    "begin_time_at": "2026-12-06T13:00:00Z",
+                    "begin_time_utc": 1796562000.0,
+                    "end_date_at": "2026-12-06T06:00:00Z",
+                    "end_date_utc": 1796536800.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-07T04:00:00Z",
+                    "end_time_utc": 1796616000.0
+                  }
+                ],
+                "date_at": "2026-12-06T06:00:00Z",
+                "date_utc": 1796536800.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-07",
+                "day_name": "Monday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-07",
+                    "end_time": "22:00:00",
+                    "begin_time_at": "2026-12-07T13:00:00Z",
+                    "begin_time_utc": 1796648400.0,
+                    "end_date_at": "2026-12-07T06:00:00Z",
+                    "end_date_utc": 1796623200.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-08T04:00:00Z",
+                    "end_time_utc": 1796702400.0
+                  }
+                ],
+                "date_at": "2026-12-07T06:00:00Z",
+                "date_utc": 1796623200.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-08",
+                "day_name": "Tuesday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-08",
+                    "end_time": "22:00:00",
+                    "begin_time_at": "2026-12-08T13:00:00Z",
+                    "begin_time_utc": 1796734800.0,
+                    "end_date_at": "2026-12-08T06:00:00Z",
+                    "end_date_utc": 1796709600.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-09T04:00:00Z",
+                    "end_time_utc": 1796788800.0
+                  }
+                ],
+                "date_at": "2026-12-08T06:00:00Z",
+                "date_utc": 1796709600.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-09",
+                "day_name": "Wednesday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-09",
+                    "end_time": "22:00:00",
+                    "begin_time_at": "2026-12-09T13:00:00Z",
+                    "begin_time_utc": 1796821200.0,
+                    "end_date_at": "2026-12-09T06:00:00Z",
+                    "end_date_utc": 1796796000.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-10T04:00:00Z",
+                    "end_time_utc": 1796875200.0
+                  }
+                ],
+                "date_at": "2026-12-09T06:00:00Z",
+                "date_utc": 1796796000.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-10",
+                "day_name": "Thursday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-10",
+                    "end_time": "22:00:00",
+                    "begin_time_at": "2026-12-10T13:00:00Z",
+                    "begin_time_utc": 1796907600.0,
+                    "end_date_at": "2026-12-10T06:00:00Z",
+                    "end_date_utc": 1796882400.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-11T04:00:00Z",
+                    "end_time_utc": 1796961600.0
+                  }
+                ],
+                "date_at": "2026-12-10T06:00:00Z",
+                "date_utc": 1796882400.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-11",
+                "day_name": "Friday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-11",
+                    "end_time": "22:00:00",
+                    "begin_time_at": "2026-12-11T13:00:00Z",
+                    "begin_time_utc": 1796994000.0,
+                    "end_date_at": "2026-12-11T06:00:00Z",
+                    "end_date_utc": 1796968800.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-12T04:00:00Z",
+                    "end_time_utc": 1797048000.0
+                  }
+                ],
+                "date_at": "2026-12-11T06:00:00Z",
+                "date_utc": 1796968800.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-12",
+                "day_name": "Saturday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-12",
+                    "end_time": "22:00:00",
+                    "begin_time_at": "2026-12-12T13:00:00Z",
+                    "begin_time_utc": 1797080400.0,
+                    "end_date_at": "2026-12-12T06:00:00Z",
+                    "end_date_utc": 1797055200.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-13T04:00:00Z",
+                    "end_time_utc": 1797134400.0
+                  }
+                ],
+                "date_at": "2026-12-12T06:00:00Z",
+                "date_utc": 1797055200.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-13",
+                "day_name": "Sunday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-13",
+                    "end_time": "22:00:00",
+                    "begin_time_at": "2026-12-13T13:00:00Z",
+                    "begin_time_utc": 1797166800.0,
+                    "end_date_at": "2026-12-13T06:00:00Z",
+                    "end_date_utc": 1797141600.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-14T04:00:00Z",
+                    "end_time_utc": 1797220800.0
+                  }
+                ],
+                "date_at": "2026-12-13T06:00:00Z",
+                "date_utc": 1797141600.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-14",
+                "day_name": "Monday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-14",
+                    "end_time": "22:00:00",
+                    "begin_time_at": "2026-12-14T13:00:00Z",
+                    "begin_time_utc": 1797253200.0,
+                    "end_date_at": "2026-12-14T06:00:00Z",
+                    "end_date_utc": 1797228000.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-15T04:00:00Z",
+                    "end_time_utc": 1797307200.0
+                  }
+                ],
+                "date_at": "2026-12-14T06:00:00Z",
+                "date_utc": 1797228000.0,
+                "date_precision": "day"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "store_id": "260",
+      "name": "St Louis Park Hwy 100",
+      "status": "Open",
+      "distance": 3.77,
+      "phone": "952-926-8855",
+      "address": {
+        "address_line1": "3601 Highway 100 S",
+        "city": "Minneapolis",
+        "country_code": "US",
+        "region": "MN",
+        "state": "Minnesota",
+        "postal_code": "55416-2500"
+      },
+      "hours": {
+        "main_hours": {
+          "days": [
+            {
+              "is_open": true,
+              "date": "2026-12-01",
+              "day_name": "Tuesday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-01",
+                  "end_time": "23:59:59",
+                  "begin_time_at": "2026-12-01T13:00:00Z",
+                  "begin_time_utc": 1796130000.0,
+                  "end_date_at": "2026-12-01T06:00:00Z",
+                  "end_date_utc": 1796104800.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-02T05:59:59Z",
+                  "end_time_utc": 1796191199.0
+                }
+              ],
+              "date_at": "2026-12-01T06:00:00Z",
+              "date_utc": 1796104800.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-02",
+              "day_name": "Wednesday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-02",
+                  "end_time": "23:59:59",
+                  "begin_time_at": "2026-12-02T13:00:00Z",
+                  "begin_time_utc": 1796216400.0,
+                  "end_date_at": "2026-12-02T06:00:00Z",
+                  "end_date_utc": 1796191200.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-03T05:59:59Z",
+                  "end_time_utc": 1796277599.0
+                }
+              ],
+              "date_at": "2026-12-02T06:00:00Z",
+              "date_utc": 1796191200.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-03",
+              "day_name": "Thursday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-03",
+                  "end_time": "23:59:59",
+                  "begin_time_at": "2026-12-03T13:00:00Z",
+                  "begin_time_utc": 1796302800.0,
+                  "end_date_at": "2026-12-03T06:00:00Z",
+                  "end_date_utc": 1796277600.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-04T05:59:59Z",
+                  "end_time_utc": 1796363999.0
+                }
+              ],
+              "date_at": "2026-12-03T06:00:00Z",
+              "date_utc": 1796277600.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-04",
+              "day_name": "Friday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-04",
+                  "end_time": "23:59:59",
+                  "begin_time_at": "2026-12-04T13:00:00Z",
+                  "begin_time_utc": 1796389200.0,
+                  "end_date_at": "2026-12-04T06:00:00Z",
+                  "end_date_utc": 1796364000.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-05T05:59:59Z",
+                  "end_time_utc": 1796450399.0
+                }
+              ],
+              "date_at": "2026-12-04T06:00:00Z",
+              "date_utc": 1796364000.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-05",
+              "day_name": "Saturday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-05",
+                  "end_time": "23:59:59",
+                  "begin_time_at": "2026-12-05T13:00:00Z",
+                  "begin_time_utc": 1796475600.0,
+                  "end_date_at": "2026-12-05T06:00:00Z",
+                  "end_date_utc": 1796450400.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-06T05:59:59Z",
+                  "end_time_utc": 1796536799.0
+                }
+              ],
+              "date_at": "2026-12-05T06:00:00Z",
+              "date_utc": 1796450400.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-06",
+              "day_name": "Sunday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-06",
+                  "end_time": "23:59:59",
+                  "begin_time_at": "2026-12-06T13:00:00Z",
+                  "begin_time_utc": 1796562000.0,
+                  "end_date_at": "2026-12-06T06:00:00Z",
+                  "end_date_utc": 1796536800.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-07T05:59:59Z",
+                  "end_time_utc": 1796623199.0
+                }
+              ],
+              "date_at": "2026-12-06T06:00:00Z",
+              "date_utc": 1796536800.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-07",
+              "day_name": "Monday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-07",
+                  "end_time": "23:59:59",
+                  "begin_time_at": "2026-12-07T13:00:00Z",
+                  "begin_time_utc": 1796648400.0,
+                  "end_date_at": "2026-12-07T06:00:00Z",
+                  "end_date_utc": 1796623200.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-08T05:59:59Z",
+                  "end_time_utc": 1796709599.0
+                }
+              ],
+              "date_at": "2026-12-07T06:00:00Z",
+              "date_utc": 1796623200.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-08",
+              "day_name": "Tuesday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-08",
+                  "end_time": "23:59:59",
+                  "begin_time_at": "2026-12-08T13:00:00Z",
+                  "begin_time_utc": 1796734800.0,
+                  "end_date_at": "2026-12-08T06:00:00Z",
+                  "end_date_utc": 1796709600.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-09T05:59:59Z",
+                  "end_time_utc": 1796795999.0
+                }
+              ],
+              "date_at": "2026-12-08T06:00:00Z",
+              "date_utc": 1796709600.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-09",
+              "day_name": "Wednesday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-09",
+                  "end_time": "23:59:59",
+                  "begin_time_at": "2026-12-09T13:00:00Z",
+                  "begin_time_utc": 1796821200.0,
+                  "end_date_at": "2026-12-09T06:00:00Z",
+                  "end_date_utc": 1796796000.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-10T05:59:59Z",
+                  "end_time_utc": 1796882399.0
+                }
+              ],
+              "date_at": "2026-12-09T06:00:00Z",
+              "date_utc": 1796796000.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-10",
+              "day_name": "Thursday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-10",
+                  "end_time": "23:59:59",
+                  "begin_time_at": "2026-12-10T13:00:00Z",
+                  "begin_time_utc": 1796907600.0,
+                  "end_date_at": "2026-12-10T06:00:00Z",
+                  "end_date_utc": 1796882400.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-11T05:59:59Z",
+                  "end_time_utc": 1796968799.0
+                }
+              ],
+              "date_at": "2026-12-10T06:00:00Z",
+              "date_utc": 1796882400.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-11",
+              "day_name": "Friday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-11",
+                  "end_time": "23:59:59",
+                  "begin_time_at": "2026-12-11T13:00:00Z",
+                  "begin_time_utc": 1796994000.0,
+                  "end_date_at": "2026-12-11T06:00:00Z",
+                  "end_date_utc": 1796968800.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-12T05:59:59Z",
+                  "end_time_utc": 1797055199.0
+                }
+              ],
+              "date_at": "2026-12-11T06:00:00Z",
+              "date_utc": 1796968800.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-12",
+              "day_name": "Saturday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-12",
+                  "end_time": "23:59:59",
+                  "begin_time_at": "2026-12-12T13:00:00Z",
+                  "begin_time_utc": 1797080400.0,
+                  "end_date_at": "2026-12-12T06:00:00Z",
+                  "end_date_utc": 1797055200.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-13T05:59:59Z",
+                  "end_time_utc": 1797141599.0
+                }
+              ],
+              "date_at": "2026-12-12T06:00:00Z",
+              "date_utc": 1797055200.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-13",
+              "day_name": "Sunday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-13",
+                  "end_time": "23:59:59",
+                  "begin_time_at": "2026-12-13T13:00:00Z",
+                  "begin_time_utc": 1797166800.0,
+                  "end_date_at": "2026-12-13T06:00:00Z",
+                  "end_date_utc": 1797141600.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-14T05:59:59Z",
+                  "end_time_utc": 1797227999.0
+                }
+              ],
+              "date_at": "2026-12-13T06:00:00Z",
+              "date_utc": 1797141600.0,
+              "date_precision": "day"
+            },
+            {
+              "is_open": true,
+              "date": "2026-12-14",
+              "day_name": "Monday",
+              "hours": [
+                {
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-14",
+                  "end_time": "23:59:59",
+                  "begin_time_at": "2026-12-14T13:00:00Z",
+                  "begin_time_utc": 1797253200.0,
+                  "end_date_at": "2026-12-14T06:00:00Z",
+                  "end_date_utc": 1797228000.0,
+                  "end_date_precision": "day",
+                  "end_time_at": "2026-12-15T05:59:59Z",
+                  "end_time_utc": 1797314399.0
+                }
+              ],
+              "date_at": "2026-12-14T06:00:00Z",
+              "date_utc": 1797228000.0,
+              "date_precision": "day"
+            }
+          ]
+        }
+      },
+      "timezone": {
+        "iso_time_zone_code": "America/Chicago",
+        "time_zone_code": "CST",
+        "time_zone_utc_offset_name": "UTC-06"
+      },
+      "services": [],
+      "raw": {
+        "status": "Open",
+        "store_id": "260",
+        "is_test_location": false,
+        "location_name": "St Louis Park Hwy 100",
+        "distance": 3.77,
+        "main_voice_phone_number": "952-926-8855",
+        "mailing_address": {
+          "address_line1": "3601 Highway 100 S",
+          "city": "Minneapolis",
+          "country_code": "US",
+          "region": "MN",
+          "state": "Minnesota",
+          "postal_code": "55416-2500"
+        },
+        "geographic_specifications": {
+          "iso_time_zone_code": "America/Chicago",
+          "time_zone_code": "CST",
+          "time_zone_utc_offset_name": "UTC-06"
+        },
+        "rolling_operating_hours": {
+          "main_hours": {
+            "days": [
+              {
+                "is_open": true,
+                "date": "2026-12-01",
+                "day_name": "Tuesday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-01",
+                    "end_time": "23:59:59",
+                    "begin_time_at": "2026-12-01T13:00:00Z",
+                    "begin_time_utc": 1796130000.0,
+                    "end_date_at": "2026-12-01T06:00:00Z",
+                    "end_date_utc": 1796104800.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-02T05:59:59Z",
+                    "end_time_utc": 1796191199.0
+                  }
+                ],
+                "date_at": "2026-12-01T06:00:00Z",
+                "date_utc": 1796104800.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-02",
+                "day_name": "Wednesday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-02",
+                    "end_time": "23:59:59",
+                    "begin_time_at": "2026-12-02T13:00:00Z",
+                    "begin_time_utc": 1796216400.0,
+                    "end_date_at": "2026-12-02T06:00:00Z",
+                    "end_date_utc": 1796191200.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-03T05:59:59Z",
+                    "end_time_utc": 1796277599.0
+                  }
+                ],
+                "date_at": "2026-12-02T06:00:00Z",
+                "date_utc": 1796191200.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-03",
+                "day_name": "Thursday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-03",
+                    "end_time": "23:59:59",
+                    "begin_time_at": "2026-12-03T13:00:00Z",
+                    "begin_time_utc": 1796302800.0,
+                    "end_date_at": "2026-12-03T06:00:00Z",
+                    "end_date_utc": 1796277600.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-04T05:59:59Z",
+                    "end_time_utc": 1796363999.0
+                  }
+                ],
+                "date_at": "2026-12-03T06:00:00Z",
+                "date_utc": 1796277600.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-04",
+                "day_name": "Friday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-04",
+                    "end_time": "23:59:59",
+                    "begin_time_at": "2026-12-04T13:00:00Z",
+                    "begin_time_utc": 1796389200.0,
+                    "end_date_at": "2026-12-04T06:00:00Z",
+                    "end_date_utc": 1796364000.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-05T05:59:59Z",
+                    "end_time_utc": 1796450399.0
+                  }
+                ],
+                "date_at": "2026-12-04T06:00:00Z",
+                "date_utc": 1796364000.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-05",
+                "day_name": "Saturday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-05",
+                    "end_time": "23:59:59",
+                    "begin_time_at": "2026-12-05T13:00:00Z",
+                    "begin_time_utc": 1796475600.0,
+                    "end_date_at": "2026-12-05T06:00:00Z",
+                    "end_date_utc": 1796450400.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-06T05:59:59Z",
+                    "end_time_utc": 1796536799.0
+                  }
+                ],
+                "date_at": "2026-12-05T06:00:00Z",
+                "date_utc": 1796450400.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-06",
+                "day_name": "Sunday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-06",
+                    "end_time": "23:59:59",
+                    "begin_time_at": "2026-12-06T13:00:00Z",
+                    "begin_time_utc": 1796562000.0,
+                    "end_date_at": "2026-12-06T06:00:00Z",
+                    "end_date_utc": 1796536800.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-07T05:59:59Z",
+                    "end_time_utc": 1796623199.0
+                  }
+                ],
+                "date_at": "2026-12-06T06:00:00Z",
+                "date_utc": 1796536800.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-07",
+                "day_name": "Monday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-07",
+                    "end_time": "23:59:59",
+                    "begin_time_at": "2026-12-07T13:00:00Z",
+                    "begin_time_utc": 1796648400.0,
+                    "end_date_at": "2026-12-07T06:00:00Z",
+                    "end_date_utc": 1796623200.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-08T05:59:59Z",
+                    "end_time_utc": 1796709599.0
+                  }
+                ],
+                "date_at": "2026-12-07T06:00:00Z",
+                "date_utc": 1796623200.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-08",
+                "day_name": "Tuesday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-08",
+                    "end_time": "23:59:59",
+                    "begin_time_at": "2026-12-08T13:00:00Z",
+                    "begin_time_utc": 1796734800.0,
+                    "end_date_at": "2026-12-08T06:00:00Z",
+                    "end_date_utc": 1796709600.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-09T05:59:59Z",
+                    "end_time_utc": 1796795999.0
+                  }
+                ],
+                "date_at": "2026-12-08T06:00:00Z",
+                "date_utc": 1796709600.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-09",
+                "day_name": "Wednesday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-09",
+                    "end_time": "23:59:59",
+                    "begin_time_at": "2026-12-09T13:00:00Z",
+                    "begin_time_utc": 1796821200.0,
+                    "end_date_at": "2026-12-09T06:00:00Z",
+                    "end_date_utc": 1796796000.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-10T05:59:59Z",
+                    "end_time_utc": 1796882399.0
+                  }
+                ],
+                "date_at": "2026-12-09T06:00:00Z",
+                "date_utc": 1796796000.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-10",
+                "day_name": "Thursday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-10",
+                    "end_time": "23:59:59",
+                    "begin_time_at": "2026-12-10T13:00:00Z",
+                    "begin_time_utc": 1796907600.0,
+                    "end_date_at": "2026-12-10T06:00:00Z",
+                    "end_date_utc": 1796882400.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-11T05:59:59Z",
+                    "end_time_utc": 1796968799.0
+                  }
+                ],
+                "date_at": "2026-12-10T06:00:00Z",
+                "date_utc": 1796882400.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-11",
+                "day_name": "Friday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-11",
+                    "end_time": "23:59:59",
+                    "begin_time_at": "2026-12-11T13:00:00Z",
+                    "begin_time_utc": 1796994000.0,
+                    "end_date_at": "2026-12-11T06:00:00Z",
+                    "end_date_utc": 1796968800.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-12T05:59:59Z",
+                    "end_time_utc": 1797055199.0
+                  }
+                ],
+                "date_at": "2026-12-11T06:00:00Z",
+                "date_utc": 1796968800.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-12",
+                "day_name": "Saturday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-12",
+                    "end_time": "23:59:59",
+                    "begin_time_at": "2026-12-12T13:00:00Z",
+                    "begin_time_utc": 1797080400.0,
+                    "end_date_at": "2026-12-12T06:00:00Z",
+                    "end_date_utc": 1797055200.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-13T05:59:59Z",
+                    "end_time_utc": 1797141599.0
+                  }
+                ],
+                "date_at": "2026-12-12T06:00:00Z",
+                "date_utc": 1797055200.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-13",
+                "day_name": "Sunday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-13",
+                    "end_time": "23:59:59",
+                    "begin_time_at": "2026-12-13T13:00:00Z",
+                    "begin_time_utc": 1797166800.0,
+                    "end_date_at": "2026-12-13T06:00:00Z",
+                    "end_date_utc": 1797141600.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-14T05:59:59Z",
+                    "end_time_utc": 1797227999.0
+                  }
+                ],
+                "date_at": "2026-12-13T06:00:00Z",
+                "date_utc": 1797141600.0,
+                "date_precision": "day"
+              },
+              {
+                "is_open": true,
+                "date": "2026-12-14",
+                "day_name": "Monday",
+                "hours": [
+                  {
+                    "begin_time": "07:00:00",
+                    "end_date": "2026-12-14",
+                    "end_time": "23:59:59",
+                    "begin_time_at": "2026-12-14T13:00:00Z",
+                    "begin_time_utc": 1797253200.0,
+                    "end_date_at": "2026-12-14T06:00:00Z",
+                    "end_date_utc": 1797228000.0,
+                    "end_date_precision": "day",
+                    "end_time_at": "2026-12-15T05:59:59Z",
+                    "end_time_utc": 1797314399.0
+                  }
+                ],
+                "date_at": "2026-12-14T06:00:00Z",
+                "date_utc": 1797228000.0,
+                "date_precision": "day"
+              }
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "count": 5
+}

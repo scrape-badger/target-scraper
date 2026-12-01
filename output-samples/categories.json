@@ -1,0 +1,501 @@
+{
+  "related_categories": {
+    "category": {
+      "canonical_url": "/c/toys-games/-/N-5xtb0",
+      "name": "Toys & Games",
+      "category_id": "5xtb0",
+      "parent_category_id": "root",
+      "image_url": "https://target.scene7.com/is/image/Target/GUEST_fd0f2b07-c70d-429d-8400-46d36d2664dd",
+      "deep_link": "target://product/listing?idType=ENDECA&id=5xtb0&title=Toys+%26+Games",
+      "visibility": [
+        "WEB",
+        "APP"
+      ]
+    },
+    "children": [
+      {
+        "canonical_url": "/c/toy-deals/-/N-55fjf",
+        "name": "Toy Deals",
+        "category_id": "55fjf",
+        "parent_category_id": "4xw74",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_f37a234f-e44c-454c-953e-14ac73185edd",
+        "deep_link": "target://product/listing?idType=ENDECA&id=55fjf&title=Toy+Deals",
+        "visibility": [
+          "WEB",
+          "APP"
+        ]
+      },
+      {
+        "canonical_url": "/c/bullseye-s-top-toys/-/N-5cgh5",
+        "name": "Bullseye’s Top Toys",
+        "category_id": "5cgh5",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_cae229f0-db2b-470f-9cd9-c44e0fa5afa1",
+        "deep_link": "target://product/listing?idType=ENDECA&id=5cgh5&title=Bullseye%E2%80%99s+Top+Toys",
+        "visibility": [
+          "WEB",
+          "APP"
+        ]
+      },
+      {
+        "canonical_url": "/c/kids-summer-play/-/N-titm8",
+        "name": "Kids' Summer Play",
+        "category_id": "titm8",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_77653c83-7f0b-4c08-93bc-2ebe453c12c8",
+        "deep_link": "target://product/listing?idType=ENDECA&id=titm8&title=Kids%27+Summer+Play"
+      },
+      {
+        "canonical_url": "/c/toys-only-at-target/-/N-hdkve",
+        "name": "Toys Only at Target",
+        "category_id": "hdkve",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/toysonly-210819-1629408877880",
+        "deep_link": "target://product/listing?idType=ENDECA&id=hdkve&title=Toys+Only+at+Target",
+        "visibility": [
+          "WEB",
+          "APP"
+        ]
+      },
+      {
+        "canonical_url": "/c/toys-new-arrivals/-/N-4slqy",
+        "name": "Toys New Arrivals",
+        "category_id": "4slqy",
+        "parent_category_id": "o9rnh",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_c0cf930c-fcc5-4067-b017-cfbb54c2c8bf",
+        "deep_link": "target://product/listing?idType=ENDECA&id=4slqy&title=Toys+New+Arrivals",
+        "visibility": [
+          "WEB",
+          "APP"
+        ]
+      },
+      {
+        "canonical_url": "/c/collectible-surprise-toys-games/-/N-1j3un",
+        "name": "Blind Box Collectible Surprise Toys",
+        "category_id": "1j3un",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_eb79356a-0176-45fe-b973-02bc2c106e3c",
+        "deep_link": "target://product/listing?idType=ENDECA&id=1j3un&title=Blind+Box+Collectible+Surprise+Toys",
+        "visibility": [
+          "WEB",
+          "APP"
+        ]
+      },
+      {
+        "canonical_url": "/c/building-toys-games/-/N-5xt8r",
+        "name": "Building Toys",
+        "category_id": "5xt8r",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_509278dc-e0fb-4669-8182-06b516af49ab",
+        "deep_link": "target://product/listing?idType=ENDECA&id=5xt8r&title=Building+Toys",
+        "visibility": [
+          "WEB",
+          "APP"
+        ]
+      },
+      {
+        "canonical_url": "/c/character-shop-toys/-/N-55rj5",
+        "name": "Character Shop Toys",
+        "category_id": "55rj5",
+        "parent_category_id": "5oux8",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_d91e4159-4604-4f43-9494-661d5861aa61",
+        "deep_link": "target://product/listing?idType=ENDECA&id=55rj5&title=Character+Shop+Toys",
+        "visibility": [
+          "WEB"
+        ]
+      },
+      {
+        "canonical_url": "/c/dolls-dollhouses-toys-games/-/N-5xt90",
+        "name": "Dolls & Dollhouses",
+        "category_id": "5xt90",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_0eb5d7b8-69b3-4836-81c3-31a90a0f3f05",
+        "deep_link": "target://product/listing?idType=ENDECA&id=5xt90&title=Dolls+%26+Dollhouses",
+        "visibility": [
+          "WEB",
+          "APP"
+        ]
+      },
+      {
+        "canonical_url": "/c/dress-up-pretend-play-toys-games/-/N-5xt99",
+        "name": "Dress Up & Pretend Play",
+        "category_id": "5xt99",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_9a643151-3f48-4283-895d-dd670cff268c",
+        "deep_link": "target://product/listing?idType=ENDECA&id=5xt99&title=Dress+Up+%26+Pretend+Play",
+        "visibility": [
+          "WEB",
+          "APP"
+        ]
+      },
+      {
+        "canonical_url": "/c/educational-toys-games/-/N-5xta7",
+        "name": "Educational Toys",
+        "category_id": "5xta7",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_50b4bad7-d4a3-43d1-af5f-9e0cd603954a",
+        "deep_link": "target://product/listing?idType=ENDECA&id=5xta7&title=Educational+Toys",
+        "visibility": [
+          "WEB",
+          "APP"
+        ]
+      },
+      {
+        "canonical_url": "/c/games-toys/-/N-5xt9i",
+        "name": "Games",
+        "category_id": "5xt9i",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_a2dafc79-a02e-43b8-be3d-8d2991901c12",
+        "deep_link": "target://product/listing?idType=ENDECA&id=5xt9i&title=Games",
+        "visibility": [
+          "WEB",
+          "APP"
+        ]
+      },
+      {
+        "canonical_url": "/c/kids-crafts-toys-games/-/N-5xt8k",
+        "name": "Kids’ Crafts",
+        "category_id": "5xt8k",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_ca57a5da-012f-45e5-bea6-28d9658c9fc8",
+        "deep_link": "target://product/listing?idType=ENDECA&id=5xt8k&title=Kids%E2%80%99+Crafts",
+        "visibility": [
+          "WEB",
+          "APP"
+        ]
+      },
+      {
+        "canonical_url": "/c/outdoor-toys/-/N-5xtai",
+        "name": "Outdoor Toys",
+        "category_id": "5xtai",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_a16cf85e-e542-42ac-8d28-ab2eb0091336",
+        "deep_link": "target://product/listing?idType=ENDECA&id=5xtai&title=Outdoor+Toys",
+        "visibility": [
+          "WEB",
+          "APP"
+        ]
+      },
+      {
+        "canonical_url": "/c/riding-toys-games/-/N-5xtap",
+        "name": "Riding Toys",
+        "category_id": "5xtap",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_202cfb93-a44e-485c-b618-248b143dca07",
+        "deep_link": "target://product/listing?idType=ENDECA&id=5xtap&title=Riding+Toys",
+        "visibility": [
+          "WEB",
+          "APP"
+        ]
+      },
+      {
+        "canonical_url": "/c/toy-figures-toys-games/-/N-5xt88",
+        "name": "Toy Figures",
+        "category_id": "5xt88",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_dce9a408-7277-4119-b959-578a46b91771",
+        "deep_link": "target://product/listing?idType=ENDECA&id=5xt88&title=Toy+Figures",
+        "visibility": [
+          "WEB",
+          "APP"
+        ]
+      },
+      {
+        "canonical_url": "/c/toys-under-20/-/N-mvpyl",
+        "name": "Toys Under $20",
+        "category_id": "mvpyl",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_f6042018-c675-40d8-b3ef-45caed3deafd",
+        "deep_link": "target://product/listing?idType=ENDECA&id=mvpyl&title=Toys+Under+%2420"
+      },
+      {
+        "canonical_url": "/c/trading-cards-toys-games/-/N-27p31",
+        "name": "Trading Cards",
+        "category_id": "27p31",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_b75a1a9a-5779-4c49-b4c1-d4bd2e197c51",
+        "deep_link": "target://product/listing?idType=ENDECA&id=27p31&title=Trading+Cards",
+        "visibility": [
+          "WEB",
+          "APP"
+        ]
+      },
+      {
+        "canonical_url": "/c/water-toys-games/-/N-5xta8",
+        "name": "Water Toys",
+        "category_id": "5xta8",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/TargetDev/GUEST_3b84218c-1e2b-40e4-9dcb-a503129f5d0f",
+        "deep_link": "target://product/listing?idType=ENDECA&id=5xta8&title=Water+Toys",
+        "visibility": [
+          "WEB",
+          "APP"
+        ]
+      },
+      {
+        "canonical_url": "/c/active-play-toys-games/-/N-557kl",
+        "name": "Active Play Toys",
+        "category_id": "557kl",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_235b6303-9706-49c4-90bc-82307145eac2",
+        "deep_link": "target://product/listing?idType=ENDECA&id=557kl&title=Active+Play+Toys",
+        "visibility": [
+          "WEB",
+          "APP"
+        ]
+      },
+      {
+        "canonical_url": "/c/animals-nature/-/N-5r385",
+        "name": "Animals & Nature",
+        "category_id": "5r385",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_480008a4-4a5f-4dd3-a63b-564eb4991c72",
+        "deep_link": "target://product/listing?idType=ENDECA&id=5r385&title=Animals+%26+Nature"
+      },
+      {
+        "canonical_url": "/c/fidget-toys-games/-/N-9w5wg",
+        "name": "Fidget Toys",
+        "category_id": "9w5wg",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/fidget-210819-1629409591133",
+        "deep_link": "target://product/listing?idType=ENDECA&id=9w5wg&title=Fidget+Toys",
+        "visibility": [
+          "WEB",
+          "APP"
+        ]
+      },
+      {
+        "canonical_url": "/c/jumbo-toys-playsets/-/N-ccrtg",
+        "name": "Jumbo Toys & Playsets",
+        "category_id": "ccrtg",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_0e5af291-d3ed-4c88-9580-24d1efc959ad",
+        "deep_link": "target://product/listing?idType=ENDECA&id=ccrtg&title=Jumbo+Toys+%26+Playsets"
+      },
+      {
+        "canonical_url": "/c/kids-toy-boxes-bins-baskets-storage-home-decor/-/N-iypkk",
+        "name": "Kids’ Toy Boxes, Bins & Baskets",
+        "category_id": "iypkk",
+        "parent_category_id": "5xtwq",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_8fa16eeb-e8b0-4672-9a26-b5926af2a0a3",
+        "deep_link": "target://product/listing?idType=ENDECA&id=iypkk&title=Kids%E2%80%99+Toy+Boxes%2C+Bins+%26+Baskets",
+        "visibility": [
+          "WEB",
+          "APP"
+        ]
+      },
+      {
+        "canonical_url": "/c/novelty-gag-toys-games/-/N-hjp2x",
+        "name": "Novelty & Gag Toys",
+        "category_id": "hjp2x",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_57b975eb-28f6-4ba3-bdc7-194217cf6798",
+        "deep_link": "target://product/listing?idType=ENDECA&id=hjp2x&title=Novelty+%26+Gag+Toys",
+        "visibility": [
+          "WEB",
+          "APP"
+        ]
+      },
+      {
+        "canonical_url": "/c/play-vehicles-remote-control-toys-games/-/N-5xtaz",
+        "name": "Play Vehicles & Remote Control",
+        "category_id": "5xtaz",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_8640731c-155c-4fa6-96c1-e8c14d587afe",
+        "deep_link": "target://product/listing?idType=ENDECA&id=5xtaz&title=Play+Vehicles+%26+Remote+Control",
+        "visibility": [
+          "WEB",
+          "APP"
+        ]
+      },
+      {
+        "canonical_url": "/c/playground-play-sets-toys-games/-/N-yoi5b",
+        "name": "Playground & Play Sets",
+        "category_id": "yoi5b",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_6acf6db5-1331-4e52-bcf7-7e6fcf8d4278",
+        "deep_link": "target://product/listing?idType=ENDECA&id=yoi5b&title=Playground+%26+Play+Sets",
+        "visibility": [
+          "WEB",
+          "APP"
+        ]
+      },
+      {
+        "canonical_url": "/c/plush-attribution-tests/-/N-a275k",
+        "name": "Plush - Attribution Tests",
+        "category_id": "a275k",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_6880407e-dcdc-45c7-b6c3-808f1f5a095c",
+        "deep_link": "target://product/listing?idType=ENDECA&id=a275k&title=Plush+-+Attribution+Tests"
+      },
+      {
+        "canonical_url": "/c/puzzles-toys-games/-/N-5xt9b",
+        "name": "Puzzles",
+        "category_id": "5xt9b",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_d1557f80-ad48-4173-8e2c-c6247dd18eb9",
+        "deep_link": "target://product/listing?idType=ENDECA&id=5xt9b&title=Puzzles",
+        "visibility": [
+          "WEB",
+          "APP"
+        ]
+      },
+      {
+        "canonical_url": "/c/robots-toys-games/-/N-5xt9j",
+        "name": "Robots",
+        "category_id": "5xt9j",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/4-QUIVER-190916-1568607606587",
+        "deep_link": "target://product/listing?idType=ENDECA&id=5xt9j&title=Robots",
+        "visibility": [
+          "WEB",
+          "APP"
+        ]
+      },
+      {
+        "canonical_url": "/c/sandboxes-sand-toys-games/-/N-7yclm",
+        "name": "Sandboxes & Sand Toys",
+        "category_id": "7yclm",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_bd6e685c-bef1-4c14-9305-23923642b015",
+        "deep_link": "target://product/listing?idType=ENDECA&id=7yclm&title=Sandboxes+%26+Sand+Toys",
+        "visibility": [
+          "WEB",
+          "APP"
+        ]
+      },
+      {
+        "canonical_url": "/c/stuffed-animals-toys-games/-/N-5xtat",
+        "name": "Stuffed Animals",
+        "category_id": "5xtat",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_f860ce80-cb5e-45c2-bc33-e2033059a550",
+        "deep_link": "target://product/listing?idType=ENDECA&id=5xtat&title=Stuffed+Animals",
+        "visibility": [
+          "WEB",
+          "APP"
+        ]
+      },
+      {
+        "canonical_url": "/c/collectors-toys/-/N-54vro",
+        "name": "The Collector’s Spot",
+        "category_id": "54vro",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_8e37c526-d435-4697-977f-ee88896990ed",
+        "deep_link": "target://product/listing?idType=ENDECA&id=54vro&title=The+Collector%E2%80%99s+Spot",
+        "visibility": [
+          "WEB",
+          "APP"
+        ]
+      },
+      {
+        "canonical_url": "/c/toddler-toys/-/N-vh80q",
+        "name": "Toddler Toys",
+        "category_id": "vh80q",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_d4b1d2d3-5cc6-4ce4-9441-5ddd503ca0d7",
+        "deep_link": "target://product/listing?idType=ENDECA&id=vh80q&title=Toddler+Toys"
+      },
+      {
+        "canonical_url": "/c/toys-for-boys/-/N-qk2n3",
+        "name": "Toys for Boys",
+        "category_id": "qk2n3",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_e6c00789-6556-48a2-9c2f-33db18260d9b",
+        "deep_link": "target://product/listing?idType=ENDECA&id=qk2n3&title=Toys+for+Boys"
+      },
+      {
+        "canonical_url": "/c/toys-for-girls/-/N-iinmv",
+        "name": "Toys for Girls",
+        "category_id": "iinmv",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_e6c00789-6556-48a2-9c2f-33db18260d9b",
+        "deep_link": "target://product/listing?idType=ENDECA&id=iinmv&title=Toys+for+Girls"
+      },
+      {
+        "canonical_url": "/c/toys-for-teens/-/N-1qno6",
+        "name": "Toys for Teens",
+        "category_id": "1qno6",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_f66cf5b6-d329-441a-8f47-b3dd371dbdc6",
+        "deep_link": "target://product/listing?idType=ENDECA&id=1qno6&title=Toys+for+Teens"
+      },
+      {
+        "canonical_url": "/c/toys-gifting/-/N-jmp4q",
+        "name": "Toys Gifting",
+        "category_id": "jmp4q",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_e6c00789-6556-48a2-9c2f-33db18260d9b",
+        "deep_link": "target://product/listing?idType=ENDECA&id=jmp4q&title=Toys+Gifting"
+      },
+      {
+        "canonical_url": "/c/trending-toys/-/N-6yns2",
+        "name": "Trending Toys",
+        "category_id": "6yns2",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_2dc75a65-e758-431b-bef2-53a0b7ce5271",
+        "deep_link": "target://product/listing?idType=ENDECA&id=6yns2&title=Trending+Toys"
+      },
+      {
+        "canonical_url": "/c/adaptive-toys/-/N-o30nk",
+        "name": "Adaptive Toys",
+        "category_id": "o30nk",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_dabd8073-d450-4ae9-8db5-5d3870a5c620",
+        "deep_link": "target://product/listing?idType=ENDECA&id=o30nk&title=Adaptive+Toys",
+        "visibility": [
+          "WEB",
+          "APP"
+        ]
+      },
+      {
+        "canonical_url": "/c/toys-for-ages-0-24-months/-/N-fdckh",
+        "name": "Toys for Ages 0-24 Months",
+        "category_id": "fdckh",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_e6c00789-6556-48a2-9c2f-33db18260d9b",
+        "deep_link": "target://product/listing?idType=ENDECA&id=fdckh&title=Toys+for+Ages+0-24+Months"
+      },
+      {
+        "canonical_url": "/c/toys-for-ages-11/-/N-sw811",
+        "name": "Toys for Ages 11-13",
+        "category_id": "sw811",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_498f24a1-a7d7-4a01-b5f1-646bb3b076cf",
+        "deep_link": "target://product/listing?idType=ENDECA&id=sw811&title=Toys+for+Ages+11-13"
+      },
+      {
+        "canonical_url": "/c/toys-for-ages-14/-/N-8qb85",
+        "name": "Toys for Ages 14+",
+        "category_id": "8qb85",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_8a2a9171-5321-42b1-b121-e1d4e3d638e4",
+        "deep_link": "target://product/listing?idType=ENDECA&id=8qb85&title=Toys+for+Ages+14%2B"
+      },
+      {
+        "canonical_url": "/c/toys-for-ages-2-4/-/N-aapp9",
+        "name": "Toys for Ages 2-4",
+        "category_id": "aapp9",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_e6c00789-6556-48a2-9c2f-33db18260d9b",
+        "deep_link": "target://product/listing?idType=ENDECA&id=aapp9&title=Toys+for+Ages+2-4"
+      },
+      {
+        "canonical_url": "/c/toys-for-ages-5-7/-/N-ts1nr",
+        "name": "Toys for Ages 5-7",
+        "category_id": "ts1nr",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_e6c00789-6556-48a2-9c2f-33db18260d9b",
+        "deep_link": "target://product/listing?idType=ENDECA&id=ts1nr&title=Toys+for+Ages+5-7"
+      },
+      {
+        "canonical_url": "/c/toys-for-ages-8-10/-/N-wn8i6",
+        "name": "Toys for Ages 8-10",
+        "category_id": "wn8i6",
+        "parent_category_id": "5xtb0",
+        "image_url": "https://target.scene7.com/is/image/Target/GUEST_e6c00789-6556-48a2-9c2f-33db18260d9b",
+        "deep_link": "target://product/listing?idType=ENDECA&id=wn8i6&title=Toys+for+Ages+8-10"
+      }
+    ]
+  }
+}

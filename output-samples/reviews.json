@@ -1,0 +1,1640 @@
+{
+  "statistics": {
+    "review_count": 154,
+    "question_count": 8,
+    "recommended_count": 104,
+    "not_recommended_count": 10,
+    "recommended_percentage": 91,
+    "reviews_with_images_count": 12,
+    "reviews_with_videos_count": 0,
+    "rating": {
+      "distribution": {
+        "1": 19,
+        "2": 7,
+        "3": 28,
+        "4": 48,
+        "5": 727
+      },
+      "average": 4.76,
+      "positive_percentage": 96,
+      "count": 829,
+      "secondary_averages": [
+        {
+          "id": "broad age appeal",
+          "value": 4.77,
+          "label": "broad age appeal",
+          "type": "RATING",
+          "range": 5
+        },
+        {
+          "id": "ease of use",
+          "value": 4.69,
+          "label": "ease of use",
+          "type": "RATING",
+          "range": 5
+        },
+        {
+          "id": "length of play",
+          "value": 4.76,
+          "label": "length of play",
+          "type": "RATING",
+          "range": 5
+        },
+        {
+          "id": "quality",
+          "value": 4.61,
+          "label": "quality",
+          "type": "RATING",
+          "range": 5
+        },
+        {
+          "id": "value",
+          "value": 4.7,
+          "label": "value",
+          "type": "RATING",
+          "range": 5
+        }
+      ]
+    },
+    "incentivized_count": 2,
+    "calculated_at": "2026-11-29T18:30:48.058000Z",
+    "calculated_utc": 1795977048.058
+  },
+  "reviews": {
+    "page": 0,
+    "size": 10,
+    "total_results": 153,
+    "total_pages": 16,
+    "first_page": true,
+    "last_page": false,
+    "results": [
+      {
+        "id": "ef2e236c-6b5d-4a86-84a0-403788e44812",
+        "external_id": "03430b0e-808a-5d0a-a1f9-a8c242c0e067",
+        "channel": "TARGET",
+        "Tcin": "52699306",
+        "Rating": 5,
+        "RatingRange": 5,
+        "SecondaryRatingsOrder": [],
+        "SecondaryRatings": {},
+        "title": "Lego heaven",
+        "text": "Great for traveling grandkids",
+        "is_verified": true,
+        "status": "APPROVED",
+        "photos": [],
+        "videos": [],
+        "BadgesOrder": [
+          "verifiedPurchaser"
+        ],
+        "Badges": {
+          "verifiedPurchaser": {
+            "Id": "verifiedPurchaser",
+            "ContentType": "REVIEW",
+            "BadgeType": "Custom"
+          }
+        },
+        "SourceClient": "targetcom",
+        "IsRatingsOnly": false,
+        "ClientResponseCount": 0,
+        "ClientResponses": [],
+        "Entities": [],
+        "tags": [],
+        "author": {
+          "external_id": "20034669353",
+          "nickname": "Donna"
+        },
+        "is_syndicated": false,
+        "feedback": {
+          "helpful": 0,
+          "unhelpful": 0,
+          "inappropriate": 0
+        },
+        "submitted_at": "2026-11-27T15:56:38Z",
+        "modified_at": "2026-11-29T11:00:23Z",
+        "reviewer_attributes": [],
+        "is_incentivized": false,
+        "submitted_utc": 1795794998.0,
+        "modified_utc": 1795950023.0
+      },
+      {
+        "id": "3bbd197a-3841-4f48-80b3-1f893ea86d55",
+        "external_id": "fb318e26-6514-5c93-8d64-2d4f712e2a60",
+        "channel": "TARGET",
+        "Tcin": "52699306",
+        "Rating": 5,
+        "RatingRange": 5,
+        "SecondaryRatingsOrder": [],
+        "SecondaryRatings": {},
+        "title": "Lego classic bring along blocks",
+        "text": "I am very happy with this product. I bought it for my six-year-old grandson and he loves it.",
+        "is_verified": true,
+        "status": "APPROVED",
+        "photos": [
+          "https://target.scene7.com/is/image/Target/GUEST_2b43f94b-347d-490f-a2f9-9e72346305dd"
+        ],
+        "videos": [],
+        "BadgesOrder": [
+          "verifiedPurchaser"
+        ],
+        "Badges": {
+          "verifiedPurchaser": {
+            "Id": "verifiedPurchaser",
+            "ContentType": "REVIEW",
+            "BadgeType": "Custom"
+          }
+        },
+        "SourceClient": "targetcom",
+        "IsRatingsOnly": false,
+        "ClientResponseCount": 0,
+        "ClientResponses": [],
+        "Entities": [],
+        "tags": [],
+        "author": {
+          "external_id": "10084379342",
+          "nickname": "Sharon"
+        },
+        "is_syndicated": false,
+        "feedback": {
+          "helpful": 0,
+          "unhelpful": 0,
+          "inappropriate": 0
+        },
+        "submitted_at": "2026-11-24T04:05:21Z",
+        "modified_at": "2026-11-29T11:00:30Z",
+        "reviewer_attributes": [],
+        "is_incentivized": false,
+        "submitted_utc": 1795493121.0,
+        "modified_utc": 1795950030.0
+      },
+      {
+        "id": "a3f7224d-a49c-4a5b-8596-0658681a7218",
+        "external_id": "e58b9617-ae8a-5495-aeb6-2d422f84c2ad",
+        "channel": "TARGET",
+        "Tcin": "52699306",
+        "Rating": 5,
+        "RatingRange": 5,
+        "SecondaryRatingsOrder": [
+          "Broad age appeal",
+          "Ease of use",
+          "Length of play",
+          "Quality",
+          "Value"
+        ],
+        "SecondaryRatings": {
+          "Broad age appeal": {
+            "Id": "Broad age appeal",
+            "Value": 5,
+            "Label": "broad age appeal",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Ease of use": {
+            "Id": "Ease of use",
+            "Value": 5,
+            "Label": "ease of use",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Length of play": {
+            "Id": "Length of play",
+            "Value": 5,
+            "Label": "length of play",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Quality": {
+            "Id": "Quality",
+            "Value": 5,
+            "Label": "quality",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Value": {
+            "Id": "Value",
+            "Value": 5,
+            "Label": "value",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          }
+        },
+        "title": "Lego Time",
+        "text": "Perfect Lego set for kids. I love the vibrant colors. A perfect go to for a gift. Everyone loves Legos!",
+        "is_recommended": true,
+        "is_verified": false,
+        "status": "APPROVED",
+        "photos": [],
+        "videos": [],
+        "BadgesOrder": [],
+        "Badges": {},
+        "SourceClient": "targetcom",
+        "IsRatingsOnly": false,
+        "ClientResponseCount": 0,
+        "ClientResponses": [],
+        "Entities": [],
+        "tags": [],
+        "author": {
+          "external_id": "2182879682",
+          "nickname": "KC"
+        },
+        "is_syndicated": false,
+        "feedback": {
+          "helpful": 0,
+          "unhelpful": 0,
+          "inappropriate": 0
+        },
+        "submitted_at": "2026-11-23T21:42:52Z",
+        "modified_at": "2026-11-25T10:59:10Z",
+        "reviewer_attributes": [],
+        "is_incentivized": false,
+        "submitted_utc": 1795470172.0,
+        "modified_utc": 1795604350.0
+      },
+      {
+        "id": "6b13ad30-1f4b-4a6f-b422-4eabad10430e",
+        "external_id": "93ce4f5c-1b8f-5639-a127-539a84e6a731",
+        "channel": "TARGET",
+        "Tcin": "52699306",
+        "Rating": 5,
+        "RatingRange": 5,
+        "SecondaryRatingsOrder": [
+          "Broad age appeal",
+          "Ease of use",
+          "Length of play",
+          "Quality",
+          "Value"
+        ],
+        "SecondaryRatings": {
+          "Broad age appeal": {
+            "Id": "Broad age appeal",
+            "Value": 4,
+            "Label": "broad age appeal",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Ease of use": {
+            "Id": "Ease of use",
+            "Value": 5,
+            "Label": "ease of use",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Length of play": {
+            "Id": "Length of play",
+            "Value": 5,
+            "Label": "length of play",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Quality": {
+            "Id": "Quality",
+            "Value": 5,
+            "Label": "quality",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Value": {
+            "Id": "Value",
+            "Value": 5,
+            "Label": "value",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          }
+        },
+        "title": "Made a great surprise",
+        "text": "Great for a long car ride!",
+        "is_recommended": true,
+        "is_verified": true,
+        "status": "APPROVED",
+        "photos": [],
+        "videos": [],
+        "BadgesOrder": [
+          "verifiedPurchaser"
+        ],
+        "Badges": {
+          "verifiedPurchaser": {
+            "Id": "verifiedPurchaser",
+            "ContentType": "REVIEW",
+            "BadgeType": "Custom"
+          }
+        },
+        "SourceClient": "targetcom",
+        "IsRatingsOnly": false,
+        "ClientResponseCount": 0,
+        "ClientResponses": [],
+        "Entities": [],
+        "tags": [],
+        "author": {
+          "external_id": "7989343527",
+          "nickname": "MariahK"
+        },
+        "is_syndicated": false,
+        "feedback": {
+          "helpful": 0,
+          "unhelpful": 0,
+          "inappropriate": 0
+        },
+        "submitted_at": "2026-11-22T01:11:49Z",
+        "modified_at": "2026-11-24T14:01:14Z",
+        "reviewer_attributes": [],
+        "is_incentivized": false,
+        "submitted_utc": 1795309909.0,
+        "modified_utc": 1795528874.0
+      },
+      {
+        "id": "3a47d705-5e30-4556-84b8-18aee1299012",
+        "external_id": "548c656e-931c-546b-b2d7-a7073a70c056",
+        "channel": "TARGET",
+        "Tcin": "52699306",
+        "Rating": 5,
+        "RatingRange": 5,
+        "SecondaryRatingsOrder": [
+          "Broad age appeal",
+          "Ease of use",
+          "Length of play",
+          "Quality",
+          "Value"
+        ],
+        "SecondaryRatings": {
+          "Broad age appeal": {
+            "Id": "Broad age appeal",
+            "Value": 5,
+            "Label": "broad age appeal",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Ease of use": {
+            "Id": "Ease of use",
+            "Value": 5,
+            "Label": "ease of use",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Length of play": {
+            "Id": "Length of play",
+            "Value": 5,
+            "Label": "length of play",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Quality": {
+            "Id": "Quality",
+            "Value": 5,
+            "Label": "quality",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Value": {
+            "Id": "Value",
+            "Value": 5,
+            "Label": "value",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          }
+        },
+        "text": "Bought this for traveling and it’s perfect",
+        "is_recommended": true,
+        "is_verified": true,
+        "status": "APPROVED",
+        "photos": [],
+        "videos": [],
+        "BadgesOrder": [
+          "verifiedPurchaser"
+        ],
+        "Badges": {
+          "verifiedPurchaser": {
+            "Id": "verifiedPurchaser",
+            "ContentType": "REVIEW",
+            "BadgeType": "Custom"
+          }
+        },
+        "SourceClient": "targetcom",
+        "IsRatingsOnly": false,
+        "ClientResponseCount": 0,
+        "ClientResponses": [],
+        "Entities": [],
+        "tags": [],
+        "author": {
+          "external_id": "8143015618",
+          "nickname": "Kayla"
+        },
+        "is_syndicated": false,
+        "feedback": {
+          "helpful": 0,
+          "unhelpful": 0,
+          "inappropriate": 0
+        },
+        "submitted_at": "2026-10-20T03:00:53Z",
+        "modified_at": "2026-10-22T10:00:31Z",
+        "reviewer_attributes": [],
+        "is_incentivized": false,
+        "submitted_utc": 1792465253.0,
+        "modified_utc": 1792663231.0
+      },
+      {
+        "id": "2339abc1-2682-443b-856c-952f29d02b66",
+        "external_id": "6b192abb-332d-5a71-a687-307c94c27eb1",
+        "channel": "TARGET",
+        "Tcin": "52699306",
+        "Rating": 4,
+        "RatingRange": 5,
+        "SecondaryRatingsOrder": [
+          "Broad age appeal",
+          "Ease of use",
+          "Length of play",
+          "Quality",
+          "Value"
+        ],
+        "SecondaryRatings": {
+          "Broad age appeal": {
+            "Id": "Broad age appeal",
+            "Value": 4,
+            "Label": "broad age appeal",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Ease of use": {
+            "Id": "Ease of use",
+            "Value": 4,
+            "Label": "ease of use",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Length of play": {
+            "Id": "Length of play",
+            "Value": 4,
+            "Label": "length of play",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Quality": {
+            "Id": "Quality",
+            "Value": 3,
+            "Label": "quality",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Value": {
+            "Id": "Value",
+            "Value": 4,
+            "Label": "value",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          }
+        },
+        "title": "Great variety, but red clips fail",
+        "text": "My son loved this and at 5 was able to build everything alone. For $11.99 on sale it’s a good buy. I wouldn’t buy it for $19.99. Only thing, like others mentioned. The red clips fall out every time!",
+        "is_recommended": true,
+        "is_verified": true,
+        "status": "APPROVED",
+        "photos": [],
+        "videos": [],
+        "BadgesOrder": [
+          "verifiedPurchaser"
+        ],
+        "Badges": {
+          "verifiedPurchaser": {
+            "Id": "verifiedPurchaser",
+            "ContentType": "REVIEW",
+            "BadgeType": "Custom"
+          }
+        },
+        "SourceClient": "targetcom",
+        "IsRatingsOnly": false,
+        "ClientResponseCount": 0,
+        "ClientResponses": [],
+        "Entities": [],
+        "tags": [],
+        "author": {
+          "external_id": "8008100156",
+          "nickname": "Juice"
+        },
+        "is_syndicated": false,
+        "feedback": {
+          "helpful": 1,
+          "unhelpful": 0,
+          "inappropriate": 0
+        },
+        "submitted_at": "2026-10-20T02:25:24Z",
+        "modified_at": "2026-11-15T13:18:16Z",
+        "reviewer_attributes": [],
+        "is_incentivized": false,
+        "submitted_utc": 1792463124.0,
+        "modified_utc": 1794748696.0
+      },
+      {
+        "id": "d48a1d57-db05-4e2a-bf1a-cbd286504f67",
+        "external_id": "619066a0-ce06-5b2b-9d87-71efe2ab2453",
+        "channel": "TARGET",
+        "Tcin": "52699306",
+        "Rating": 5,
+        "RatingRange": 5,
+        "SecondaryRatingsOrder": [
+          "Broad age appeal",
+          "Ease of use",
+          "Length of play",
+          "Quality",
+          "Value"
+        ],
+        "SecondaryRatings": {
+          "Broad age appeal": {
+            "Id": "Broad age appeal",
+            "Value": 5,
+            "Label": "broad age appeal",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Ease of use": {
+            "Id": "Ease of use",
+            "Value": 5,
+            "Label": "ease of use",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Length of play": {
+            "Id": "Length of play",
+            "Value": 5,
+            "Label": "length of play",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Quality": {
+            "Id": "Quality",
+            "Value": 5,
+            "Label": "quality",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Value": {
+            "Id": "Value",
+            "Value": 5,
+            "Label": "value",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          }
+        },
+        "title": "A toy well worth every dollar.",
+        "text": "The best toy in the market for kids. I already got ten of them to give out for my family.",
+        "is_recommended": true,
+        "is_verified": true,
+        "status": "APPROVED",
+        "photos": [],
+        "videos": [],
+        "BadgesOrder": [
+          "verifiedPurchaser"
+        ],
+        "Badges": {
+          "verifiedPurchaser": {
+            "Id": "verifiedPurchaser",
+            "ContentType": "REVIEW",
+            "BadgeType": "Custom"
+          }
+        },
+        "SourceClient": "targetcom",
+        "IsRatingsOnly": false,
+        "ClientResponseCount": 0,
+        "ClientResponses": [],
+        "Entities": [],
+        "tags": [],
+        "author": {
+          "external_id": "20072086558",
+          "nickname": "MENDEL"
+        },
+        "is_syndicated": false,
+        "feedback": {
+          "helpful": 0,
+          "unhelpful": 0,
+          "inappropriate": 0
+        },
+        "submitted_at": "2026-10-13T13:43:54Z",
+        "modified_at": "2026-10-16T11:26:02Z",
+        "reviewer_attributes": [],
+        "is_incentivized": false,
+        "submitted_utc": 1791899034.0,
+        "modified_utc": 1792149962.0
+      },
+      {
+        "id": "bda85fd4-472e-462e-b024-4be0d98716f5",
+        "external_id": "5b53c8d1-6001-5635-b5c4-2f413df95d6e",
+        "channel": "TARGET",
+        "Tcin": "52699306",
+        "Rating": 5,
+        "RatingRange": 5,
+        "SecondaryRatingsOrder": [
+          "Broad age appeal",
+          "Ease of use",
+          "Length of play",
+          "Quality",
+          "Value"
+        ],
+        "SecondaryRatings": {
+          "Broad age appeal": {
+            "Id": "Broad age appeal",
+            "Value": 5,
+            "Label": "broad age appeal",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Ease of use": {
+            "Id": "Ease of use",
+            "Value": 5,
+            "Label": "ease of use",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Length of play": {
+            "Id": "Length of play",
+            "Value": 5,
+            "Label": "length of play",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Quality": {
+            "Id": "Quality",
+            "Value": 5,
+            "Label": "quality",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Value": {
+            "Id": "Value",
+            "Value": 5,
+            "Label": "value",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          }
+        },
+        "title": "Classic lego suitcase",
+        "text": "Had gone for a trip and wanted to get some thing for my grand kids. So bought this for them and they just loved it. Easy to make and so many’s options and easy directions. Was definately worth the price and just amazing. Just loved it so much. Would definately recommend to buy it and worth the value.",
+        "is_recommended": true,
+        "is_verified": true,
+        "status": "APPROVED",
+        "photos": [],
+        "videos": [],
+        "BadgesOrder": [
+          "verifiedPurchaser"
+        ],
+        "Badges": {
+          "verifiedPurchaser": {
+            "Id": "verifiedPurchaser",
+            "ContentType": "REVIEW",
+            "BadgeType": "Custom"
+          }
+        },
+        "SourceClient": "targetcom",
+        "IsRatingsOnly": false,
+        "ClientResponseCount": 0,
+        "ClientResponses": [],
+        "Entities": [],
+        "tags": [],
+        "author": {
+          "external_id": "7996363866",
+          "nickname": "Kulu"
+        },
+        "is_syndicated": false,
+        "feedback": {
+          "helpful": 0,
+          "unhelpful": 0,
+          "inappropriate": 0
+        },
+        "submitted_at": "2026-09-26T15:26:34Z",
+        "modified_at": "2026-09-28T09:58:50Z",
+        "reviewer_attributes": [],
+        "is_incentivized": false,
+        "submitted_utc": 1790436394.0,
+        "modified_utc": 1790589530.0
+      },
+      {
+        "id": "12e66ed3-d77c-4bb0-a8a9-e3fe69c14bed",
+        "external_id": "f097b2a6-368b-5c65-9a39-e98a439d41ff",
+        "channel": "TARGET",
+        "Tcin": "52699306",
+        "Rating": 5,
+        "RatingRange": 5,
+        "SecondaryRatingsOrder": [
+          "Broad age appeal",
+          "Ease of use",
+          "Length of play",
+          "Quality",
+          "Value"
+        ],
+        "SecondaryRatings": {
+          "Broad age appeal": {
+            "Id": "Broad age appeal",
+            "Value": 5,
+            "Label": "broad age appeal",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Ease of use": {
+            "Id": "Ease of use",
+            "Value": 5,
+            "Label": "ease of use",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Length of play": {
+            "Id": "Length of play",
+            "Value": 5,
+            "Label": "length of play",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Quality": {
+            "Id": "Quality",
+            "Value": 5,
+            "Label": "quality",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Value": {
+            "Id": "Value",
+            "Value": 5,
+            "Label": "value",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          }
+        },
+        "text": "The kids who received these as gifts loved them.",
+        "is_recommended": true,
+        "is_verified": true,
+        "status": "APPROVED",
+        "photos": [],
+        "videos": [],
+        "BadgesOrder": [
+          "verifiedPurchaser"
+        ],
+        "Badges": {
+          "verifiedPurchaser": {
+            "Id": "verifiedPurchaser",
+            "ContentType": "REVIEW",
+            "BadgeType": "Custom"
+          }
+        },
+        "SourceClient": "targetcom",
+        "IsRatingsOnly": false,
+        "ClientResponseCount": 0,
+        "ClientResponses": [],
+        "Entities": [],
+        "tags": [],
+        "author": {
+          "external_id": "20143631230"
+        },
+        "is_syndicated": false,
+        "feedback": {
+          "helpful": 0,
+          "unhelpful": 0,
+          "inappropriate": 0
+        },
+        "submitted_at": "2026-07-21T14:00:36Z",
+        "modified_at": "2026-07-23T09:58:05Z",
+        "reviewer_attributes": [],
+        "is_incentivized": false,
+        "submitted_utc": 1784642436.0,
+        "modified_utc": 1784800685.0
+      },
+      {
+        "id": "90a7cfa4-d58d-48f8-ab89-08e697689410",
+        "external_id": "1168270b-fedc-586f-a3b7-6f5fe1c65dea",
+        "channel": "TARGET",
+        "Tcin": "52699306",
+        "Rating": 5,
+        "RatingRange": 5,
+        "SecondaryRatingsOrder": [
+          "Broad age appeal",
+          "Ease of use",
+          "Length of play",
+          "Quality",
+          "Value"
+        ],
+        "SecondaryRatings": {
+          "Broad age appeal": {
+            "Id": "Broad age appeal",
+            "Value": 5,
+            "Label": "broad age appeal",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Ease of use": {
+            "Id": "Ease of use",
+            "Value": 5,
+            "Label": "ease of use",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Length of play": {
+            "Id": "Length of play",
+            "Value": 5,
+            "Label": "length of play",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Quality": {
+            "Id": "Quality",
+            "Value": 5,
+            "Label": "quality",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Value": {
+            "Id": "Value",
+            "Value": 5,
+            "Label": "value",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          }
+        },
+        "title": "Legos Classic",
+        "text": "Grandkids are here on vacation. 4/5 years. Legos are a favorite toy. My only recommendation is make sure to put the red locks on the case before they play with them",
+        "is_recommended": true,
+        "is_verified": true,
+        "status": "APPROVED",
+        "photos": [],
+        "videos": [],
+        "BadgesOrder": [
+          "verifiedPurchaser"
+        ],
+        "Badges": {
+          "verifiedPurchaser": {
+            "Id": "verifiedPurchaser",
+            "ContentType": "REVIEW",
+            "BadgeType": "Custom"
+          }
+        },
+        "SourceClient": "targetcom",
+        "IsRatingsOnly": false,
+        "ClientResponseCount": 0,
+        "ClientResponses": [],
+        "Entities": [],
+        "tags": [],
+        "author": {
+          "external_id": "20003278129",
+          "nickname": "Judlovestocraft"
+        },
+        "is_syndicated": false,
+        "feedback": {
+          "helpful": 0,
+          "unhelpful": 0,
+          "inappropriate": 0
+        },
+        "submitted_at": "2026-07-14T14:41:52Z",
+        "modified_at": "2026-07-16T10:07:47Z",
+        "reviewer_attributes": [],
+        "is_incentivized": false,
+        "submitted_utc": 1784040112.0,
+        "modified_utc": 1784196467.0
+      }
+    ]
+  },
+  "reviews_with_photos": {
+    "page": 0,
+    "size": 10,
+    "total_results": 11,
+    "total_pages": 2,
+    "first_page": true,
+    "last_page": false,
+    "results": [
+      {
+        "id": "3bbd197a-3841-4f48-80b3-1f893ea86d55",
+        "external_id": "fb318e26-6514-5c93-8d64-2d4f712e2a60",
+        "channel": "TARGET",
+        "Tcin": "52699306",
+        "Rating": 5,
+        "RatingRange": 5,
+        "SecondaryRatingsOrder": [],
+        "SecondaryRatings": {},
+        "title": "Lego classic bring along blocks",
+        "text": "I am very happy with this product. I bought it for my six-year-old grandson and he loves it.",
+        "is_verified": true,
+        "status": "APPROVED",
+        "photos": [
+          "https://target.scene7.com/is/image/Target/GUEST_2b43f94b-347d-490f-a2f9-9e72346305dd"
+        ],
+        "videos": [],
+        "BadgesOrder": [
+          "verifiedPurchaser"
+        ],
+        "Badges": {
+          "verifiedPurchaser": {
+            "Id": "verifiedPurchaser",
+            "ContentType": "REVIEW",
+            "BadgeType": "Custom"
+          }
+        },
+        "SourceClient": "targetcom",
+        "IsRatingsOnly": false,
+        "ClientResponseCount": 0,
+        "ClientResponses": [],
+        "Entities": [],
+        "tags": [],
+        "author": {
+          "external_id": "10084379342",
+          "nickname": "Sharon"
+        },
+        "is_syndicated": false,
+        "feedback": {
+          "helpful": 0,
+          "unhelpful": 0,
+          "inappropriate": 0
+        },
+        "submitted_at": "2026-11-24T04:05:21Z",
+        "modified_at": "2026-11-29T11:00:30Z",
+        "reviewer_attributes": [],
+        "is_incentivized": false,
+        "submitted_utc": 1795493121.0,
+        "modified_utc": 1795950030.0
+      },
+      {
+        "id": "e6fb9c04-466b-4652-b1f2-a69bc5b4e786",
+        "external_id": "b712dab7-0259-5592-a3d3-26e1a5980ab8",
+        "channel": "BV",
+        "Tcin": "52699306",
+        "Rating": 3,
+        "RatingRange": 5,
+        "SecondaryRatingsOrder": [],
+        "SecondaryRatings": {},
+        "title": "Clasps come off every single time",
+        "text": "The case is a great idea with lots of colorful pieces included. However, I can’t recommend you purchase this because the red clasps pop off EVERY time you open or close the case, leading pieces to go flying and possibly being lost.",
+        "is_verified": false,
+        "status": "APPROVED",
+        "photos": [
+          "https://target.scene7.com/is/image/Target/GUEST_9905cd29-0a4c-4b43-b9a9-f2cbf99967b6"
+        ],
+        "videos": [],
+        "BadgesOrder": [],
+        "Badges": {},
+        "SourceClient": "LEGO",
+        "SyndicationSource": {
+          "id": "lego-global",
+          "logo": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YXR0cmlidXRpb25sb2dvMg/58677dff-05ef-4de7-af8e-5eb9e371b0b5",
+          "name": "LEGO"
+        },
+        "IsRatingsOnly": false,
+        "ClientResponseCount": 0,
+        "ClientResponses": [],
+        "Entities": [
+          {
+            "entity_id": "variety of pieces",
+            "attribute_name": "NA",
+            "attribute_value": "NA"
+          },
+          {
+            "entity_id": "durability",
+            "attribute_name": "NA",
+            "attribute_value": "NA"
+          }
+        ],
+        "entities_updated_at": "2026-07-16T21:22:00Z",
+        "tags": [],
+        "author": {
+          "external_id": "4b28a3ae-f47a-406c-a957-9955d8a180aa",
+          "nickname": "BeansLouise"
+        },
+        "is_syndicated": true,
+        "feedback": {
+          "helpful": 3,
+          "unhelpful": 0,
+          "inappropriate": 0
+        },
+        "submitted_at": "2026-06-04T04:14:40Z",
+        "modified_at": "2026-11-25T02:58:59Z",
+        "reviewer_attributes": [],
+        "is_incentivized": false,
+        "entities_updated_utc": 1784236920.0,
+        "submitted_utc": 1780546480.0,
+        "modified_utc": 1795575539.0
+      },
+      {
+        "id": "e89d968c-aab4-405d-a073-a5adc6da8b9c",
+        "external_id": "dd4de363-4127-5502-99ad-ce16de48007c",
+        "channel": "BV",
+        "Tcin": "52699306",
+        "Rating": 5,
+        "RatingRange": 5,
+        "SecondaryRatingsOrder": [],
+        "SecondaryRatings": {},
+        "title": "Lego Creative Case",
+        "text": "Good starter kit. Love the case the bricks come in. Took the bricks that came in it and put them with my large tub of bricks and using this case for the really small bricks.",
+        "is_verified": false,
+        "status": "APPROVED",
+        "photos": [
+          "https://target.scene7.com/is/image/Target/GUEST_5269dafc-4710-48f8-8fca-ad0b6b858e85"
+        ],
+        "videos": [],
+        "BadgesOrder": [],
+        "Badges": {},
+        "SourceClient": "LEGO",
+        "SyndicationSource": {
+          "id": "lego-global",
+          "logo": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YXR0cmlidXRpb25sb2dvMg/58677dff-05ef-4de7-af8e-5eb9e371b0b5",
+          "name": "LEGO"
+        },
+        "IsRatingsOnly": false,
+        "ClientResponseCount": 0,
+        "ClientResponses": [],
+        "Entities": [
+          {
+            "entity_id": "compatibility with other sets",
+            "attribute_name": "NA",
+            "attribute_value": "NA"
+          }
+        ],
+        "entities_updated_at": "2026-07-13T09:42:10Z",
+        "tags": [],
+        "author": {
+          "external_id": "608910db-0820-510d-9a3e-9f17100d7148",
+          "nickname": "Catherine"
+        },
+        "is_syndicated": true,
+        "feedback": {
+          "helpful": 0,
+          "unhelpful": 0,
+          "inappropriate": 0
+        },
+        "submitted_at": "2026-03-21T03:41:23Z",
+        "modified_at": "2026-08-05T10:12:54Z",
+        "reviewer_attributes": [],
+        "is_incentivized": false,
+        "entities_updated_utc": 1783935730.0,
+        "submitted_utc": 1774064483.0,
+        "modified_utc": 1785924774.0
+      },
+      {
+        "id": "1674d5ed-9916-470c-a243-bbd34117cb02",
+        "external_id": "a4676291-2df7-5e1b-9a11-9f3d2d68ce77",
+        "channel": "BV",
+        "Tcin": "52699306",
+        "Rating": 5,
+        "RatingRange": 5,
+        "SecondaryRatingsOrder": [],
+        "SecondaryRatings": {},
+        "title": "Great fun time together",
+        "text": "[This review was collected as part of a promotion.] My kids absolutely enjoyed it! They spent hours playing and building with the LEGO pieces. Some parts were a bit tricky for them, but it actually made it more exciting and kept them focused. It was a great activity for creativity and patience. Overall, they loved it and had so much fun.. I would definitely recommend it for kids who enjoy building and imagining!",
+        "is_verified": false,
+        "status": "APPROVED",
+        "photos": [
+          "https://target.scene7.com/is/image/Target/GUEST_dba44a92-a356-4649-9600-3af50111e1ff"
+        ],
+        "videos": [],
+        "BadgesOrder": [],
+        "Badges": {},
+        "SourceClient": "LEGO",
+        "SyndicationSource": {
+          "id": "lego-global",
+          "logo": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YXR0cmlidXRpb25sb2dvMg/58677dff-05ef-4de7-af8e-5eb9e371b0b5",
+          "name": "LEGO"
+        },
+        "IsRatingsOnly": false,
+        "ClientResponseCount": 0,
+        "ClientResponses": [],
+        "Entities": [
+          {
+            "entity_id": "variety of pieces",
+            "attribute_name": "NA",
+            "attribute_value": "NA"
+          }
+        ],
+        "entities_updated_at": "2026-02-17T16:31:08Z",
+        "tags": [],
+        "author": {
+          "external_id": "f0cb1cd1-0bc0-5d61-ae6d-403bd36aea8d",
+          "nickname": "Ayoub&leen"
+        },
+        "is_syndicated": true,
+        "feedback": {
+          "helpful": 0,
+          "unhelpful": 0,
+          "inappropriate": 0
+        },
+        "submitted_at": "2025-10-14T22:26:16Z",
+        "modified_at": "2026-05-04T07:53:27Z",
+        "reviewer_attributes": [],
+        "is_incentivized": true,
+        "entities_updated_utc": 1771345868.0,
+        "submitted_utc": 1760480776.0,
+        "modified_utc": 1777881207.0
+      },
+      {
+        "id": "5fed44c9-3362-4f54-b465-d98e763ae087",
+        "external_id": "b44f53c5-4688-5b88-ab3f-b6d3c4ba9fa3",
+        "channel": "BV",
+        "Tcin": "52699306",
+        "Rating": 5,
+        "RatingRange": 5,
+        "SecondaryRatingsOrder": [],
+        "SecondaryRatings": {},
+        "title": "I liked it.",
+        "text": "Just as the title said. I liked it. Never had purple and pink Legos before, so I just wanted to get a few.",
+        "is_verified": false,
+        "status": "APPROVED",
+        "photos": [
+          "https://target.scene7.com/is/image/Target/GUEST_e3e389ed-79d1-47d7-8f45-1e8e6f6b481e"
+        ],
+        "videos": [],
+        "BadgesOrder": [],
+        "Badges": {},
+        "SourceClient": "LEGO",
+        "SyndicationSource": {
+          "id": "lego-global",
+          "logo": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YXR0cmlidXRpb25sb2dvMg/58677dff-05ef-4de7-af8e-5eb9e371b0b5",
+          "name": "LEGO"
+        },
+        "IsRatingsOnly": false,
+        "ClientResponseCount": 0,
+        "ClientResponses": [],
+        "Entities": [
+          {
+            "entity_id": "variety of pieces",
+            "attribute_name": "NA",
+            "attribute_value": "NA"
+          }
+        ],
+        "entities_updated_at": "2026-02-17T11:01:39Z",
+        "tags": [],
+        "author": {
+          "external_id": "740b001e-3944-5fed-860b-4d7c98e7ddc5",
+          "nickname": "Nathan Alcantara"
+        },
+        "is_syndicated": true,
+        "feedback": {
+          "helpful": 0,
+          "unhelpful": 0,
+          "inappropriate": 0
+        },
+        "submitted_at": "2025-08-06T16:28:01Z",
+        "modified_at": "2026-03-02T13:26:15Z",
+        "reviewer_attributes": [],
+        "is_incentivized": false,
+        "entities_updated_utc": 1771326099.0,
+        "submitted_utc": 1754497681.0,
+        "modified_utc": 1772457975.0
+      },
+      {
+        "id": "2102ae31-d645-4dff-a6d2-5f2aaeaa92fc",
+        "external_id": "16f0d162-f5ad-502e-9bcf-241238db34fb",
+        "channel": "TARGET",
+        "Tcin": "52699306",
+        "Rating": 5,
+        "RatingRange": 5,
+        "SecondaryRatingsOrder": [
+          "Broad age appeal",
+          "Ease of use",
+          "Length of play",
+          "Quality",
+          "Value"
+        ],
+        "SecondaryRatings": {
+          "Broad age appeal": {
+            "Id": "Broad age appeal",
+            "Value": 5,
+            "Label": "broad age appeal",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Ease of use": {
+            "Id": "Ease of use",
+            "Value": 5,
+            "Label": "ease of use",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Length of play": {
+            "Id": "Length of play",
+            "Value": 5,
+            "Label": "length of play",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Quality": {
+            "Id": "Quality",
+            "Value": 5,
+            "Label": "quality",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Value": {
+            "Id": "Value",
+            "Value": 5,
+            "Label": "value",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          }
+        },
+        "title": "Love it",
+        "text": "love it. my nieces enjoyed playing this all day, you can build a lot of figures.",
+        "is_recommended": true,
+        "is_verified": true,
+        "status": "APPROVED",
+        "photos": [
+          "https://target.scene7.com/is/image/Target/GUEST_eef3a643-7d53-44f0-a266-272ddbffded7"
+        ],
+        "videos": [],
+        "BadgesOrder": [
+          "verifiedPurchaser"
+        ],
+        "Badges": {
+          "verifiedPurchaser": {
+            "Id": "verifiedPurchaser",
+            "ContentType": "REVIEW",
+            "BadgeType": "Custom"
+          }
+        },
+        "SourceClient": "targetcom",
+        "IsRatingsOnly": false,
+        "ClientResponseCount": 0,
+        "ClientResponses": [],
+        "Entities": [
+          {
+            "entity_id": "variety of pieces",
+            "attribute_name": "NA",
+            "attribute_value": "NA"
+          }
+        ],
+        "entities_updated_at": "2026-07-17T06:38:36Z",
+        "tags": [],
+        "author": {
+          "external_id": "10024784911",
+          "nickname": "Noce toaster"
+        },
+        "is_syndicated": false,
+        "feedback": {
+          "helpful": 3,
+          "unhelpful": 0,
+          "inappropriate": 0
+        },
+        "submitted_at": "2025-06-14T23:36:01Z",
+        "modified_at": "2026-08-05T10:18:09Z",
+        "reviewer_attributes": [],
+        "is_incentivized": false,
+        "entities_updated_utc": 1784270316.0,
+        "submitted_utc": 1749944161.0,
+        "modified_utc": 1785925089.0
+      },
+      {
+        "id": "c3c1ca60-767b-4369-88d0-3b6e9045e330",
+        "external_id": "430b3922-aa23-5ae6-ac30-a21350145f03",
+        "channel": "TARGET",
+        "Tcin": "52699306",
+        "Rating": 1,
+        "RatingRange": 5,
+        "SecondaryRatingsOrder": [
+          "Quality",
+          "Ease of use",
+          "Length of play",
+          "Value",
+          "Broad age appeal"
+        ],
+        "SecondaryRatings": {
+          "Quality": {
+            "Id": "Quality",
+            "Value": 1,
+            "Label": "quality",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Ease of use": {
+            "Id": "Ease of use",
+            "Value": 3,
+            "Label": "ease of use",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Length of play": {
+            "Id": "Length of play",
+            "Value": 3,
+            "Label": "length of play",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Value": {
+            "Id": "Value",
+            "Value": 1,
+            "Label": "value",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Broad age appeal": {
+            "Id": "Broad age appeal",
+            "Value": 2,
+            "Label": "broad age appeal",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          }
+        },
+        "title": "Bad review in saint maria",
+        "text": "Dislike that’s. Written in toy",
+        "is_recommended": false,
+        "is_verified": false,
+        "status": "APPROVED",
+        "photos": [
+          "https://target.scene7.com/is/image/Target/GUEST_434e570a-f153-49a3-9838-f9dd0d59faeb"
+        ],
+        "videos": [],
+        "BadgesOrder": [],
+        "Badges": {},
+        "SourceClient": "targetcom",
+        "IsRatingsOnly": false,
+        "ClientResponseCount": 0,
+        "ClientResponses": [],
+        "Entities": [],
+        "tags": [],
+        "author": {
+          "external_id": "10082804927",
+          "nickname": "Bad toy"
+        },
+        "is_syndicated": false,
+        "feedback": {
+          "helpful": 1,
+          "unhelpful": 25,
+          "inappropriate": 3
+        },
+        "submitted_at": "2024-07-21T21:07:14Z",
+        "modified_at": "2026-10-17T16:28:01Z",
+        "reviewer_attributes": [],
+        "is_incentivized": false,
+        "submitted_utc": 1721596034.0,
+        "modified_utc": 1792254481.0
+      },
+      {
+        "id": "dbc6d466-c524-4ca9-86f1-776bf2510b9f",
+        "external_id": "c0984f1e-5f06-5e76-abb9-51781d159a20",
+        "channel": "TARGET",
+        "Tcin": "52699306",
+        "Rating": 1,
+        "RatingRange": 5,
+        "SecondaryRatingsOrder": [
+          "Ease of use",
+          "Length of play",
+          "Broad age appeal",
+          "Quality",
+          "Value"
+        ],
+        "SecondaryRatings": {
+          "Ease of use": {
+            "Id": "Ease of use",
+            "Value": 3,
+            "Label": "ease of use",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Length of play": {
+            "Id": "Length of play",
+            "Value": 5,
+            "Label": "length of play",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Broad age appeal": {
+            "Id": "Broad age appeal",
+            "Value": 5,
+            "Label": "broad age appeal",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Quality": {
+            "Id": "Quality",
+            "Value": 1,
+            "Label": "quality",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Value": {
+            "Id": "Value",
+            "Value": 3,
+            "Label": "value",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          }
+        },
+        "title": "Dissapointed",
+        "text": "The red clasp keeps coming off so the case doesn’t stay closed. It’s frustrating for my son as when he goes to carry it the Lego pieces fall out.",
+        "is_recommended": false,
+        "is_verified": true,
+        "status": "APPROVED",
+        "photos": [
+          "https://target.scene7.com/is/image/Target/GUEST_49af67d8-f48e-4c7a-aa4e-192e65ccf797"
+        ],
+        "videos": [],
+        "BadgesOrder": [
+          "verifiedPurchaser"
+        ],
+        "Badges": {
+          "verifiedPurchaser": {
+            "Id": "verifiedPurchaser",
+            "ContentType": "REVIEW",
+            "BadgeType": "Custom"
+          }
+        },
+        "SourceClient": "targetcom",
+        "IsRatingsOnly": false,
+        "ClientResponseCount": 0,
+        "ClientResponses": [],
+        "Entities": [
+          {
+            "entity_id": "durability",
+            "attribute_name": "NA",
+            "attribute_value": "NA"
+          }
+        ],
+        "entities_updated_at": "2026-07-17T21:09:10Z",
+        "tags": [],
+        "author": {
+          "external_id": "3701689918",
+          "nickname": "Gymaddict"
+        },
+        "is_syndicated": false,
+        "feedback": {
+          "helpful": 9,
+          "unhelpful": 0,
+          "inappropriate": 0
+        },
+        "submitted_at": "2024-04-28T22:03:41Z",
+        "modified_at": "2026-11-24T02:00:12Z",
+        "reviewer_attributes": [],
+        "is_incentivized": false,
+        "entities_updated_utc": 1784322550.0,
+        "submitted_utc": 1714341821.0,
+        "modified_utc": 1795485612.0
+      },
+      {
+        "id": "1634f0e2-7a03-4e58-b0a6-9a6d5a0aac50",
+        "external_id": "dc928e99-ebec-5fd5-bd87-dd35a73a5869",
+        "channel": "BV",
+        "Tcin": "52699306",
+        "Rating": 5,
+        "RatingRange": 5,
+        "SecondaryRatingsOrder": [],
+        "SecondaryRatings": {},
+        "title": "lego suitcase set",
+        "text": "this lego set is absolutely amazing my little brother has loved it and has had an amazing experience building with it i totally recommend this purchase and i absolutely love legos they’re so fun to build with and they allow you to use your creativity to build anything 10/10 i am very satisfied with my purchase 🤩🤩",
+        "is_verified": false,
+        "status": "APPROVED",
+        "photos": [
+          "https://target.scene7.com/is/image/Target/GUEST_10c279b5-5325-4116-b9c5-b68ee9916e9a"
+        ],
+        "videos": [],
+        "BadgesOrder": [],
+        "Badges": {},
+        "SourceClient": "LEGO",
+        "SyndicationSource": {
+          "id": "lego-global",
+          "logo": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YXR0cmlidXRpb25sb2dvMg/58677dff-05ef-4de7-af8e-5eb9e371b0b5",
+          "name": "LEGO"
+        },
+        "IsRatingsOnly": false,
+        "ClientResponseCount": 0,
+        "ClientResponses": [],
+        "Entities": [],
+        "tags": [],
+        "author": {
+          "external_id": "fa1b7c0c-8e5c-5e4a-a632-1c1d805ab1e0",
+          "nickname": "moniqueeeee"
+        },
+        "is_syndicated": true,
+        "feedback": {
+          "helpful": 6,
+          "unhelpful": 1,
+          "inappropriate": 0
+        },
+        "submitted_at": "2023-08-12T15:47:52Z",
+        "modified_at": "2026-11-07T04:16:50Z",
+        "reviewer_attributes": [],
+        "is_incentivized": false,
+        "submitted_utc": 1691855272.0,
+        "modified_utc": 1794025010.0
+      },
+      {
+        "id": "e3c23c81-db50-48a1-a473-85d3e2298cfd",
+        "external_id": "7c1402ec-8ddd-56e2-b52f-4cc67220275c",
+        "channel": "TARGET",
+        "Tcin": "52699306",
+        "Rating": 5,
+        "RatingRange": 5,
+        "SecondaryRatingsOrder": [
+          "Broad age appeal",
+          "Quality",
+          "Value",
+          "Length of play",
+          "Ease of use"
+        ],
+        "SecondaryRatings": {
+          "Broad age appeal": {
+            "Id": "Broad age appeal",
+            "Value": 5,
+            "Label": "broad age appeal",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Quality": {
+            "Id": "Quality",
+            "Value": 5,
+            "Label": "quality",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Value": {
+            "Id": "Value",
+            "Value": 5,
+            "Label": "value",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Length of play": {
+            "Id": "Length of play",
+            "Value": 5,
+            "Label": "length of play",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          },
+          "Ease of use": {
+            "Id": "Ease of use",
+            "Value": 5,
+            "Label": "ease of use",
+            "ValueRange": 5,
+            "DisplayType": "NORMAL"
+          }
+        },
+        "title": "Love this set",
+        "text": "I love that these come with this little case my son can carry around and play legos anywhere. Makes legos easier to maintain & clean up. Also the little compartment dividers can come out so you can organizer a couple ways.",
+        "is_recommended": true,
+        "is_verified": true,
+        "status": "APPROVED",
+        "photos": [
+          "https://target.scene7.com/is/image/Target/GUEST_ce570b72-a27f-4c41-b25d-d8cbcb32aea0"
+        ],
+        "videos": [],
+        "BadgesOrder": [
+          "verifiedPurchaser"
+        ],
+        "Badges": {
+          "verifiedPurchaser": {
+            "Id": "verifiedPurchaser",
+            "ContentType": "REVIEW",
+            "BadgeType": "Custom"
+          }
+        },
+        "SourceClient": "targetcom",
+        "IsRatingsOnly": false,
+        "ClientResponseCount": 0,
+        "ClientResponses": [],
+        "Entities": [],
+        "tags": [],
+        "author": {
+          "external_id": "8079861385",
+          "nickname": "Ash"
+        },
+        "is_syndicated": false,
+        "feedback": {
+          "helpful": 5,
+          "unhelpful": 1,
+          "inappropriate": 0
+        },
+        "submitted_at": "2022-11-18T20:31:34Z",
+        "modified_at": "2026-11-15T13:16:11Z",
+        "reviewer_attributes": [],
+        "is_incentivized": false,
+        "submitted_utc": 1668803494.0,
+        "modified_utc": 1794748571.0
+      }
+    ]
+  },
+  "entities": [
+    "variety of pieces",
+    "instruction clarity",
+    "ease of assembly",
+    "compatibility with other sets",
+    "durability"
+  ],
+  "entities_with_sentiment": [
+    {
+      "entity_id": "variety of pieces",
+      "overall_sentiment": "POSITIVE",
+      "positive_percent": 94.7
+    },
+    {
+      "entity_id": "instruction clarity",
+      "overall_sentiment": "POSITIVE",
+      "positive_percent": 100.0
+    },
+    {
+      "entity_id": "ease of assembly",
+      "overall_sentiment": "POSITIVE",
+      "positive_percent": 100.0
+    },
+    {
+      "entity_id": "compatibility with other sets",
+      "overall_sentiment": "POSITIVE",
+      "positive_percent": 100.0
+    },
+    {
+      "entity_id": "durability",
+      "overall_sentiment": "NEGATIVE",
+      "positive_percent": 33.3
+    }
+  ],
+  "metadata": {
+    "has_verified": true,
+    "has_photos": true,
+    "has_videos": false,
+    "has_entities": true
+  }
+}

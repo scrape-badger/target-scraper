@@ -1,0 +1,394 @@
+{
+  "page": 0,
+  "size": 10,
+  "total_results": 8,
+  "total_pages": 1,
+  "first_page": true,
+  "last_page": true,
+  "results": [
+    {
+      "id": "4590f875-e063-439a-a23f-b0502f7741ad",
+      "external_id": "408cf641-08ab-5229-bf49-1bb97c77ffd6",
+      "is_syndicated": false,
+      "channel": "TARGET",
+      "author": {
+        "external_id": "7977923113",
+        "nickname": "Foxx"
+      },
+      "text": "Does it come with a set of wheels (tires/axle) to build vehicles?",
+      "feedback": {
+        "helpful": 0,
+        "unhelpful": 0
+      },
+      "status": "APPROVED",
+      "submitted_at": "2026-10-31T07:11:08.540000Z",
+      "modified_at": "2026-11-03T03:10:58.515000Z",
+      "tcins": [
+        "52699306"
+      ],
+      "answers": [
+        {
+          "id": "1b4d91a4-6923-4efa-9e13-7948204ce0fe",
+          "question_id": "4590f875-e063-439a-a23f-b0502f7741ad",
+          "external_id": "96cfa107-6279-5e20-a627-fb165b82e08b",
+          "is_syndicated": false,
+          "author": {
+            "external_id": "BRAND_ANSWERS_LEGOCS",
+            "nickname": "LEGO Customer Service",
+            "badges": [
+              "BRAND_EXPERT"
+            ]
+          },
+          "text": "Yes! Our Classic Creative Suitcase comes with a selection of colorful pieces, including building bricks, shapes, eyes, and wheels. You will have all you need to build a little car, or other vehicles. - Sien, LEGO® Customer Service",
+          "feedback": {
+            "helpful": 0,
+            "unhelpful": 0
+          },
+          "status": "APPROVED",
+          "submitted_at": "2026-10-31T09:14:01Z",
+          "modified_at": "2026-11-03T04:15:56.609000Z",
+          "submitted_utc": 1793438041.0,
+          "modified_utc": 1793679356.609
+        }
+      ],
+      "submitted_utc": 1793430668.54,
+      "modified_utc": 1793675458.515
+    },
+    {
+      "id": "d7f169ca-7401-4f9a-ac59-3b313daa8634",
+      "external_id": "bc6523e2-20d3-588f-9069-0ad3f382be55",
+      "is_syndicated": false,
+      "channel": "TARGET",
+      "author": {
+        "external_id": "2461288443",
+        "nickname": "Grammawheeles"
+      },
+      "text": "Does it have a base plate.",
+      "feedback": {
+        "helpful": 0,
+        "unhelpful": 0
+      },
+      "status": "APPROVED",
+      "submitted_at": "2026-07-10T04:16:59.394000Z",
+      "modified_at": "2026-07-13T03:32:01.853000Z",
+      "tcins": [
+        "52699306"
+      ],
+      "answers": [
+        {
+          "id": "ca3959b6-a847-4a6d-a3b8-112b1f1c8aec",
+          "question_id": "d7f169ca-7401-4f9a-ac59-3b313daa8634",
+          "external_id": "bbfda137-8f74-5f4c-97f2-bcf915969de5",
+          "is_syndicated": false,
+          "author": {
+            "external_id": "BRAND_ANSWERS_LEGOCS",
+            "nickname": "LEGO Customer Service",
+            "badges": [
+              "BRAND_EXPERT"
+            ]
+          },
+          "text": "The Creative Suitcase does not include a base plate, but you can always get one for your future creations! - Elizabeth, LEGO® Customer Service",
+          "feedback": {
+            "helpful": 3,
+            "unhelpful": 0
+          },
+          "status": "APPROVED",
+          "submitted_at": "2026-07-10T16:00:32Z",
+          "modified_at": "2026-11-26T00:46:31.936000Z",
+          "submitted_utc": 1783699232.0,
+          "modified_utc": 1795653991.936
+        }
+      ],
+      "submitted_utc": 1783657019.394,
+      "modified_utc": 1783913521.853
+    },
+    {
+      "id": "3ac73c42-94da-4425-89d1-d9268c7fa180",
+      "external_id": "4413ab39-e17e-5c06-ab4c-ef08cd941697",
+      "is_syndicated": false,
+      "channel": "TARGET",
+      "author": {
+        "external_id": "3916992003",
+        "nickname": "Deb B"
+      },
+      "text": "What are the dimensions of the storage box?",
+      "feedback": {
+        "helpful": 0,
+        "unhelpful": 0
+      },
+      "status": "APPROVED",
+      "submitted_at": "2026-03-30T02:36:30.558000Z",
+      "modified_at": "2026-04-02T03:08:56.640000Z",
+      "tcins": [
+        "52699306"
+      ],
+      "answers": [
+        {
+          "id": "71ba0dc9-e225-480e-bb91-2332508b4775",
+          "question_id": "3ac73c42-94da-4425-89d1-d9268c7fa180",
+          "external_id": "d78d29ae-65e3-5158-8585-3f62440b1084",
+          "is_syndicated": false,
+          "author": {
+            "external_id": "BRAND_ANSWERS_LEGOCS",
+            "nickname": "LEGO Customer Service",
+            "badges": [
+              "BRAND_EXPERT"
+            ]
+          },
+          "text": "The LEGO Classic Creative Suitcase 10713 box measures approximately 26 cm high, 28 cm wide, and 6 cm deep (roughly 10\" x 11\" x 2\").",
+          "feedback": {
+            "helpful": 1,
+            "unhelpful": 0
+          },
+          "status": "APPROVED",
+          "submitted_at": "2026-03-30T06:33:31Z",
+          "modified_at": "2026-12-01T04:33:01.067000Z",
+          "submitted_utc": 1774852411.0,
+          "modified_utc": 1796099581.067
+        }
+      ],
+      "submitted_utc": 1774838190.558,
+      "modified_utc": 1775099336.64
+    },
+    {
+      "id": "ec527bfa-d61c-4b5b-9189-f3ecb87d9f1d",
+      "external_id": "4b88f95f-d2c7-5dd3-980b-c3a7970400ee",
+      "is_syndicated": false,
+      "channel": "TARGET",
+      "author": {
+        "external_id": "1594649220",
+        "nickname": "Ivonka"
+      },
+      "text": "How many bags of legos are inside the box?",
+      "feedback": {
+        "helpful": 0,
+        "unhelpful": 0
+      },
+      "status": "APPROVED",
+      "submitted_at": "2026-02-08T17:40:14.819000Z",
+      "modified_at": "2026-02-11T03:09:31.167000Z",
+      "tcins": [
+        "52699306"
+      ],
+      "answers": [
+        {
+          "id": "8b941b78-6f97-4d5a-9a7b-28815803efd4",
+          "question_id": "ec527bfa-d61c-4b5b-9189-f3ecb87d9f1d",
+          "external_id": "9db47d2d-82f4-5c47-836b-915756b4a89a",
+          "is_syndicated": false,
+          "author": {
+            "external_id": "BRAND_ANSWERS_LEGOCS",
+            "nickname": "LEGO Customer Service",
+            "badges": [
+              "BRAND_EXPERT"
+            ]
+          },
+          "text": "The LEGO Classic Creative Suitcase (10713) contains 4 bags of LEGO bricks inside the case.",
+          "feedback": {
+            "helpful": 1,
+            "unhelpful": 1
+          },
+          "status": "APPROVED",
+          "submitted_at": "2026-02-09T10:28:02Z",
+          "modified_at": "2026-08-08T21:29:12.940000Z",
+          "submitted_utc": 1770632882.0,
+          "modified_utc": 1786224552.94
+        }
+      ],
+      "submitted_utc": 1770572414.819,
+      "modified_utc": 1770779371.167
+    },
+    {
+      "id": "3d1e714c-1c63-454f-96df-cd5c4f960ef8",
+      "external_id": "8b078598-c99e-5902-a507-637fe5d83615",
+      "is_syndicated": false,
+      "channel": "TARGET",
+      "author": {
+        "external_id": "20060524959",
+        "nickname": "Ellen"
+      },
+      "text": "What size are the legos?  I'm looking for the smallest legos.",
+      "feedback": {
+        "helpful": 0,
+        "unhelpful": 0
+      },
+      "status": "APPROVED",
+      "submitted_at": "2025-12-15T22:59:11.174000Z",
+      "modified_at": "2025-12-19T03:19:36.636000Z",
+      "tcins": [
+        "52699306"
+      ],
+      "answers": [
+        {
+          "id": "362cdd20-8c91-40be-b758-44b90a23e7b7",
+          "question_id": "3d1e714c-1c63-454f-96df-cd5c4f960ef8",
+          "external_id": "636c002e-2f9a-53d7-94e8-1a47b5077fb9",
+          "is_syndicated": false,
+          "author": {
+            "external_id": "BRAND_ANSWERS_LEGOCS",
+            "nickname": "LEGO Customer Service",
+            "badges": [
+              "BRAND_EXPERT"
+            ]
+          },
+          "text": "LEGO® Set 10713, the Creative Suitcase, contains a variety of standard LEGO bricks in many sizes, from tiny 1x1s up to 2x8s and plates, plus special pieces like eyes, wheels, and slopes. The brick sizes vary widely.",
+          "feedback": {
+            "helpful": 1,
+            "unhelpful": 2
+          },
+          "status": "APPROVED",
+          "submitted_at": "2025-12-16T07:43:01Z",
+          "modified_at": "2026-08-08T21:29:18.043000Z",
+          "submitted_utc": 1765870981.0,
+          "modified_utc": 1786224558.043
+        }
+      ],
+      "submitted_utc": 1765839551.174,
+      "modified_utc": 1766114376.636
+    },
+    {
+      "id": "90fe2837-bcc8-40ba-8397-88d21185bc42",
+      "external_id": "c1ef60be-611a-547f-91b6-3197b2c3a263",
+      "is_syndicated": false,
+      "channel": "TARGET",
+      "author": {
+        "external_id": "20134344452",
+        "nickname": "Jo Anne"
+      },
+      "text": "What age is the starter kit appropriate for?",
+      "feedback": {
+        "helpful": 0,
+        "unhelpful": 0
+      },
+      "status": "APPROVED",
+      "submitted_at": "2025-12-01T16:54:15.838000Z",
+      "modified_at": "2025-12-04T03:27:49.589000Z",
+      "tcins": [
+        "52699306"
+      ],
+      "answers": [
+        {
+          "id": "685cc82d-d93b-484f-a5d4-6a7e02dbe1d1",
+          "question_id": "90fe2837-bcc8-40ba-8397-88d21185bc42",
+          "external_id": "bf284e39-75ba-5a10-a2a6-4b0f1eea043c",
+          "is_syndicated": false,
+          "author": {
+            "external_id": "BRAND_ANSWERS_LEGOCS",
+            "nickname": "LEGO Customer Service",
+            "badges": [
+              "BRAND_EXPERT"
+            ]
+          },
+          "text": "Hi there! The Creative Suitcase is recommended for builders aged 4 and up. For younger ones, we suggest LEGO® DUPLO®. -Coryne, LEGO® Customer Service",
+          "feedback": {
+            "helpful": 1,
+            "unhelpful": 0
+          },
+          "status": "APPROVED",
+          "submitted_at": "2025-12-01T20:22:33Z",
+          "modified_at": "2026-11-06T19:07:07.200000Z",
+          "submitted_utc": 1764620553.0,
+          "modified_utc": 1793992027.2
+        }
+      ],
+      "submitted_utc": 1764608055.838,
+      "modified_utc": 1764818869.589
+    },
+    {
+      "id": "bc034bdb-5511-406c-b4f9-3ae1a6c5768c",
+      "external_id": "7851c04a-2dcc-5100-9a18-1e5915fd5386",
+      "is_syndicated": false,
+      "channel": "TARGET",
+      "author": {
+        "external_id": "77983319",
+        "nickname": "Bailee"
+      },
+      "text": "Does it come with a tool to take them apart?",
+      "feedback": {
+        "helpful": 0,
+        "unhelpful": 0
+      },
+      "status": "APPROVED",
+      "submitted_at": "2025-11-26T14:54:46.863000Z",
+      "modified_at": "2025-11-29T03:13:54.141000Z",
+      "tcins": [
+        "52699306"
+      ],
+      "answers": [
+        {
+          "id": "b8c590a3-87b9-485b-bb53-78ebba128d40",
+          "question_id": "bc034bdb-5511-406c-b4f9-3ae1a6c5768c",
+          "external_id": "0987398a-4e7b-5b2f-bbe9-9bb8a490be14",
+          "is_syndicated": false,
+          "author": {
+            "external_id": "BRAND_ANSWERS_LEGOCS",
+            "nickname": "LEGO Customer Service",
+            "badges": [
+              "BRAND_EXPERT"
+            ]
+          },
+          "text": "Hi there! This Creative Suitcase set doesn't come with a Brick Separator tool. - John, LEGO® Customer Service",
+          "feedback": {
+            "helpful": 0,
+            "unhelpful": 0
+          },
+          "status": "APPROVED",
+          "submitted_at": "2025-11-26T17:55:31Z",
+          "modified_at": "2025-11-29T03:42:35.135000Z",
+          "submitted_utc": 1764179731.0,
+          "modified_utc": 1764387755.135
+        }
+      ],
+      "submitted_utc": 1764168886.863,
+      "modified_utc": 1764386034.141
+    },
+    {
+      "id": "495f4fb1-847e-46f1-ac32-bdd6bbb01f8f",
+      "external_id": "9c8f4333-83a9-5ace-a37d-d6bd2360a1ea",
+      "is_syndicated": false,
+      "channel": "TARGET",
+      "author": {
+        "external_id": "8023801103",
+        "nickname": "Harshitha"
+      },
+      "text": "Does it come with a book of ideas to build?",
+      "feedback": {
+        "helpful": 0,
+        "unhelpful": 0
+      },
+      "status": "APPROVED",
+      "submitted_at": "2025-03-01T00:24:10.823000Z",
+      "modified_at": "2025-08-22T09:02:25.770000Z",
+      "tcins": [
+        "52699306"
+      ],
+      "answers": [
+        {
+          "id": "64ec3298-8813-4786-bcea-8247fe72fbf9",
+          "question_id": "495f4fb1-847e-46f1-ac32-bdd6bbb01f8f",
+          "external_id": "1718d8ce-9d28-5715-932f-ec27368cfcd5",
+          "is_syndicated": false,
+          "author": {
+            "external_id": "BRAND_ANSWERS_LEGOCS",
+            "nickname": "LEGO Customer Service",
+            "badges": [
+              "BRAND_EXPERT"
+            ]
+          },
+          "text": "Hi there! Yes, it comes with the building instructions. – Alina, LEGO® Customer Service",
+          "feedback": {
+            "helpful": 1,
+            "unhelpful": 0
+          },
+          "status": "APPROVED",
+          "submitted_at": "2025-03-03T10:12:32Z",
+          "modified_at": "2026-12-01T04:03:28.480000Z",
+          "submitted_utc": 1740996752.0,
+          "modified_utc": 1796097808.48
+        }
+      ],
+      "submitted_utc": 1740788650.823,
+      "modified_utc": 1755853345.77
+    }
+  ]
+}

@@ -1,0 +1,1058 @@
+{
+  "store": {
+    "store_id": "1375",
+    "location_name": "Mpls Nicollet Mall",
+    "status": "Open",
+    "is_test_location": false,
+    "geofence": {
+      "latitude": 44.975017,
+      "longitude": -93.274104,
+      "radius": 171
+    },
+    "mailing_address": {
+      "address_line1": "900 Nicollet Mall",
+      "city": "Minneapolis",
+      "country": "United States of America",
+      "country_code": "US",
+      "county": "Hennepin",
+      "state": "Minnesota",
+      "postal_code": "55403-2530",
+      "region": "MN"
+    },
+    "main_voice_phone_number": "612-338-0085",
+    "capabilities": [
+      {
+        "capability_code": "Fresh Grocery",
+        "capability_name": "Fresh Grocery",
+        "effective_date": "2008-10-08"
+      },
+      {
+        "capability_code": "Opt",
+        "capability_name": "Target Optical",
+        "effective_date": "2004-10-02"
+      },
+      {
+        "capability_code": "Starbucks",
+        "capability_name": "Starbucks Cafe",
+        "effective_date": "2004-10-02"
+      },
+      {
+        "capability_code": "Store Pickup",
+        "capability_name": "Store Pickup",
+        "effective_date": "2019-02-28"
+      },
+      {
+        "capability_code": "WIC",
+        "capability_name": "Accepts WIC",
+        "effective_date": "2013-05-01"
+      },
+      {
+        "capability_code": "CVS pharmacy",
+        "capability_name": "CVS pharmacy",
+        "effective_date": "2016-05-19"
+      },
+      {
+        "capability_code": "Drive Up",
+        "capability_name": "Drive Up",
+        "effective_date": "2021-07-14"
+      },
+      {
+        "capability_code": "Shipt Delivery",
+        "capability_name": "Shipt Delivery",
+        "effective_date": "2018-03-16"
+      },
+      {
+        "capability_code": "Future Col",
+        "capability_name": "Future Collective",
+        "effective_date": "2024-06-06"
+      },
+      {
+        "capability_code": "KBB by Kahlana",
+        "capability_name": "KBB by Kahlana",
+        "effective_date": "2026-04-22"
+      },
+      {
+        "capability_code": "Champion",
+        "capability_name": "Champion",
+        "effective_date": "2026-01-19"
+      },
+      {
+        "capability_code": "Hollister",
+        "capability_name": "The Hollister Collection at Target",
+        "effective_date": "2026-06-18"
+      },
+      {
+        "capability_code": "Roblox Exp",
+        "capability_name": "Roblox Experience",
+        "effective_date": "2026-07-12"
+      },
+      {
+        "capability_code": "Beauty Studio",
+        "capability_name": "Target Beauty Studio",
+        "effective_date": "2026-09-10"
+      },
+      {
+        "capability_code": "DB Full",
+        "capability_name": "Dairy Boy by Hanes Full Assortment",
+        "effective_date": "2026-11-10",
+        "expiration_date": "2026-12-13"
+      }
+    ],
+    "contact_information": [
+      {
+        "building_area": "Capability",
+        "capability": "Opt",
+        "telephone_type": "VOICE",
+        "is_international_phone_number": false,
+        "telephone_number": "612-338-7551"
+      },
+      {
+        "building_area": "Capability",
+        "capability": "CVS pharmacy",
+        "telephone_type": "VOICE",
+        "is_international_phone_number": false,
+        "telephone_number": "612-338-5215"
+      },
+      {
+        "building_area": "Capability",
+        "capability": "CVS pharmacy",
+        "telephone_type": "FAX",
+        "is_international_phone_number": false,
+        "telephone_number": "612-354-5188"
+      },
+      {
+        "building_area": "MAIN",
+        "telephone_type": "VOICE",
+        "is_international_phone_number": false,
+        "telephone_number": "612-338-0085"
+      },
+      {
+        "building_area": "MAIN",
+        "telephone_type": "FAX",
+        "is_international_phone_number": false,
+        "telephone_number": "612-354-5187"
+      }
+    ],
+    "physical_specifications": {
+      "total_building_area": 158193,
+      "merchandise_level": 2,
+      "format": "Pfresh"
+    },
+    "geographic_specifications": {
+      "latitude": 44.975017,
+      "longitude": -93.274104,
+      "time_zone_code": "CST",
+      "time_zone_description": "Central Std Time",
+      "time_zone_utc_offset_name": "UTC-06",
+      "time_zone_offset_hours": "06:00:00",
+      "is_daylight_savings_time_recognized": true,
+      "iso_time_zone_code": "America/Chicago"
+    },
+    "miscellaneous": {
+      "google_cid": "https://maps.google.com/maps?cid=17670872680649818414"
+    },
+    "rolling_operating_hours": {
+      "main_hours": {
+        "days": [
+          {
+            "sequence_number": "1",
+            "date": "2026-12-01",
+            "day_name": "Tuesday",
+            "event_name": "Wk1 Christmas",
+            "is_open": true,
+            "hours": [
+              {
+                "begin_date": "2026-12-01",
+                "begin_time": "07:00:00",
+                "end_date": "2026-12-01",
+                "end_time": "21:00:00"
+              }
+            ]
+          },
+          {
+            "sequence_number": "2",
+            "date": "2026-12-02",
+            "day_name": "Wednesday",
+            "event_name": "Wk1 Christmas",
+            "is_open": true,
+            "hours": [
+              {
+                "begin_date": "2026-12-02",
+                "begin_time": "07:00:00",
+                "end_date": "2026-12-02",
+                "end_time": "21:00:00"
+              }
+            ]
+          },
+          {
+            "sequence_number": "3",
+            "date": "2026-12-03",
+            "day_name": "Thursday",
+            "event_name": "Wk1 Christmas",
+            "is_open": true,
+            "hours": [
+              {
+                "begin_date": "2026-12-03",
+                "begin_time": "07:00:00",
+                "end_date": "2026-12-03",
+                "end_time": "21:00:00"
+              }
+            ]
+          },
+          {
+            "sequence_number": "4",
+            "date": "2026-12-04",
+            "day_name": "Friday",
+            "event_name": "Wk1 Christmas",
+            "is_open": true,
+            "hours": [
+              {
+                "begin_date": "2026-12-04",
+                "begin_time": "07:00:00",
+                "end_date": "2026-12-04",
+                "end_time": "21:00:00"
+              }
+            ]
+          },
+          {
+            "sequence_number": "5",
+            "date": "2026-12-05",
+            "day_name": "Saturday",
+            "event_name": "Wk1 Christmas",
+            "is_open": true,
+            "hours": [
+              {
+                "begin_date": "2026-12-05",
+                "begin_time": "07:00:00",
+                "end_date": "2026-12-05",
+                "end_time": "21:00:00"
+              }
+            ]
+          },
+          {
+            "sequence_number": "6",
+            "date": "2026-12-06",
+            "day_name": "Sunday",
+            "event_name": "Wk2 Christmas",
+            "is_open": true,
+            "hours": [
+              {
+                "begin_date": "2026-12-06",
+                "begin_time": "08:00:00",
+                "end_date": "2026-12-06",
+                "end_time": "20:00:00"
+              }
+            ]
+          },
+          {
+            "sequence_number": "7",
+            "date": "2026-12-07",
+            "day_name": "Monday",
+            "event_name": "Wk2 Christmas",
+            "is_open": true,
+            "hours": [
+              {
+                "begin_date": "2026-12-07",
+                "begin_time": "07:00:00",
+                "end_date": "2026-12-07",
+                "end_time": "21:00:00"
+              }
+            ]
+          },
+          {
+            "sequence_number": "8",
+            "date": "2026-12-08",
+            "day_name": "Tuesday",
+            "event_name": "Wk2 Christmas",
+            "is_open": true,
+            "hours": [
+              {
+                "begin_date": "2026-12-08",
+                "begin_time": "07:00:00",
+                "end_date": "2026-12-08",
+                "end_time": "21:00:00"
+              }
+            ]
+          },
+          {
+            "sequence_number": "9",
+            "date": "2026-12-09",
+            "day_name": "Wednesday",
+            "event_name": "Wk2 Christmas",
+            "is_open": true,
+            "hours": [
+              {
+                "begin_date": "2026-12-09",
+                "begin_time": "07:00:00",
+                "end_date": "2026-12-09",
+                "end_time": "21:00:00"
+              }
+            ]
+          },
+          {
+            "sequence_number": "10",
+            "date": "2026-12-10",
+            "day_name": "Thursday",
+            "event_name": "Wk2 Christmas",
+            "is_open": true,
+            "hours": [
+              {
+                "begin_date": "2026-12-10",
+                "begin_time": "07:00:00",
+                "end_date": "2026-12-10",
+                "end_time": "21:00:00"
+              }
+            ]
+          },
+          {
+            "sequence_number": "11",
+            "date": "2026-12-11",
+            "day_name": "Friday",
+            "event_name": "Wk2 Christmas",
+            "is_open": true,
+            "hours": [
+              {
+                "begin_date": "2026-12-11",
+                "begin_time": "07:00:00",
+                "end_date": "2026-12-11",
+                "end_time": "21:00:00"
+              }
+            ]
+          },
+          {
+            "sequence_number": "12",
+            "date": "2026-12-12",
+            "day_name": "Saturday",
+            "event_name": "Wk2 Christmas",
+            "is_open": true,
+            "hours": [
+              {
+                "begin_date": "2026-12-12",
+                "begin_time": "07:00:00",
+                "end_date": "2026-12-12",
+                "end_time": "21:00:00"
+              }
+            ]
+          },
+          {
+            "sequence_number": "13",
+            "date": "2026-12-13",
+            "day_name": "Sunday",
+            "event_name": "Wk3 Christmas",
+            "is_open": true,
+            "hours": [
+              {
+                "begin_date": "2026-12-13",
+                "begin_time": "08:00:00",
+                "end_date": "2026-12-13",
+                "end_time": "20:00:00"
+              }
+            ]
+          },
+          {
+            "sequence_number": "14",
+            "date": "2026-12-14",
+            "day_name": "Monday",
+            "event_name": "Wk3 Christmas",
+            "is_open": true,
+            "hours": [
+              {
+                "begin_date": "2026-12-14",
+                "begin_time": "07:00:00",
+                "end_date": "2026-12-14",
+                "end_time": "21:00:00"
+              }
+            ]
+          }
+        ]
+      },
+      "capability_hours": [
+        {
+          "capability_code": "Opt",
+          "days": [
+            {
+              "sequence_number": "1",
+              "date": "2026-12-01",
+              "day_name": "Tuesday",
+              "is_open": true,
+              "hours": [
+                {
+                  "begin_date": "2026-12-01",
+                  "begin_time": "09:00:00",
+                  "end_date": "2026-12-01",
+                  "end_time": "19:00:00"
+                }
+              ]
+            },
+            {
+              "sequence_number": "2",
+              "date": "2026-12-02",
+              "day_name": "Wednesday",
+              "is_open": true,
+              "hours": [
+                {
+                  "begin_date": "2026-12-02",
+                  "begin_time": "09:00:00",
+                  "end_date": "2026-12-02",
+                  "end_time": "19:00:00"
+                }
+              ]
+            },
+            {
+              "sequence_number": "3",
+              "date": "2026-12-03",
+              "day_name": "Thursday",
+              "is_open": true,
+              "hours": [
+                {
+                  "begin_date": "2026-12-03",
+                  "begin_time": "09:00:00",
+                  "end_date": "2026-12-03",
+                  "end_time": "19:00:00"
+                }
+              ]
+            },
+            {
+              "sequence_number": "4",
+              "date": "2026-12-04",
+              "day_name": "Friday",
+              "is_open": true,
+              "hours": [
+                {
+                  "begin_date": "2026-12-04",
+                  "begin_time": "09:00:00",
+                  "end_date": "2026-12-04",
+                  "end_time": "19:00:00"
+                }
+              ]
+            },
+            {
+              "sequence_number": "5",
+              "date": "2026-12-05",
+              "day_name": "Saturday",
+              "is_open": true,
+              "hours": [
+                {
+                  "begin_date": "2026-12-05",
+                  "begin_time": "09:00:00",
+                  "end_date": "2026-12-05",
+                  "end_time": "18:00:00"
+                }
+              ]
+            },
+            {
+              "sequence_number": "6",
+              "date": "2026-12-06",
+              "day_name": "Sunday",
+              "is_open": false
+            },
+            {
+              "sequence_number": "7",
+              "date": "2026-12-07",
+              "day_name": "Monday",
+              "is_open": true,
+              "hours": [
+                {
+                  "begin_date": "2026-12-07",
+                  "begin_time": "09:00:00",
+                  "end_date": "2026-12-07",
+                  "end_time": "19:00:00"
+                }
+              ]
+            },
+            {
+              "sequence_number": "8",
+              "date": "2026-12-08",
+              "day_name": "Tuesday",
+              "is_open": true,
+              "hours": [
+                {
+                  "begin_date": "2026-12-08",
+                  "begin_time": "09:00:00",
+                  "end_date": "2026-12-08",
+                  "end_time": "19:00:00"
+                }
+              ]
+            },
+            {
+              "sequence_number": "9",
+              "date": "2026-12-09",
+              "day_name": "Wednesday",
+              "is_open": true,
+              "hours": [
+                {
+                  "begin_date": "2026-12-09",
+                  "begin_time": "09:00:00",
+                  "end_date": "2026-12-09",
+                  "end_time": "19:00:00"
+                }
+              ]
+            },
+            {
+              "sequence_number": "10",
+              "date": "2026-12-10",
+              "day_name": "Thursday",
+              "is_open": true,
+              "hours": [
+                {
+                  "begin_date": "2026-12-10",
+                  "begin_time": "09:00:00",
+                  "end_date": "2026-12-10",
+                  "end_time": "19:00:00"
+                }
+              ]
+            },
+            {
+              "sequence_number": "11",
+              "date": "2026-12-11",
+              "day_name": "Friday",
+              "is_open": true,
+              "hours": [
+                {
+                  "begin_date": "2026-12-11",
+                  "begin_time": "09:00:00",
+                  "end_date": "2026-12-11",
+                  "end_time": "19:00:00"
+                }
+              ]
+            },
+            {
+              "sequence_number": "12",
+              "date": "2026-12-12",
+              "day_name": "Saturday",
+              "is_open": true,
+              "hours": [
+                {
+                  "begin_date": "2026-12-12",
+                  "begin_time": "09:00:00",
+                  "end_date": "2026-12-12",
+                  "end_time": "18:00:00"
+                }
+              ]
+            },
+            {
+              "sequence_number": "13",
+              "date": "2026-12-13",
+              "day_name": "Sunday",
+              "is_open": false
+            },
+            {
+              "sequence_number": "14",
+              "date": "2026-12-14",
+              "day_name": "Monday",
+              "is_open": true,
+              "hours": [
+                {
+                  "begin_date": "2026-12-14",
+                  "begin_time": "09:00:00",
+                  "end_date": "2026-12-14",
+                  "end_time": "19:00:00"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "capability_code": "Starbucks",
+          "days": [
+            {
+              "sequence_number": "1",
+              "date": "2026-12-01",
+              "day_name": "Tuesday",
+              "is_open": true,
+              "event_name": "Wk1 Christmas",
+              "hours": [
+                {
+                  "begin_date": "2026-12-01",
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-01",
+                  "end_time": "20:00:00"
+                }
+              ]
+            },
+            {
+              "sequence_number": "2",
+              "date": "2026-12-02",
+              "day_name": "Wednesday",
+              "is_open": true,
+              "event_name": "Wk1 Christmas",
+              "hours": [
+                {
+                  "begin_date": "2026-12-02",
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-02",
+                  "end_time": "20:00:00"
+                }
+              ]
+            },
+            {
+              "sequence_number": "3",
+              "date": "2026-12-03",
+              "day_name": "Thursday",
+              "is_open": true,
+              "event_name": "Wk1 Christmas",
+              "hours": [
+                {
+                  "begin_date": "2026-12-03",
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-03",
+                  "end_time": "20:00:00"
+                }
+              ]
+            },
+            {
+              "sequence_number": "4",
+              "date": "2026-12-04",
+              "day_name": "Friday",
+              "is_open": true,
+              "event_name": "Wk1 Christmas",
+              "hours": [
+                {
+                  "begin_date": "2026-12-04",
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-04",
+                  "end_time": "20:00:00"
+                }
+              ]
+            },
+            {
+              "sequence_number": "5",
+              "date": "2026-12-05",
+              "day_name": "Saturday",
+              "is_open": true,
+              "event_name": "Wk1 Christmas",
+              "hours": [
+                {
+                  "begin_date": "2026-12-05",
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-05",
+                  "end_time": "20:00:00"
+                }
+              ]
+            },
+            {
+              "sequence_number": "6",
+              "date": "2026-12-06",
+              "day_name": "Sunday",
+              "is_open": true,
+              "event_name": "Wk2 Christmas",
+              "hours": [
+                {
+                  "begin_date": "2026-12-06",
+                  "begin_time": "08:00:00",
+                  "end_date": "2026-12-06",
+                  "end_time": "19:00:00"
+                }
+              ]
+            },
+            {
+              "sequence_number": "7",
+              "date": "2026-12-07",
+              "day_name": "Monday",
+              "is_open": true,
+              "event_name": "Wk2 Christmas",
+              "hours": [
+                {
+                  "begin_date": "2026-12-07",
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-07",
+                  "end_time": "20:00:00"
+                }
+              ]
+            },
+            {
+              "sequence_number": "8",
+              "date": "2026-12-08",
+              "day_name": "Tuesday",
+              "is_open": true,
+              "event_name": "Wk2 Christmas",
+              "hours": [
+                {
+                  "begin_date": "2026-12-08",
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-08",
+                  "end_time": "20:00:00"
+                }
+              ]
+            },
+            {
+              "sequence_number": "9",
+              "date": "2026-12-09",
+              "day_name": "Wednesday",
+              "is_open": true,
+              "event_name": "Wk2 Christmas",
+              "hours": [
+                {
+                  "begin_date": "2026-12-09",
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-09",
+                  "end_time": "20:00:00"
+                }
+              ]
+            },
+            {
+              "sequence_number": "10",
+              "date": "2026-12-10",
+              "day_name": "Thursday",
+              "is_open": true,
+              "event_name": "Wk2 Christmas",
+              "hours": [
+                {
+                  "begin_date": "2026-12-10",
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-10",
+                  "end_time": "20:00:00"
+                }
+              ]
+            },
+            {
+              "sequence_number": "11",
+              "date": "2026-12-11",
+              "day_name": "Friday",
+              "is_open": true,
+              "event_name": "Wk2 Christmas",
+              "hours": [
+                {
+                  "begin_date": "2026-12-11",
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-11",
+                  "end_time": "20:00:00"
+                }
+              ]
+            },
+            {
+              "sequence_number": "12",
+              "date": "2026-12-12",
+              "day_name": "Saturday",
+              "is_open": true,
+              "event_name": "Wk2 Christmas",
+              "hours": [
+                {
+                  "begin_date": "2026-12-12",
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-12",
+                  "end_time": "20:00:00"
+                }
+              ]
+            },
+            {
+              "sequence_number": "13",
+              "date": "2026-12-13",
+              "day_name": "Sunday",
+              "is_open": true,
+              "event_name": "Wk3 Christmas",
+              "hours": [
+                {
+                  "begin_date": "2026-12-13",
+                  "begin_time": "08:00:00",
+                  "end_date": "2026-12-13",
+                  "end_time": "19:00:00"
+                }
+              ]
+            },
+            {
+              "sequence_number": "14",
+              "date": "2026-12-14",
+              "day_name": "Monday",
+              "is_open": true,
+              "event_name": "Wk3 Christmas",
+              "hours": [
+                {
+                  "begin_date": "2026-12-14",
+                  "begin_time": "07:00:00",
+                  "end_date": "2026-12-14",
+                  "end_time": "20:00:00"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "capability_code": "CVS pharmacy",
+          "days": [
+            {
+              "sequence_number": "1",
+              "date": "2026-12-01",
+              "day_name": "Tuesday",
+              "is_open": true,
+              "hours": [
+                {
+                  "begin_date": "2026-12-01",
+                  "begin_time": "08:00:00",
+                  "end_date": "2026-12-01",
+                  "end_time": "13:30:00"
+                },
+                {
+                  "begin_date": "2026-12-01",
+                  "begin_time": "14:00:00",
+                  "end_date": "2026-12-01",
+                  "end_time": "18:00:00"
+                }
+              ]
+            },
+            {
+              "sequence_number": "2",
+              "date": "2026-12-02",
+              "day_name": "Wednesday",
+              "is_open": true,
+              "hours": [
+                {
+                  "begin_date": "2026-12-02",
+                  "begin_time": "08:00:00",
+                  "end_date": "2026-12-02",
+                  "end_time": "13:30:00"
+                },
+                {
+                  "begin_date": "2026-12-02",
+                  "begin_time": "14:00:00",
+                  "end_date": "2026-12-02",
+                  "end_time": "18:00:00"
+                }
+              ]
+            },
+            {
+              "sequence_number": "3",
+              "date": "2026-12-03",
+              "day_name": "Thursday",
+              "is_open": true,
+              "hours": [
+                {
+                  "begin_date": "2026-12-03",
+                  "begin_time": "08:00:00",
+                  "end_date": "2026-12-03",
+                  "end_time": "13:30:00"
+                },
+                {
+                  "begin_date": "2026-12-03",
+                  "begin_time": "14:00:00",
+                  "end_date": "2026-12-03",
+                  "end_time": "18:00:00"
+                }
+              ]
+            },
+            {
+              "sequence_number": "4",
+              "date": "2026-12-04",
+              "day_name": "Friday",
+              "is_open": true,
+              "hours": [
+                {
+                  "begin_date": "2026-12-04",
+                  "begin_time": "08:00:00",
+                  "end_date": "2026-12-04",
+                  "end_time": "13:30:00"
+                },
+                {
+                  "begin_date": "2026-12-04",
+                  "begin_time": "14:00:00",
+                  "end_date": "2026-12-04",
+                  "end_time": "18:00:00"
+                }
+              ]
+            },
+            {
+              "sequence_number": "5",
+              "date": "2026-12-05",
+              "day_name": "Saturday",
+              "is_open": true,
+              "hours": [
+                {
+                  "begin_date": "2026-12-05",
+                  "begin_time": "10:00:00",
+                  "end_date": "2026-12-05",
+                  "end_time": "13:30:00"
+                },
+                {
+                  "begin_date": "2026-12-05",
+                  "begin_time": "14:00:00",
+                  "end_date": "2026-12-05",
+                  "end_time": "18:00:00"
+                }
+              ]
+            },
+            {
+              "sequence_number": "6",
+              "date": "2026-12-06",
+              "day_name": "Sunday",
+              "is_open": true,
+              "hours": [
+                {
+                  "begin_date": "2026-12-06",
+                  "begin_time": "11:00:00",
+                  "end_date": "2026-12-06",
+                  "end_time": "13:30:00"
+                },
+                {
+                  "begin_date": "2026-12-06",
+                  "begin_time": "14:00:00",
+                  "end_date": "2026-12-06",
+                  "end_time": "17:00:00"
+                }
+              ]
+            },
+            {
+              "sequence_number": "7",
+              "date": "2026-12-07",
+              "day_name": "Monday",
+              "is_open": true,
+              "hours": [
+                {
+                  "begin_date": "2026-12-07",
+                  "begin_time": "08:00:00",
+                  "end_date": "2026-12-07",
+                  "end_time": "13:30:00"
+                },
+                {
+                  "begin_date": "2026-12-07",
+                  "begin_time": "14:00:00",
+                  "end_date": "2026-12-07",
+                  "end_time": "18:00:00"
+                }
+              ]
+            },
+            {
+              "sequence_number": "8",
+              "date": "2026-12-08",
+              "day_name": "Tuesday",
+              "is_open": true,
+              "hours": [
+                {
+                  "begin_date": "2026-12-08",
+                  "begin_time": "08:00:00",
+                  "end_date": "2026-12-08",
+                  "end_time": "13:30:00"
+                },
+                {
+                  "begin_date": "2026-12-08",
+                  "begin_time": "14:00:00",
+                  "end_date": "2026-12-08",
+                  "end_time": "18:00:00"
+                }
+              ]
+            },
+            {
+              "sequence_number": "9",
+              "date": "2026-12-09",
+              "day_name": "Wednesday",
+              "is_open": true,
+              "hours": [
+                {
+                  "begin_date": "2026-12-09",
+                  "begin_time": "08:00:00",
+                  "end_date": "2026-12-09",
+                  "end_time": "13:30:00"
+                },
+                {
+                  "begin_date": "2026-12-09",
+                  "begin_time": "14:00:00",
+                  "end_date": "2026-12-09",
+                  "end_time": "18:00:00"
+                }
+              ]
+            },
+            {
+              "sequence_number": "10",
+              "date": "2026-12-10",
+              "day_name": "Thursday",
+              "is_open": true,
+              "hours": [
+                {
+                  "begin_date": "2026-12-10",
+                  "begin_time": "08:00:00",
+                  "end_date": "2026-12-10",
+                  "end_time": "13:30:00"
+                },
+                {
+                  "begin_date": "2026-12-10",
+                  "begin_time": "14:00:00",
+                  "end_date": "2026-12-10",
+                  "end_time": "18:00:00"
+                }
+              ]
+            },
+            {
+              "sequence_number": "11",
+              "date": "2026-12-11",
+              "day_name": "Friday",
+              "is_open": true,
+              "hours": [
+                {
+                  "begin_date": "2026-12-11",
+                  "begin_time": "08:00:00",
+                  "end_date": "2026-12-11",
+                  "end_time": "13:30:00"
+                },
+                {
+                  "begin_date": "2026-12-11",
+                  "begin_time": "14:00:00",
+                  "end_date": "2026-12-11",
+                  "end_time": "18:00:00"
+                }
+              ]
+            },
+            {
+              "sequence_number": "12",
+              "date": "2026-12-12",
+              "day_name": "Saturday",
+              "is_open": true,
+              "hours": [
+                {
+                  "begin_date": "2026-12-12",
+                  "begin_time": "10:00:00",
+                  "end_date": "2026-12-12",
+                  "end_time": "13:30:00"
+                },
+                {
+                  "begin_date": "2026-12-12",
+                  "begin_time": "14:00:00",
+                  "end_date": "2026-12-12",
+                  "end_time": "18:00:00"
+                }
+              ]
+            },
+            {
+              "sequence_number": "13",
+              "date": "2026-12-13",
+              "day_name": "Sunday",
+              "is_open": true,
+              "hours": [
+                {
+                  "begin_date": "2026-12-13",
+                  "begin_time": "11:00:00",
+                  "end_date": "2026-12-13",
+                  "end_time": "13:30:00"
+                },
+                {
+                  "begin_date": "2026-12-13",
+                  "begin_time": "14:00:00",
+                  "end_date": "2026-12-13",
+                  "end_time": "17:00:00"
+                }
+              ]
+            },
+            {
+              "sequence_number": "14",
+              "date": "2026-12-14",
+              "day_name": "Monday",
+              "is_open": true,
+              "hours": [
+                {
+                  "begin_date": "2026-12-14",
+                  "begin_time": "08:00:00",
+                  "end_date": "2026-12-14",
+                  "end_time": "13:30:00"
+                },
+                {
+                  "begin_date": "2026-12-14",
+                  "begin_time": "14:00:00",
+                  "end_date": "2026-12-14",
+                  "end_time": "18:00:00"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

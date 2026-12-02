@@ -5,22 +5,22 @@
   ],
   "search_metadata": {
     "response_ids": [
-      "search-fa82f012-98e7-47c4-b307-6ddae1d50f54"
+      "search-a85dbd97-2dea-40db-9969-4c5ea8d12d22"
     ],
     "count": 24,
     "current_page": 1,
     "keyword": "lego",
     "offset": 0,
     "sort_by": "relevance",
-    "total_pages": 23,
-    "total_results": 532
+    "total_pages": 22,
+    "total_results": 524
   },
   "query": "lego",
   "category": null,
   "page": 1,
   "page_size": 24,
-  "total_results": 532,
-  "total_pages": 23,
+  "total_results": 524,
+  "total_pages": 22,
   "products": [
     {
       "tcin": "95046294",
@@ -85,33 +85,33 @@
       "ratings_and_reviews": {
         "statistics": {
           "rating": {
-            "average": 4.91,
-            "count": 121,
+            "average": 4.88,
+            "count": 123,
             "secondary_averages": [
               {
                 "id": "broad age appeal",
                 "label": "broad age appeal",
-                "value": 4.92
+                "value": 4.64
               },
               {
                 "id": "ease of use",
                 "label": "ease of use",
-                "value": 5.0
+                "value": 4.71
               },
               {
                 "id": "length of play",
                 "label": "length of play",
-                "value": 4.67
+                "value": 4.38
               },
               {
                 "id": "quality",
                 "label": "quality",
-                "value": 5.0
+                "value": 4.71
               },
               {
                 "id": "value",
                 "label": "value",
-                "value": 4.85
+                "value": 4.57
               }
             ]
           }
@@ -275,33 +275,33 @@
         "ratings_and_reviews": {
           "statistics": {
             "rating": {
-              "average": 4.91,
-              "count": 121,
+              "average": 4.88,
+              "count": 123,
               "secondary_averages": [
                 {
                   "id": "broad age appeal",
                   "label": "broad age appeal",
-                  "value": 4.92
+                  "value": 4.64
                 },
                 {
                   "id": "ease of use",
                   "label": "ease of use",
-                  "value": 5.0
+                  "value": 4.71
                 },
                 {
                   "id": "length of play",
                   "label": "length of play",
-                  "value": 4.67
+                  "value": 4.38
                 },
                 {
                   "id": "quality",
                   "label": "quality",
-                  "value": 5.0
+                  "value": 4.71
                 },
                 {
                   "id": "value",
                   "label": "value",
-                  "value": 4.85
+                  "value": 4.57
                 }
               ]
             }
@@ -1254,7 +1254,7 @@
         "statistics": {
           "rating": {
             "average": 4.76,
-            "count": 101,
+            "count": 103,
             "secondary_averages": [
               {
                 "id": "broad age appeal",
@@ -1457,7 +1457,7 @@
           "statistics": {
             "rating": {
               "average": 4.76,
-              "count": 101,
+              "count": 103,
               "secondary_averages": [
                 {
                   "id": "broad age appeal",
@@ -1876,32 +1876,32 @@
         "statistics": {
           "rating": {
             "average": 4.79,
-            "count": 123,
+            "count": 126,
             "secondary_averages": [
               {
                 "id": "broad age appeal",
                 "label": "broad age appeal",
-                "value": 4.79
+                "value": 4.8
               },
               {
                 "id": "ease of use",
                 "label": "ease of use",
-                "value": 4.84
+                "value": 4.85
               },
               {
                 "id": "length of play",
                 "label": "length of play",
-                "value": 4.63
+                "value": 4.65
               },
               {
                 "id": "quality",
                 "label": "quality",
-                "value": 4.84
+                "value": 4.85
               },
               {
                 "id": "value",
                 "label": "value",
-                "value": 4.67
+                "value": 4.68
               }
             ]
           }
@@ -2069,32 +2069,32 @@
           "statistics": {
             "rating": {
               "average": 4.79,
-              "count": 123,
+              "count": 126,
               "secondary_averages": [
                 {
                   "id": "broad age appeal",
                   "label": "broad age appeal",
-                  "value": 4.79
+                  "value": 4.8
                 },
                 {
                   "id": "ease of use",
                   "label": "ease of use",
-                  "value": 4.84
+                  "value": 4.85
                 },
                 {
                   "id": "length of play",
                   "label": "length of play",
-                  "value": 4.63
+                  "value": 4.65
                 },
                 {
                   "id": "quality",
                   "label": "quality",
-                  "value": 4.84
+                  "value": 4.85
                 },
                 {
                   "id": "value",
                   "label": "value",
-                  "value": 4.67
+                  "value": 4.68
                 }
               ]
             }
@@ -2420,7 +2420,7 @@
         "statistics": {
           "rating": {
             "average": 4.75,
-            "count": 174,
+            "count": 176,
             "secondary_averages": [
               {
                 "id": "broad age appeal",
@@ -2607,7 +2607,7 @@
           "statistics": {
             "rating": {
               "average": 4.75,
-              "count": 174,
+              "count": 176,
               "secondary_averages": [
                 {
                   "id": "broad age appeal",
@@ -4371,15 +4371,15 @@
         "desirability_cues": [
           {
             "code": "social_proofing",
-            "display": "29k+ bought in last month",
-            "long_description": "This item was bought over 29k times this month."
+            "display": "30k+ bought in last month",
+            "long_description": "This item was bought over 30k times this month."
           }
         ],
         "ornaments": [
           {
             "ornament": "social_proofing",
-            "display": "29k+ bought in last month",
-            "long_description": "This item was bought over 29k times this month.",
+            "display": "30k+ bought in last month",
+            "long_description": "This item was bought over 30k times this month.",
             "ornament_type": "guest",
             "template_type": "bold_prefix_with_text"
           },
@@ -4778,8 +4778,8 @@
       "ratings_and_reviews": {
         "statistics": {
           "rating": {
-            "average": 4.36,
-            "count": 17,
+            "average": 4.34,
+            "count": 18,
             "secondary_averages": [
               {
                 "id": "broad age appeal",
@@ -4940,8 +4940,8 @@
         "ratings_and_reviews": {
           "statistics": {
             "rating": {
-              "average": 4.36,
-              "count": 17,
+              "average": 4.34,
+              "count": 18,
               "secondary_averages": [
                 {
                   "id": "broad age appeal",
@@ -5050,8 +5050,8 @@
       "ratings_and_reviews": {
         "statistics": {
           "rating": {
-            "average": 4.7,
-            "count": 192,
+            "average": 4.68,
+            "count": 193,
             "secondary_averages": [
               {
                 "id": "broad age appeal",
@@ -5258,8 +5258,8 @@
         "ratings_and_reviews": {
           "statistics": {
             "rating": {
-              "average": 4.7,
-              "count": 192,
+              "average": 4.68,
+              "count": 193,
               "secondary_averages": [
                 {
                   "id": "broad age appeal",
@@ -7309,12 +7309,6 @@
           "value": "lego botanicals"
         },
         {
-          "display_name": "LEGO Harry Potter",
-          "id": "zpyvz",
-          "url": "d_collection_name_all:lego harry potter",
-          "value": "lego harry potter"
-        },
-        {
           "display_name": "LEGO Icons",
           "id": "b7xvqladtlo",
           "url": "d_collection_name_all:lego icons",
@@ -7325,6 +7319,12 @@
           "id": "558mx",
           "url": "d_collection_name_all:lego minecraft",
           "value": "lego minecraft"
+        },
+        {
+          "display_name": "LEGO Harry Potter",
+          "id": "zpyvz",
+          "url": "d_collection_name_all:lego harry potter",
+          "value": "lego harry potter"
         },
         {
           "display_name": "LEGO Technic",
@@ -7339,16 +7339,16 @@
           "value": "lego ninjago"
         },
         {
-          "display_name": "LEGO Disney Princess",
-          "id": "559td",
-          "url": "d_collection_name_all:lego disney princess",
-          "value": "lego disney princess"
-        },
-        {
           "display_name": "LEGO Speed Champions",
           "id": "o8do3",
           "url": "d_collection_name_all:lego speed champions",
           "value": "lego speed champions"
+        },
+        {
+          "display_name": "LEGO Disney Princess",
+          "id": "559td",
+          "url": "d_collection_name_all:lego disney princess",
+          "value": "lego disney princess"
         },
         {
           "display_name": "LEGO Pokemon",
@@ -7357,16 +7357,16 @@
           "value": "lego pokemon"
         },
         {
-          "display_name": "LEGO Ideas",
-          "id": "mjplz",
-          "url": "d_collection_name_all:lego ideas",
-          "value": "lego ideas"
-        },
-        {
           "display_name": "LEGO City Great Vehicles",
           "id": "4ut3q",
           "url": "d_collection_name_all:lego city great vehicles",
           "value": "lego city great vehicles"
+        },
+        {
+          "display_name": "LEGO Ideas",
+          "id": "mjplz",
+          "url": "d_collection_name_all:lego ideas",
+          "value": "lego ideas"
         },
         {
           "display_name": "LEGO Marvel Super Heroes",
@@ -7381,16 +7381,10 @@
           "value": "lego friends"
         },
         {
-          "display_name": "LEGO Classic",
-          "id": "4ylhx",
-          "url": "d_collection_name_all:lego classic",
-          "value": "lego classic"
-        },
-        {
-          "display_name": "LEGO Fortnite",
-          "id": "b7xvql72h4f",
-          "url": "d_collection_name_all:lego fortnite",
-          "value": "lego fortnite"
+          "display_name": "LEGO Disney",
+          "id": "1grm1",
+          "url": "d_collection_name_all:lego disney",
+          "value": "lego disney"
         },
         {
           "display_name": "LEGO Super Mario",
@@ -7405,10 +7399,16 @@
           "value": "lego architecture"
         },
         {
-          "display_name": "LEGO Disney",
-          "id": "1grm1",
-          "url": "d_collection_name_all:lego disney",
-          "value": "lego disney"
+          "display_name": "LEGO Fortnite",
+          "id": "b7xvql72h4f",
+          "url": "d_collection_name_all:lego fortnite",
+          "value": "lego fortnite"
+        },
+        {
+          "display_name": "LEGO Classic",
+          "id": "4ylhx",
+          "url": "d_collection_name_all:lego classic",
+          "value": "lego classic"
         },
         {
           "display_name": "LEGO One Piece",
@@ -7423,22 +7423,40 @@
           "value": "lego city"
         },
         {
-          "display_name": "LEGO Minifigures",
-          "id": "cf6st",
-          "url": "d_collection_name_all:lego minifigures",
-          "value": "lego minifigures"
-        },
-        {
           "display_name": "LEGO DC Comics Super Heroes",
           "id": "v9mp6",
           "url": "d_collection_name_all:lego dc comics super heroes",
           "value": "lego dc comics super heroes"
         },
         {
-          "display_name": "LEGO Animal Crossing",
-          "id": "b7xvqlv4z5f",
-          "url": "d_collection_name_all:lego animal crossing",
-          "value": "lego animal crossing"
+          "display_name": "LEGO Minifigures",
+          "id": "cf6st",
+          "url": "d_collection_name_all:lego minifigures",
+          "value": "lego minifigures"
+        },
+        {
+          "display_name": "LEGO Bluey",
+          "id": "b7xvql82ybk",
+          "url": "d_collection_name_all:lego bluey",
+          "value": "lego bluey"
+        },
+        {
+          "display_name": "LEGO City Police",
+          "id": "4ymbv",
+          "url": "d_collection_name_all:lego city police",
+          "value": "lego city police"
+        },
+        {
+          "display_name": "LEGO City Fire",
+          "id": "nmcr3",
+          "url": "d_collection_name_all:lego city fire",
+          "value": "lego city fire"
+        },
+        {
+          "display_name": "LEGO Art",
+          "id": "b7xvqlcb57n",
+          "url": "d_collection_name_all:lego art",
+          "value": "lego art"
         },
         {
           "display_name": "LEGO My City",
@@ -7457,30 +7475,6 @@
           "id": "b7xvql1gxwl",
           "url": "d_collection_name_all:lego shrek",
           "value": "lego shrek"
-        },
-        {
-          "display_name": "LEGO Art",
-          "id": "b7xvqlcb57n",
-          "url": "d_collection_name_all:lego art",
-          "value": "lego art"
-        },
-        {
-          "display_name": "LEGO Bluey",
-          "id": "b7xvql82ybk",
-          "url": "d_collection_name_all:lego bluey",
-          "value": "lego bluey"
-        },
-        {
-          "display_name": "LEGO City Fire",
-          "id": "nmcr3",
-          "url": "d_collection_name_all:lego city fire",
-          "value": "lego city fire"
-        },
-        {
-          "display_name": "LEGO City Police",
-          "id": "4ymbv",
-          "url": "d_collection_name_all:lego city police",
-          "value": "lego city police"
         }
       ],
       "popular_facet_values": [
@@ -7489,24 +7483,24 @@
           "name": "LEGO Creator"
         },
         {
-          "id": "b7xvqlt5a4v",
-          "name": "LEGO Botanicals"
-        },
-        {
           "id": "5ci8v",
           "name": "LEGO Star Wars"
+        },
+        {
+          "id": "b7xvqlt5a4v",
+          "name": "LEGO Botanicals"
         },
         {
           "id": "o8do3",
           "name": "LEGO Speed Champions"
         },
         {
-          "id": "558mx",
-          "name": "LEGO Minecraft"
-        },
-        {
           "id": "4ylhx",
           "name": "LEGO Classic"
+        },
+        {
+          "id": "558mx",
+          "name": "LEGO Minecraft"
         },
         {
           "id": "zpyvz",
@@ -7521,8 +7515,8 @@
           "name": "LEGO Technic"
         },
         {
-          "id": "b7xvqlcb57n",
-          "name": "LEGO Art"
+          "id": "b7xvql2ayng",
+          "name": "LEGO Pokemon"
         }
       ]
     },
@@ -7589,12 +7583,6 @@
           "id": "5nbe5",
           "url": "d_character_all:aladdin",
           "value": "aladdin"
-        },
-        {
-          "display_name": "Animal Crossing",
-          "id": "xlfmy",
-          "url": "d_character_all:animal crossing",
-          "value": "animal crossing"
         },
         {
           "display_name": "Anna",
@@ -7715,6 +7703,12 @@
           "id": "zf4g0g5n2xx",
           "url": "d_character_all:doctor doom",
           "value": "doctor doom"
+        },
+        {
+          "display_name": "Dune",
+          "id": "zf4g0g4q6i5",
+          "url": "d_character_all:dune",
+          "value": "dune"
         },
         {
           "display_name": "E.T. the Extra-terrestrial",
@@ -7999,18 +7993,6 @@
           "value": "one piece"
         },
         {
-          "display_name": "Pedro Pony",
-          "id": "zf4g0gadm0g",
-          "url": "d_character_all:pedro pony",
-          "value": "pedro pony"
-        },
-        {
-          "display_name": "Peppa Pig",
-          "id": "4yp3r",
-          "url": "d_character_all:peppa pig",
-          "value": "peppa pig"
-        },
-        {
           "display_name": "Pikachu",
           "id": "oqqxd",
           "url": "d_character_all:pikachu",
@@ -8179,6 +8161,12 @@
           "value": "toothless"
         },
         {
+          "display_name": "Toy Story 3",
+          "id": "zf4g0gyybrr",
+          "url": "d_character_all:toy story 3",
+          "value": "toy story 3"
+        },
+        {
           "display_name": "Turbo",
           "id": "e01dz",
           "url": "d_character_all:turbo",
@@ -8219,6 +8207,12 @@
           "id": "5xjc1",
           "url": "d_character_all:woodstock",
           "value": "woodstock"
+        },
+        {
+          "display_name": "Yoda",
+          "id": "5x1mo",
+          "url": "d_character_all:yoda",
+          "value": "yoda"
         }
       ],
       "popular_facet_values": [
@@ -8239,20 +8233,20 @@
           "name": "LEGO"
         },
         {
-          "id": "7bvlx",
-          "name": "Ferrari S.p.A."
-        },
-        {
           "id": "81iwu",
           "name": "Ferrari"
         },
         {
-          "id": "zf4g0gg6a2k",
-          "name": "Sandman"
+          "id": "7bvlx",
+          "name": "Ferrari S.p.A."
         },
         {
           "id": "oujni",
           "name": "venom"
+        },
+        {
+          "id": "zf4g0gg6a2k",
+          "name": "Sandman"
         },
         {
           "id": "vdnk0",

@@ -1,11 +1,34 @@
 {
   "page": 0,
   "size": 10,
-  "total_results": 8,
+  "total_results": 9,
   "total_pages": 1,
   "first_page": true,
   "last_page": true,
   "results": [
+    {
+      "id": "d17c7874-9458-4d0a-b151-16bdae8173d2",
+      "external_id": "3ada8eaf-922f-5768-b9a6-b106440ffdab",
+      "is_syndicated": false,
+      "channel": "TARGET",
+      "author": {
+        "external_id": "8142343448",
+        "nickname": "Kim"
+      },
+      "text": "Is the Lego classic creative suitcase ok to work with the Lego chain reaction toy",
+      "feedback": {
+        "helpful": 0,
+        "unhelpful": 0
+      },
+      "status": "APPROVED",
+      "submitted_at": "2026-12-01T22:18:31.467000Z",
+      "modified_at": "2026-12-01T23:22:22.492000Z",
+      "tcins": [
+        "52699306"
+      ],
+      "submitted_utc": 1796163511.467,
+      "modified_utc": 1796167342.492
+    },
     {
       "id": "4590f875-e063-439a-a23f-b0502f7741ad",
       "external_id": "408cf641-08ab-5229-bf49-1bb97c77ffd6",

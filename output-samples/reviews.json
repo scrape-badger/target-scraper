@@ -1,7 +1,7 @@
 {
   "statistics": {
     "review_count": 154,
-    "question_count": 8,
+    "question_count": 9,
     "recommended_count": 104,
     "not_recommended_count": 10,
     "recommended_percentage": 91,
@@ -57,8 +57,8 @@
       ]
     },
     "incentivized_count": 2,
-    "calculated_at": "2026-11-29T18:30:48.058000Z",
-    "calculated_utc": 1795977048.058
+    "calculated_at": "2026-12-01T23:22:48.055000Z",
+    "calculated_utc": 1796167368.055
   },
   "reviews": {
     "page": 0,

@@ -170,7 +170,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (333 KB)
+[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (332 KB)
 
 ### Get product details
 
@@ -264,7 +264,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/questions.mjs) · [cURL](examples/curl/questions.sh) · [Output sample](output-samples/questions.json) (12 KB)
+[Node.js](examples/nodejs/questions.mjs) · [cURL](examples/curl/questions.sh) · [Output sample](output-samples/questions.json) (13 KB)
 
 ### Check store stock near a ZIP code
 
@@ -332,7 +332,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/category.mjs) · [cURL](examples/curl/category.sh) · [Output sample](output-samples/category.json) (416 KB)
+[Node.js](examples/nodejs/category.mjs) · [cURL](examples/curl/category.sh) · [Output sample](output-samples/category.json) (415 KB)
 
 ### List categories
 
@@ -485,7 +485,7 @@ A real response from `GET /v1/target/search`, trimmed to the first items of each
 ```json
 {
   "query": "lego",
-  "total_results": 532,
+  "total_results": 524,
   "products": [
     {
       "tcin": "95046294",
@@ -533,13 +533,13 @@ A real response from `GET /v1/target/search`, trimmed to the first items of each
       "ratings_and_reviews": {
         "statistics": {
           "rating": {
-            "average": 4.91,
-            "count": 121,
+            "average": 4.88,
+            "count": 123,
             "secondary_averages": [
               {
                 "id": "broad age appeal",
                 "label": "broad age appeal",
-                "value": 4.92
+                "value": 4.64
               }
             ]
           }

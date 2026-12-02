@@ -5,20 +5,20 @@
   ],
   "search_metadata": {
     "response_ids": [
-      "search-9bd4f1ec-db93-449f-9a4a-7faa202839c0"
+      "search-8669b48c-fac5-4a4d-b470-0c4a3b6decfd"
     ],
     "count": 24,
     "current_page": 1,
     "offset": 0,
     "sort_by": "Featured",
     "total_pages": 50,
-    "total_results": 4010
+    "total_results": 4004
   },
   "query": null,
   "category": "5xt8r",
   "page": 1,
   "page_size": 24,
-  "total_results": 4010,
+  "total_results": 4004,
   "total_pages": 50,
   "products": [
     {
@@ -391,8 +391,8 @@
       "ratings_and_reviews": {
         "statistics": {
           "rating": {
-            "average": 4.5,
-            "count": 62
+            "average": 4.51,
+            "count": 63
           }
         }
       },
@@ -570,8 +570,8 @@
         "ratings_and_reviews": {
           "statistics": {
             "rating": {
-              "average": 4.5,
-              "count": 62
+              "average": 4.51,
+              "count": 63
             }
           }
         },
@@ -5197,8 +5197,8 @@
       "ratings_and_reviews": {
         "statistics": {
           "rating": {
-            "average": 4.83,
-            "count": 105,
+            "average": 4.84,
+            "count": 106,
             "secondary_averages": [
               {
                 "id": "broad age appeal",
@@ -5392,8 +5392,8 @@
         "ratings_and_reviews": {
           "statistics": {
             "rating": {
-              "average": 4.83,
-              "count": 105,
+              "average": 4.84,
+              "count": 106,
               "secondary_averages": [
                 {
                   "id": "broad age appeal",
@@ -8198,12 +8198,6 @@
           "value": "right track toys"
         },
         {
-          "display_name": "RIOLIS",
-          "id": "q643lergnka",
-          "url": "/c/building-toys-games/riolis/-/N-5xt8rZq643lergnka",
-          "value": "riolis"
-        },
-        {
           "display_name": "RMS USA",
           "id": "q643le2lsat",
           "url": "/c/building-toys-games/rms-usa/-/N-5xt8rZq643le2lsat",
@@ -8594,12 +8588,6 @@
           "id": "5nbe5",
           "url": "/c/building-toys-games/aladdin/-/N-5xt8rZ5nbe5",
           "value": "aladdin"
-        },
-        {
-          "display_name": "Animal Crossing",
-          "id": "xlfmy",
-          "url": "/c/building-toys-games/animal-crossing/-/N-5xt8rZxlfmy",
-          "value": "animal crossing"
         },
         {
           "display_name": "Anna",
@@ -9356,18 +9344,6 @@
           "id": "5xqr3",
           "url": "/c/building-toys-games/peanuts/-/N-5xt8rZ5xqr3",
           "value": "peanuts"
-        },
-        {
-          "display_name": "Pedro Pony",
-          "id": "zf4g0gadm0g",
-          "url": "/c/building-toys-games/pedro-pony/-/N-5xt8rZzf4g0gadm0g",
-          "value": "pedro pony"
-        },
-        {
-          "display_name": "Peppa Pig",
-          "id": "4yp3r",
-          "url": "/c/building-toys-games/peppa-pig/-/N-5xt8rZ4yp3r",
-          "value": "peppa pig"
         },
         {
           "display_name": "Pikachu",

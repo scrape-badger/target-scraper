@@ -1395,7 +1395,7 @@
     },
     {
       "location_id": "3204",
-      "location_available_to_promise_quantity": 2.0,
+      "location_available_to_promise_quantity": 1.0,
       "distance": 5.9,
       "order_pickup": {
         "pickup_date": "2026-12-01",
@@ -1866,30 +1866,19 @@
     },
     {
       "location_id": "2229",
-      "location_available_to_promise_quantity": 2.0,
+      "location_available_to_promise_quantity": 0.0,
       "distance": 6.44,
       "order_pickup": {
-        "pickup_date": "2026-12-01",
-        "guest_pick_sla": 120,
-        "location_locale": "America/Chicago",
-        "availability_status": "IN_STOCK",
-        "minimum_order_quantity": 1.0,
-        "pickup_date_at": "2026-12-01T06:00:00Z",
-        "pickup_date_utc": 1796104800.0,
-        "pickup_date_precision": "day"
+        "availability_status": "OUT_OF_STOCK"
       },
       "in_store_only": {
-        "availability_status": "IN_STOCK"
+        "availability_status": "OUT_OF_STOCK"
+      },
+      "ship_to_store": {
+        "availability_status": "UNAVAILABLE"
       },
       "curbside": {
-        "pickup_date": "2026-12-01",
-        "guest_pick_sla": 120,
-        "availability_status": "IN_STOCK",
-        "location_locale": "America/Chicago",
-        "minimum_order_quantity": 1.0,
-        "pickup_date_at": "2026-12-01T06:00:00Z",
-        "pickup_date_utc": 1796104800.0,
-        "pickup_date_precision": "day"
+        "availability_status": "OUT_OF_STOCK"
       },
       "store": {
         "store_id": "2229",
